@@ -13,9 +13,9 @@ export function GET() {
   }
 
   const parts = [
-    { loc: `${SITE_URL}/sitemaps/paginas/`, lastmod: LAUNCH_DATE_ISO },
+    { loc: `${SITE_URL}/sitemaps/paginas.xml`, lastmod: LAUNCH_DATE_ISO },
     ...CLUSTERS.map((c) => ({
-      loc: `${SITE_URL}/sitemaps/${c.id}/`,
+      loc: `${SITE_URL}/sitemaps/${c.id}.xml`,
       lastmod: latestByCluster.get(c.id) || LAUNCH_DATE_ISO,
     })),
   ];
