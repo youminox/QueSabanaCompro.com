@@ -1,0 +1,257 @@
+{
+  "id": 200,
+  "slug": "brooklinen-classic-percale-vs-luxe-sateen",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "sabanas-algodon-hilos",
+  "title": "Brooklinen Classic Percale vs Luxe Sateen: ¿Crujiente o Sedoso?",
+  "metaDescription": "Comparamos 270 hilos percal frente a 480 hilos satén de Brooklinen parámetro por parámetro para acertar con tu clima y tacto.",
+  "primaryKeyword": "brooklinen percale vs sateen",
+  "secondaryKeywords": [
+    "brooklinen percale vs sateen",
+    "brooklinen classic percale amazon",
+    "comparativa sabanas algodon hilos",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): Brooklinen Classic Percale vs Luxe Sateen: ¿Crujiente o Sedoso?",
+  "amazonBrandsModels": [
+    "Brooklinen Classic Percale",
+    "Brooklinen Luxe Core Sateen"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "100 % Algodón de fibra larga (Ligamento Percal 1×1 vs. Satén 4×1)",
+    "threadOrGsm": "270 hilos (Classic Percale) vs. 480 hilos (Luxe Sateen)",
+    "pocketDepth": "38 cm (15 pulgadas) en ambos modelos",
+    "thermalFeel": "Muy fresca y aireada (Percale) vs. tibia y sedosa (Sateen)",
+    "keyAlert": "La elección no va de calidad sino de sensación: crujiente y mate (Percale) frente a suave, brillante y con caída (Sateen)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Brooklinen Classic Percale (270 hilos) y Luxe Core Sateen (480 hilos) comparten algodón de fibra larga y bolsillo profundo de 38 cm, pero ofrecen experiencias opuestas: Classic Percale es ligera, mate, fresca y crujiente —ideal para personas calurosas y climas cálidos—, mientras que Luxe Sateen es más gruesa, sedosa, con brillo sutil y menos arrugas, perfecta para quienes buscan tacto suave inmediato y un punto extra de abrigo.",
+  "comparisonTable": {
+    "caption": "Brooklinen Classic Percale vs. Luxe Core Sateen parámetro a parámetro",
+    "headers": [
+      "Parámetro",
+      "Classic Percale",
+      "Luxe Core Sateen",
+      "Recomendado si..."
+    ],
+    "rows": [
+      [
+        "Ligamento del tejido",
+        "Percal (1 hilo arriba, 1 abajo)",
+        "Satén (4 hilos arriba, 1 abajo)",
+        "Percale para ventilación"
+      ],
+      [
+        "Número de hilos",
+        "270 hilos",
+        "480 hilos",
+        "Sateen para más cuerpo"
+      ],
+      [
+        "Acabado visual",
+        "Mate sin brillo",
+        "Lustre satinado discreto",
+        "Según estética deseada"
+      ],
+      [
+        "Tacto inicial",
+        "Crujiente y fresco (se suaviza al lavar)",
+        "Sedoso y mantecoso desde el día 1",
+        "Sateen para piel sensible"
+      ],
+      [
+        "Tendencia a arrugarse",
+        "Alta (arruga natural de percal)",
+        "Baja-media (cae más lisa)",
+        "Sateen si odias planchar"
+      ],
+      [
+        "Precio orientativo",
+        "135 € – 175 € / $139 – $169 USD",
+        "155 € – 200 € / $159 – $199 USD",
+        "Percale (unos 20 € menos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brooklinen Classic Percale Core Sheet Set",
+      "badge": "Ganadora en frescor",
+      "bestFor": "Durmientes calurosos, veranos húmedos y amantes del tacto limpio de camisa fresca",
+      "fabricComposition": "100 % algodón de fibra larga en tejido percal 1×1",
+      "threadCountOrGsm": "270 hilos",
+      "pocketDepthCm": "38 cm (15 pulgadas)",
+      "careTemp": "Lavado a 30–40 °C; secadora baja",
+      "priceRange": "135 € – 175 € / $139 – $169 USD",
+      "keySpecs": [
+        "Trama abierta y mate que maximiza el flujo de aire",
+        "Etiquetas 'Long / Short Side' en la bajera",
+        "Cierre de sobre en fundas de almohada"
+      ],
+      "pros": [
+        "Transpirabilidad excelente incluso en noches muy cálidas",
+        "Estructura 1×1 muy resistente al roce y al pelo de mascotas"
+      ],
+      "cons": [
+        "Se arruga notablemente más que la versión Sateen y requiere 3–4 lavados para ablandarse"
+      ],
+      "analysis": "Classic Percale es la sábana que define el verano para miles de clientes de Brooklinen. Su ligamento uno a uno deja espacios microscópicos que permiten que el calor y la humedad corporal escapen sin retenciones. Al sacarla de la caja tiene un punto firme y crujiente —que suena ligeramente al estirarla— y ese tacto fresco que recuerda a una camisa de algodón recién lavada. Con cada lavadora va ganando suavidad sin perder su frescura ni su resistencia mecánica, aguantando mejor el paso de los años si tienes mascotas o talones secos que el satén.",
+      "queryES": "Brooklinen Classic Percale sabanas",
+      "queryUS": "Brooklinen Classic Percale Core Sheet Set"
+    },
+    {
+      "name": "Brooklinen Luxe Core Sateen Sheet Set",
+      "badge": "Ganadora en suavidad",
+      "bestFor": "Quienes buscan suavidad inmediata, caída pesada, menos arrugas y confort todo el año",
+      "fabricComposition": "100 % algodón de fibra larga en tejido satén 4×1",
+      "threadCountOrGsm": "480 hilos",
+      "pocketDepthCm": "38 cm (15 pulgadas)",
+      "careTemp": "Lavado suave a 30–40 °C",
+      "priceRange": "155 € – 200 € / $159 – $199 USD",
+      "keySpecs": [
+        "Tejido tupido de 480 hilos con tacto mantecoso desde la primera noche",
+        "Brillo sutil elegante sin parecer poliéster",
+        "Menor tendencia a marcar arrugas profundas"
+      ],
+      "pros": [
+        "Suavidad envolvente inmediata sin periodo de adaptación",
+        "Cama visualmente más lisa sin necesidad de plancha"
+      ],
+      "cons": [
+        "Abriga más en verano y sus hilos largos son más sensibles a enganches"
+      ],
+      "analysis": "Luxe Core Sateen cambia por completo las reglas gracias al tejido 4×1: al quedar más hilos expuestos en la superficie, la piel solo toca fibra continua, produciendo una suavidad sedosa y cálida desde la primera noche. Pesa más sobre el cuerpo, cae con elegancia sobre los bordes del colchón y disimula mucho mejor los pliegues tras salir de la lavadora. Es la opción favorita en dormitorios climatizados, climas frescos o para quienes simplemente no soportan el tacto crujiente del percal. A cambio, cuesta unos 20–25 € más y retiene algo más de calor en agosto.",
+      "queryES": "Brooklinen Luxe Sateen sabanas",
+      "queryUS": "Brooklinen Luxe Core Sateen Sheet Set"
+    },
+    {
+      "name": "California Design Den 400 Hilos (Alternativa económica)",
+      "badge": "Alternativa 1/3 del precio",
+      "bestFor": "Quienes quieren un satén de algodón de fibra larga parecido al Luxe Sateen gastando menos",
+      "fabricComposition": "100 % algodón de fibra larga en satén",
+      "threadCountOrGsm": "400 hilos",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "48 € – 65 € / $45 – $65 USD",
+      "keySpecs": [
+        "Satén suave con bolsillo profundo de 40 cm",
+        "Etiquetas Head/Foot en bajera",
+        "Certificación Oeko-Tex"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Brooklinen Luxe Sateen"
+      ],
+      "cons": [
+        "Menor variedad de estampados de diseño"
+      ],
+      "analysis": "Si te atrae la idea de Brooklinen Luxe Sateen pero el presupuesto de 170 € se dispara, California Design Den 400 hilos ofrece una experiencia de satén muy cercana por unos 55 €.",
+      "queryES": "California Design Den 400 hilos sabanas",
+      "queryUS": "California Design Den 400 thread count sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-1x1-vs-4x1",
+      "heading": "La diferencia real está en el telar: trama 1×1 frente a 4×1",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores piensan que Luxe Sateen es 'mejor' que Classic Percale simplemente porque tiene 480 hilos frente a 270. En realidad, utilizan exactamente el mismo algodón de fibra larga; lo que cambia es cómo se cruzan los hilos en el telar.",
+        "El percal cruza un hilo por encima y uno por debajo (1×1), formando una rejilla mate, firme y muy ventilada. El satén pasa cuatro hilos por encima y uno por debajo (4×1), creando una superficie continua ultra suave y más cerrada que refleja la luz con un brillo discreto y retiene algo más de calor."
+      ]
+    },
+    {
+      "id": "arrugas-y-ruido-en-la-cama",
+      "heading": "Arrugas, ruido y convivencia con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria hay tres detalles que inclinan la balanza:",
+        "Primero, las arrugas: el Classic Percale se arruga con facilidad si no lo sacas al instante de la secadora, mientras que el Luxe Sateen cae mucho más liso. Segundo, el sonido: el percal tiene un ligero crujido limpio al moverte que a mucha gente le encanta y a otras le distrae; el satén es completamente silencioso. Tercero, las mascotas: si tu gato o perro sube a la cama, el percal resiste mucho mejor las uñas que los hilos largos flotantes del satén."
+      ],
+      "callout": {
+        "label": "Compatibilidad en España",
+        "text": "Recuerda que ambas líneas usan tallaje americano: Queen (152×203 cm) encaja bien en cama de 150×200 cm, pero sus fundas de almohada de 51×76 cm no sirven para almohada corrida."
+      }
+    },
+    {
+      "id": "cual-elegir-segun-estacion",
+      "heading": "Cómo decidir según el clima de tu ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en zonas costeras cálidas o pisos sin aire acondicionado en verano (como gran parte del Mediterráneo, Caribe o zonas cálidas de México y Colombia), Classic Percale te ofrecerá noches mucho más frescas y secas.",
+        "Si vives en zonas templadas o frías (Madrid, Bogotá, Ciudad de México en invierno o pisos bien climatizados), Luxe Core Sateen resulta más acogedora al meterte en la cama en invierno sin llegar a agobiar."
+      ]
+    },
+    {
+      "id": "compatibilidad-tallas-espana-y-encogimiento",
+      "heading": "Tallaje estadounidense en camas españolas y encogimiento real",
+      "level": 2,
+      "paragraphs": [
+        "Al importar Brooklinen o comprarlo a través de distribuidores con tallaje estadounidense, conviene revisar los centímetros exactos antes de elegir entre Classic Percale y Luxe Sateen. Ambos juegos comparten dimensiones de bajera con 38 cm de bolsillo profundo (15 pulgadas), pensadas para colchones altos o con topper.",
+        "La talla Full (137 × 190 cm) encaja con mucha precisión en camas españolas de 135 × 190 cm. La talla Queen (152 × 203 cm) se adapta bien a colchones de 150 × 200 cm, y también sirve en 150 × 190 cm remetiéndola bajo el colchón. En cambio, la talla King americana (193 × 203 cm) queda holgada en ancho para una cama de 180 × 200 cm, por lo que en ese tamaño requiere tensores si tu colchón es fino."
+      ],
+      "table": {
+        "caption": "Encogimiento y ajuste estimado tras 3 lavados (30 °C, secado suave)",
+        "headers": [
+          "Parámetro",
+          "Classic Percale (270 TC)",
+          "Luxe Sateen (480 TC)"
+        ],
+        "rows": [
+          [
+            "Encogimiento tras primer lavado",
+            "3 % – 4 % aprox.",
+            "2 % – 3 % aprox."
+          ],
+          [
+            "Ajuste en colchón de 25–30 cm",
+            "Firme, requiere remeter lateral",
+            "Más fluido, cae mejor en bordes"
+          ],
+          [
+            "Sensación en almohada estándar España",
+            "Funda americana más ancha (Standard 51×66 cm)",
+            "Funda americana más ancha (Standard 51×66 cm)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Classic Percale o Luxe Sateen?",
+    "paragraphs": [
+      "Elige Brooklinen Classic Percale si pasas calor por la noche, te gustan las sábanas mate con tacto crujiente recién lavado, tienes mascotas o prefieres gastar unos 20 euros menos en un tejido que gana suavidad y dura muchos años.",
+      "Elige Brooklinen Luxe Core Sateen si buscas suavidad sedosa desde la primera noche, odias ver la cama arrugada, duermes en un dormitorio fresco o disfrutas de sábanas con más cuerpo y caída pesada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Brooklinen Luxe Sateen resbala como el satén de poliéster?",
+      "answer": "No. Al ser 100 % algodón peinado, es suave y fluido pero no tiene ese efecto resbaladizo frío ni brillante artificial del poliéster."
+    },
+    {
+      "question": "¿Cuál encoge más al lavar, Classic Percale o Luxe Sateen?",
+      "answer": "Ambos tienen un encogimiento mínimo (2–3 %) ya previsto de fábrica si se lavan a máximo 40 °C y se evita la secadora a temperatura alta."
+    },
+    {
+      "question": "¿Cuál dura más años sin romperse?",
+      "answer": "En uso intensivo, el Classic Percale suele aguantar ligeramente más lavados gracias a su trama entrelazada 1×1, menos vulnerable a enganches superficiales."
+    }
+  ],
+  "relatedSlugs": [
+    "burrito-blanco-vs-bassols-sabanas-algodon",
+    "california-design-den-400-vs-600-hilos",
+    "mejores-juegos-de-sabanas-calidad-precio",
+    "coop-home-goods-original-almohada-ajustable"
+  ]
+}

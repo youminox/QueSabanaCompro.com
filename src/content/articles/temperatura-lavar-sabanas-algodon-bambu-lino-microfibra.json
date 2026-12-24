@@ -1,0 +1,223 @@
+{
+  "id": 124,
+  "slug": "temperatura-lavar-sabanas-algodon-bambu-lino-microfibra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidas-cuidado-accesorios-cama",
+  "title": "A Qué Temperatura Lavar Sábanas según el Tejido sin Encogerlas",
+  "metaDescription": "Tabla exacta de grados (30 °C, 40 °C, 60 °C) y centrifugado para algodón, bambú, Tencel, lino, seda, franela y microfibra.",
+  "primaryKeyword": "a que temperatura lavar las sabanas",
+  "secondaryKeywords": [
+    "a que temperatura lavar las sabanas",
+    "lane linen percal orgánico amazon",
+    "guia medidas cuidado accesorios cama",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: A Qué Temperatura Lavar Sábanas según el Tejido sin Encogerlas",
+  "amazonBrandsModels": [
+    "Lane Linen Percal Orgánico",
+    "Bedsure Bambú"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Algodón, Lino, Bambú, Tencel, Seda, Franela y Microfibra",
+    "threadOrGsm": "Rango seguro universal: 30 °C (delicadas) a 40–60 °C (algodón)",
+    "pocketDepth": "Evita que el algodón encoja y deje corta la sábana bajera",
+    "thermalFeel": "Temperatura correcta + cero suavizante = máxima transpirabilidad",
+    "keyAlert": "Lavar bambú, seda o franela a 60 °C encoge el tejido y daña la fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para lavar las sábanas depende del tejido: 40 °C es el estándar seguro para algodón percal, satén y polialgodón (subiendo a 60 °C solo en algodón blanco para desinfectar); 30 °C en programa suave es obligatorio para viscosa de bambú, Tencel eucalipto, lino teñido, franela y seda natural; y 30–40 °C basta para microfibra sin derretir ni deformar el poliéster.",
+  "products": [
+    {
+      "name": "Lane Linen Juego de Sábanas Percal Orgánico GOTS",
+      "badge": "Algodón resistente a 40 °C",
+      "bestFor": "Quienes buscan algodón orgánico fresco que aguante lavados semanales estables",
+      "fabricComposition": "100 % algodón orgánico certificado GOTS en tejido percal",
+      "threadCountOrGsm": "300 hilos",
+      "pocketDepthCm": "Hasta 38–40 cm",
+      "careTemp": "Lavado a 40 °C; secadora baja",
+      "priceRange": "55 € – 85 € / $60 – $92 USD",
+      "keySpecs": [
+        "Preencogido controlado en fábrica",
+        "Ligamento percal 1 sobre 1 muy resistente a la tracción",
+        "Certificación GOTS y OEKO-TEX"
+      ],
+      "pros": [
+        "Mantiene sus dimensiones bien si se respeta el lavado a 40 °C",
+        "No lleva tratamientos químicos antiarrugas"
+      ],
+      "cons": [
+        "Si se lava a 60 °C o en secadora muy caliente puede encoger un 3–4 %"
+      ],
+      "analysis": "El algodón percal orgánico de Lane Linen soporta sin problemas los lavados semanales a 40 °C. Mantener esa temperatura en lugar de subir a 60 °C protege las fibras largas del algodón y evita que la bajera pierda holgura.",
+      "queryES": "Lane Linen percal algodon organico sabanas",
+      "queryUS": "Lane Linen Organic Cotton Percale Sheet Set"
+    },
+    {
+      "name": "Bedsure Sábanas 100% Viscosa de Bambú",
+      "badge": "Requiere lavado frío 30 °C",
+      "bestFor": "Personas calurosas que priorizan frescor sedoso con lavado delicado",
+      "fabricComposition": "100 % viscosa derivada de bambú",
+      "threadCountOrGsm": "135 GSM",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado obligatorio a 30 °C programa delicado",
+      "priceRange": "40 € – 60 € / $40 – $65 USD",
+      "keySpecs": [
+        "Fibra celulósica ultrasuave y fresca",
+        "Elástico perimetral completo",
+        "Certificación OEKO-TEX Standard 100"
+      ],
+      "pros": [
+        "Mantiene su caída sedosa si se lava en frío y sin suavizante"
+      ],
+      "cons": [
+        "Sensible al agua caliente: por encima de 40 °C puede encoger y hacer bolitas"
+      ],
+      "analysis": "Las sábanas de bambú como Bedsure son un ejemplo clásico de por qué mirar la etiqueta importa: al ser fibras de celulosa regenerada, su resistencia en mojado baja con el calor. Lavarlas a 30 °C y con centrifugado suave prolonga su suavidad varios años.",
+      "queryES": "Bedsure sabanas 100 bambu",
+      "queryUS": "Bedsure 100 Bamboo Sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-temperaturas-por-tejido",
+      "heading": "Tabla exacta de temperatura, centrifugado y secado por tejido",
+      "level": 2,
+      "paragraphs": [
+        "Poner todas las sábanas en el mismo programa de 60 °C es la causa más frecuente de que una sábana bajera acabe quedándose corta para el colchón o de que aparezcan bolitas prematuras. Cada fibra reacciona de forma distinta al calor del agua.",
+        "Guarda esta tabla de referencia rápida para programar tu lavadora sin dudas:"
+      ],
+      "table": {
+        "caption": "Temperatura, centrifugado y cuidados exactos según el material de tus sábanas",
+        "headers": [
+          "Tejido",
+          "Temperatura ideal",
+          "Centrifugado máx.",
+          "¿Admite secadora?",
+          "Riesgo si te pasas de calor"
+        ],
+        "rows": [
+          [
+            "Algodón blanco (percal/satén)",
+            "40 °C (60 °C puntual)",
+            "1.000 – 1.200 rpm",
+            "Sí (baja/media)",
+            "Encogimiento del 3–5 % y arruga fija"
+          ],
+          [
+            "Algodón de color / orgánico",
+            "30 – 40 °C",
+            "1.000 rpm",
+            "Baja o aire libre",
+            "Pérdida de color y desgaste de goma elástica"
+          ],
+          [
+            "Franela 100 % algodón",
+            "30 °C (del revés)",
+            "800 – 1.000 rpm",
+            "No o muy baja",
+            "Encoge mucho y genera bolitas (peeling)"
+          ],
+          [
+            "Bambú / Tencel Eucalipto",
+            "30 °C (frío/delicado)",
+            "600 – 800 rpm",
+            "Preferible al aire",
+            "Debilita la fibra mojada y encoge"
+          ],
+          [
+            "Lino 100 % natural",
+            "30 – 40 °C",
+            "800 rpm",
+            "Baja (sacar húmeda)",
+            "Endurece la fibra y marca pliegues"
+          ],
+          [
+            "Seda natural Mulberry",
+            "Frío / máx. 30 °C",
+            "400 – 600 rpm",
+            "Nunca",
+            "Pierde el brillo y se rasga"
+          ],
+          [
+            "Microfibra / Polialgodón",
+            "30 – 40 °C",
+            "1.000 rpm",
+            "Baja",
+            "Estática alta y fusión de microfibras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-mito-de-lavar-siempre-a-60-grados",
+      "heading": "El mito de los 60 °C: cuándo son necesarios y cuándo sobran",
+      "level": 2,
+      "paragraphs": [
+        "Es cierto que los ácaros del polvo mueren a partir de 55–60 °C, pero hoy en día los detergentes enzimáticos modernos eliminan sudor, sebo y suciedad orgánica perfectamente a 30–40 °C. Someter tus sábanas buenas de algodón de color, bambú o lino a 60 °C cada semana acorta su vida útil a la mitad y degrada el elástico de la bajera.",
+        "Reserva los 60 °C únicamente para sábanas blancas 100 % algodón, protectores compatibles o situaciones concretas: enfermedad contagiosa en casa, alergia severa diagnosticada o escapes en camas infantiles."
+      ],
+      "callout": {
+        "label": "Por qué evitar el suavizante en cualquier sábana",
+        "text": "El suavizante deja una película cerosa sobre los hilos. En el algodón y el bambú tapona los poros y reduce la transpirabilidad (haciéndote sudar más); en la microfibra atrapa los malos olores."
+      }
+    },
+    {
+      "id": "como-desinfectar-en-agua-fria",
+      "heading": "Cómo higienizar sábanas delicadas que solo admiten 30 °C",
+      "level": 2,
+      "paragraphs": [
+        "Si duermes con sábanas de Tencel, bambú o algodón oscuro pero quieres desinfección extra, añade un tapón de desinfectante textil sin lejía en el cajetín del suavizante o tiende las sábanas al aire libre (al sol en blancos, a la sombra en colores) para aprovechar la ventilación natural."
+      ]
+    },
+    {
+      "id": "primer-lavado-al-estrenar-sabanas",
+      "heading": "El primer lavado al estrenar: cómo quitar el apresto sin encoger",
+      "level": 2,
+      "paragraphs": [
+        "Todas las sábanas nuevas deben lavarse antes de estrenarlas para eliminar el polvo de fabricación y el apresto textil. En ese primer lavado, selecciona siempre agua fría o máximo 30 °C con un ciclo corto y media dosis de detergente líquido.",
+        "Si estrenas algodón percal o lino y lo notas ligeramente rígido, añade medio vaso de vinagre blanco de limpieza en el cajetín del suavizante durante ese primer ciclo: ayuda a abrir la fibra natural desde el día uno y fija los tintes oscuros sin dejar ningún olor.",
+        "Aprovecha también para lavar por separado los colores intensos (azul marino, burdeos o verde bosque) durante los dos primeros lavados, evitando que cualquier exceso de tinte manche fundas claras."
+      ]
+    },
+    {
+      "id": "como-cargar-el-tambor-y-evitar-arrugas",
+      "heading": "Carga del tambor y trucos para que salgan con menos arrugas",
+      "level": 2,
+      "paragraphs": [
+        "Llenar la lavadora hasta arriba con dos juegos completos de sábanas impide que el agua circule bien y machaca las fibras formando arrugas imposibles de quitar. Lava un solo juego de cama por ciclo (bajera, encimera y fundas) para que las piezas floten con holgura.",
+        "Además, evita dejar las sábanas húmedas dentro del tambor una vez terminado el programa: sácalas en los primeros 15 minutos, sacúdelas de esquina a esquina y tiéndelas bien estiradas para ahorrar planchado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis sábanas de algodón encogieron aunque las lavé a 40 °C?",
+      "answer": "Casi siempre ocurre en el primer lavado porque la fibra de algodón sin preencoger se contrae entre un 2 % y un 4 % al mojarse por primera vez, o bien por usar secadora a temperatura alta justo después."
+    },
+    {
+      "question": "¿Puedo lavar las sábanas junto con las toallas de baño?",
+      "answer": "No es buena idea. Las toallas pesan mucho mojadas, sueltan pelusa que se pega a las sábanas (especialmente a la microfibra y la franela) y su rizo áspero desgasta la superficie del percal o el satén."
+    },
+    {
+      "question": "¿Qué temperatura destruye la goma de la sábana bajera?",
+      "answer": "El elástico interior de látex o elastano empieza a cristalizarse y perder elasticidad cuando se expone de forma repetida a lavados de 60–90 °C y secadoras muy calientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-cama-tensores-sabanas",
+    "bed-scrunchie-tensor-360-sabana-bajera",
+    "como-blanquear-sabanas-amarillas-percarbonato-sin-lejia",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 157,
+  "slug": "marca-mash-almohadas-nordicos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "almohadas-fundas-descanso",
+  "title": "Almohadas y Nórdicos Mash: Comparativa Allerban, ViscoMash y Fibra",
+  "metaDescription": "Qué modelo de Mash elegir según tu postura y alergias: comparamos Allerban, ViscoMash Gel, Suprelle Memory y Ergofibra.",
+  "primaryKeyword": "mash almohadas catalogo opiniones",
+  "secondaryKeywords": [
+    "mash almohadas catalogo opiniones",
+    "mash allerban amazon",
+    "comparativa almohadas fundas descanso",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Almohadas y Nórdicos Mash: Comparativa Allerban, ViscoMash y Fibra",
+  "amazonBrandsModels": [
+    "Mash Allerban",
+    "Mash ViscoMash Gel",
+    "Mash Suprelle Memory"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Fibra Hueca Siliconada Dacron, Viscoelástica Perforada y Gel",
+    "threadOrGsm": "Firmeza baja, media y media-alta según modelo",
+    "pocketDepth": "Medidas españolas estándar: 70, 75, 90, 105, 135 y 150 cm",
+    "thermalFeel": "Fresca en gel/fibra; adaptable y más cálida en viscoelástica",
+    "keyAlert": "Mash Allerban incluye tratamiento antiácaros, antibacteriano y antihongos lavable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Mash en Amazon España, la almohada Mash Allerban es la mejor opción para alérgicos y quienes duermen boca arriba o cambian de postura gracias a su fibra lavable antiácaros de firmeza media. Mash ViscoMash Gel destaca si duermes de lado, necesitas soporte cervical firme y pasas calor, mientras que Mash Suprelle Memory ofrece una sensación híbrida esponjosa entre pluma sintética y memoria.",
+  "comparisonTable": {
+    "caption": "Catálogo de almohadas Mash en Amazon: comparativa por núcleo y postura",
+    "headers": [
+      "Modelo Mash",
+      "Núcleo",
+      "Firmeza",
+      "Postura ideal",
+      "Lavable el núcleo",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Mash Allerban",
+        "Fibra hueca Dacron Allerban",
+        "Media",
+        "Boca arriba / Mixta",
+        "Sí (40 °C)",
+        "24 € – 36 €"
+      ],
+      [
+        "Mash ViscoMash Gel",
+        "Viscoelástica perforada + partículas gel",
+        "Media-Alta",
+        "De lado / Boca arriba",
+        "Solo funda exterior",
+        "42 € – 62 €"
+      ],
+      [
+        "Mash Suprelle Memory",
+        "Microfibra Suprelle + copos visco",
+        "Media-Suave",
+        "Todas / Boca abajo",
+        "Solo funda exterior",
+        "34 € – 48 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mash Almohada de Fibra Allerban",
+      "badge": "Mejor para alergias y uso diario",
+      "bestFor": "Personas con alergia a los ácaros, durmientes boca arriba y quienes lavan la almohada entera",
+      "fabricComposition": "Funda exterior 100 % algodón con tratamiento Sanitized + relleno fibra hueca siliconada Allerban",
+      "threadCountOrGsm": "Firmeza media / Altura ~15–16 cm",
+      "pocketDepthCm": "Disponible en 70, 75, 90, 105, 135 y 150 cm",
+      "careTemp": "Lavable íntegramente a 40 °C en lavadora",
+      "priceRange": "24 € – 36 € / $26 – $40 USD",
+      "keySpecs": [
+        "Tratamiento Allerban eficaz contra ácaros, bacterias y hongos",
+        "Doble funda con cremallera en 100 % algodón transpirable",
+        "Recuperación rápida tras comprimirse durante la noche"
+      ],
+      "pros": [
+        "Se puede lavar entera en casa sin perder sus propiedades antiácaros",
+        "Muy fresca y transpirable gracias a la funda de algodón",
+        "Precio muy razonable para su durabilidad"
+      ],
+      "cons": [
+        "Con el paso de 2–3 años la fibra pierde algo de altura inicial",
+        "Puede resultar ligeramente blanda para personas muy anchas de hombros que duermen de lado"
+      ],
+      "analysis": "Mash Allerban es una de las almohadas más recomendadas por alergólogos y usuarios en España por una razón práctica: combina el frescor del algodón exterior con una fibra hueca siliconada de Dacron que incorpora el tratamiento antiácaros dentro de la propia fibra, no solo en la tela exterior. Esto significa que puedes meter la almohada completa en la lavadora a 40 °C varias veces al año sin que desaparezca la protección. Al tacto es esponjosa, ligera y de firmeza media, acogiendo la cabeza sin hundirse hasta el colchón. Para durmientes boca arriba o que alternan posturas, ofrece una alineación cervical muy natural desde la primera noche.",
+      "queryES": "Mash almohada Allerban",
+      "queryUS": "Mash Allerban anti-mite pillow"
+    },
+    {
+      "name": "Mash Almohada ViscoMash Gel",
+      "badge": "Mejor soporte cervical fresco",
+      "bestFor": "Durmientes de lado, personas con tensión cervical y calurosos que quieren viscoelástica",
+      "fabricComposition": "Núcleo 100 % viscoelástico perforado con partículas de gel + doble funda algodón/poliéster",
+      "threadCountOrGsm": "Firmeza media-alta / Altura ~14 cm",
+      "pocketDepthCm": "Medidas de 70, 75, 90, 105, 135 y 150 cm",
+      "careTemp": "Funda exterior lavable a 40 °C (núcleo no lavable)",
+      "priceRange": "42 € – 62 € / $46 – $68 USD",
+      "keySpecs": [
+        "Canales de ventilación perforados en todo el bloque viscoelástico",
+        "Partículas de gel termorregulador que disipan el calor acumulado",
+        "Funda interior protectora y funda exterior con cremallera"
+      ],
+      "pros": [
+        "Mantiene el cuello alineado al dormir de lado sin ceder en exceso",
+        "Mucho más fresca que una almohada viscoelástica maciza tradicional",
+        "No se deforma ni necesita ahuecarse cada mañana"
+      ],
+      "cons": [
+        "El bloque interior no se puede meter en la lavadora",
+        "Demasiado alta y firme para quien duerme boca abajo"
+      ],
+      "analysis": "Quien ha probado una almohada viscoelástica barata sabe que su mayor defecto suele ser el calor en la nuca a mitad de la madrugada. Mash ViscoMash Gel ataca ese problema por dos vías: perfora el bloque viscoelástico para facilitar el flujo de aire vertical y añade partículas de gel que absorben el exceso térmico durante las primeras horas de sueño. Su firmeza media-alta rellena perfectamente el hueco entre el hombro y la oreja cuando duermes de lado, aliviando la presión en el trapecio. Es la elección más sólida de la marca si buscas ergonomía estable durante años.",
+      "queryES": "Mash almohada ViscoMash Gel",
+      "queryUS": "Mash ViscoMash Gel memory foam pillow"
+    },
+    {
+      "name": "Mash Almohada Suprelle Memory",
+      "badge": "Tacto híbrido esponjoso",
+      "bestFor": "Quienes dudan entre fibra suave y viscoelástica adaptable",
+      "fabricComposition": "Relleno combinado de microfibra Suprelle y copos de espuma viscoelástica + funda algodón",
+      "threadCountOrGsm": "Firmeza media-suave",
+      "pocketDepthCm": "Medidas de 70, 75, 90, 135 y 150 cm",
+      "careTemp": "Funda exterior lavable a 40 °C",
+      "priceRange": "34 € – 48 € / $38 – $52 USD",
+      "keySpecs": [
+        "Sensación envolvente similar al plumón pero con retorno lento",
+        "Núcleo moldeable que se adapta al contorno de cabeza y cuello",
+        "Funda exterior de 100 % algodón transpirable"
+      ],
+      "pros": [
+        "Acogida muy mullida sin el rebote rígido de la viscoelástica en bloque",
+        "Buena opción para quienes cambian mucho de postura",
+        "Transpira mejor que un bloque compacto de espuma"
+      ],
+      "cons": [
+        "Menos soporte firme para hombros muy anchos",
+        "No admite lavado completo del núcleo en lavadora"
+      ],
+      "analysis": "Mash Suprelle Memory ocupa un espacio muy interesante para quienes rechazan la rigidez de un bloque viscoelástico sólido pero sienten que una almohada de fibra normal se aplasta demasiado rápido. Al mezclar microfibra hueca de alta suavidad con copos viscoelásticos, permite ahuecar la almohada y adaptarla al gusto antes de dormir, ofreciendo un descanso mullido y silencioso.",
+      "queryES": "Mash almohada Suprelle Memory",
+      "queryUS": "Mash Suprelle Memory pillow"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-almohada-mash-por-postura",
+      "heading": "Cómo elegir tu almohada Mash según cómo duermes",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una almohada Mash en Amazon es fijarse solo en la fama del modelo sin cruzarlo con tu postura predominante y la firmeza de tu colchón.",
+        "Si tu colchón es blando y tu hombro se hunde en él, necesitas una almohada algo más baja; si tu colchón es muy firme, necesitarás mayor altura y densidad para no forzar las cervicales."
+      ],
+      "bullets": [
+        "Duermes de lado: ViscoMash Gel (firmeza media-alta) mantiene la columna recta.",
+        "Duermes boca arriba o cambias mucho: Mash Allerban o Suprelle Memory (firmeza media).",
+        "Duermes boca abajo: evita ViscoMash Gel; busca la gama Mash Ergofibra baja o modelos de firmeza suave."
+      ],
+      "callout": {
+        "label": "Nota sobre rellenos nórdicos Mash",
+        "text": "Mash también fabrica nórdicos con la misma fibra Allerban (150 g, 250 g y Dúo) muy recomendables para camas infantiles y personas alérgicas al plumón."
+      }
+    },
+    {
+      "id": "almohada-larga-o-dos-individuales",
+      "heading": "Almohada corrida de 135/150 cm vs dos almohadas individuales de 70/75 cm",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo español de Mash mantiene todas las medidas tradicionales, desde 70 cm hasta 150 cm de largo. Aunque mucha gente sigue comprando una almohada corrida para cama de matrimonio, en modelos viscoelásticos como ViscoMash Gel casi siempre compensa comprar dos individuales de 70 o 75 cm.",
+        "Con dos almohadas independientes evitas que los movimientos de tu pareja transmitan vibraciones o tiren de tu lado de la almohada, y además cada uno puede elegir la firmeza que mejor se adapte a su cuello."
+      ]
+    },
+    {
+      "id": "mantenimiento-higiene-almohadas-mash",
+      "heading": "Cómo alargar la vida útil de tu almohada Mash",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en modelos con tratamiento antiácaros como Allerban, utilizar siempre un protector de almohada impermeable o de algodón tupido debajo de la funda decorativa multiplica por dos la vida del relleno.",
+        "En los modelos viscoelásticos (ViscoMash Gel y Suprelle Memory), recuerda que nunca debes mojar ni centrifugar el núcleo interior: lava solo la funda exterior con cremallera cada 15–30 días y airea el núcleo a la sombra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué modelo de Mash elegir en Amazon",
+    "paragraphs": [
+      "Mash ofrece una de las gamas más coherentes y fiables del mercado español en descanso hipoalergénico, con tallaje exacto para nuestras fundas de almohada de 70, 75 y 90 cm.",
+      "Si tienes alergia respiratoria, sudas por la noche o buscas una almohada lavable al completo por menos de 35 euros, Mash Allerban es la apuesta más práctica y equilibrada. Si por el contrario duermes principalmente de lado, sufres rigidez cervical al despertar o prefieres un soporte que no pierda altura con el paso de los meses, merece la pena invertir en Mash ViscoMash Gel.",
+      "Por último, para quienes buscan una sensación esponjosa tipo hotel que abrace la cabeza sin sensación de bloque duro, Mash Suprelle Memory ofrece ese punto intermedio tan agradecido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el tratamiento antiácaros de Mash Allerban?",
+      "answer": "Al estar integrado en la propia fibra Dacron Allerban y no ser un simple baño superficial, el efecto antiácaros y antibacteriano resiste lavados domésticos a 40 °C durante toda la vida útil recomendada de la almohada (unos 2 a 3 años)."
+    },
+    {
+      "question": "¿Qué medida de almohada Mash elijo para una cama de 150 cm?",
+      "answer": "Puedes elegir una almohada corrida de 150 cm o, mucho más recomendable para el descanso en pareja, dos almohadas individuales de 75 cm (o de 70 cm si prefieres algo más de holgura en las fundas)."
+    },
+    {
+      "question": "¿La almohada ViscoMash Gel huele al sacarla del paquete?",
+      "answer": "Como toda espuma viscoelástica nueva, puede desprender un ligero olor a fabricación durante las primeras 24–48 horas. Basta con quitar el plástico y dejarla airear en una habitación ventilada antes de usarla."
+    }
+  ],
+  "relatedSlugs": [
+    "coop-home-goods-original-almohada-ajustable",
+    "mash-allerban-vs-viscomash-gel-almohadas",
+    "mejores-almohadas-cervicales-viscoelasticas",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

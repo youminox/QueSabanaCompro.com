@@ -1,0 +1,226 @@
+{
+  "id": 82,
+  "slug": "equivalencia-camas-latinoamerica-plazas-queen-king",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidas-cuidado-accesorios-cama",
+  "title": "Equivalencia de Sábanas en Latinoamérica: 1, 1.5, 2 Plazas, Queen y King",
+  "metaDescription": "Cómo traducir medidas de Perú, Chile, Argentina, Colombia y México a tallas de Amazon.com (Twin, Full, Queen, King) sin fallar.",
+  "primaryKeyword": "medidas sabanas 1 plaza 1.5 plazas 2 plazas queen king",
+  "secondaryKeywords": [
+    "medidas sabanas 1 plaza 1.5 plazas 2 plazas queen king",
+    "mellanni iconic amazon",
+    "guia medidas cuidado accesorios cama",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Equivalencia de Sábanas en Latinoamérica: 1, 1.5, 2 Plazas, Queen y King",
+  "amazonBrandsModels": [
+    "Mellanni Iconic",
+    "California Design Den 400 Hilos"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Conversión de Tallas Latam <-> Amazon USA / Europa",
+    "threadOrGsm": "Válido para todo tipo de tejidos y gramajes",
+    "pocketDepth": "Atención especial a colchones de 25 a 38 cm",
+    "thermalFeel": "Comprueba siempre centímetros antes de elegir Twin/Full/Queen/King",
+    "keyAlert": "Una cama de '2 Plazas' en Chile/Perú/Argentina (135–150 cm) NO siempre equivale a Queen: mide el ancho exacto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Latinoamérica las tallas de cama varían por país: 1 plaza (80–90 cm) equivale aproximadamente a Twin; 1,5 plazas (105 cm) queda entre Twin XL y Full; 2 plazas (135–140 cm en Argentina/Colombia o 150 cm en Chile/Perú) corresponde a Full o Queen según el ancho exacto. Antes de comprar en Amazon.com, mide ancho, largo y altura de tu colchón en centímetros.",
+  "products": [
+    {
+      "name": "Mellanni Iconic Juego de Sábanas Microfibra (Tallaje USA)",
+      "badge": "Elástico adaptable 360°",
+      "bestFor": "Compradores de Latinoamérica que piden en Amazon.com y necesitan margen elástico flexible",
+      "fabricComposition": "100 % microfibra de poliéster doblemente cepillada",
+      "threadCountOrGsm": "90–100 GSM",
+      "pocketDepthCm": "Hasta 40 cm (16 pulgadas)",
+      "careTemp": "Lavado en frío, secado rápido",
+      "priceRange": "30 € – 45 € / $29 – $42 USD",
+      "keySpecs": [
+        "Goma elástica perimetral continua que recoge sobrantes de 3–5 cm",
+        "Disponible en Twin, Twin XL, Full, Queen, King y Cal King",
+        "Pack completo: bajera + encimera + fundas de almohada"
+      ],
+      "pros": [
+        "Se adapta bien si tu colchón de 2 plazas mide 140 × 190 cm (talla Full)",
+        "Muy ligera para envíos internacionales"
+      ],
+      "cons": [
+        "Menos transpirable en climas tropicales muy húmedos que el algodón"
+      ],
+      "analysis": "Mellanni Iconic es una de las opciones más vendidas en Amazon.com para Latinoamérica porque su elástico de 360° y sus bolsillos de 40 cm perdonan pequeñas diferencias entre las medidas locales y el estándar estadounidense.",
+      "queryES": "Mellanni sabanas microfibra",
+      "queryUS": "Mellanni Iconic bed sheet set"
+    },
+    {
+      "name": "California Design Den 400 Hilos Algodón (Tallaje USA)",
+      "badge": "Algodón fresco para Latam",
+      "bestFor": "Climas cálidos o húmedos (Caribe, México, Colombia, costa de Perú) con camas Full, Queen o King",
+      "fabricComposition": "100 % algodón de fibra larga en satén",
+      "threadCountOrGsm": "400 hilos reales",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 30–40 °C",
+      "priceRange": "45 € – 65 € / $45 – $65 USD",
+      "keySpecs": [
+        "Etiquetas de cabecera/pies para colocar la bajera sin confusiones",
+        "Tejido natural transpirable certificada OEKO-TEX",
+        "Tallaje exacto USA: Twin, Full, Queen, King"
+      ],
+      "pros": [
+        "Ideal para colchones altos con pillow-top",
+        "Mucho más fresca que cualquier microfibra"
+      ],
+      "cons": [
+        "Requiere revisar si tu cama de 2 plazas es 140 cm (Full) o 150 cm (Queen)"
+      ],
+      "analysis": "Si buscas algodón puro en Amazon.com para una cama Queen o King en Latinoamérica, California Design Den ofrece una confección robusta con bolsillo profundo y una transpirabilidad muy superior al poliéster.",
+      "queryES": "California Design Den 400 hilos sabanas",
+      "queryUS": "California Design Den 400 Thread Count Sheet Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-varia-el-tamano-segun-pais",
+      "heading": "Por qué '2 plazas' no mide lo mismo en Chile, Argentina, Perú o México",
+      "level": 2,
+      "paragraphs": [
+        "Comprar sábanas en Amazon desde Latinoamérica tiene un obstáculo clásico: la plataforma utiliza casi siempre el estándar estadounidense (Twin, Full, Queen, King), mientras que los fabricantes locales de colchones trabajan con centímetros y nombres por plazas.",
+        "El problema se agrava porque '2 plazas' en Argentina suele medir 140 × 190 cm, mientras que en Chile y Perú muchas camas de '2 plazas' alcanzan los 150 × 200 cm (prácticamente una Queen). Si pides sin medir con cinta métrica, es fácil terminar con una bajera que queda corta o hace bolsas."
+      ],
+      "bullets": [
+        "México, Colombia y Centroamérica: siguen muy de cerca el estándar USA (Individual/Twin, Matrimonial/Full, Queen, King).",
+        "Argentina y Uruguay: usan 1 plaza (80–90 cm), 1 plaza y media (100–105 cm), 2 plazas (140 cm), Queen (160 cm) y King (180–200 cm).",
+        "Chile y Perú: 1 plaza (90 cm), 1,5 plazas (105 cm), 2 plazas (150 cm), Queen (160 cm) y King (180–200 cm)."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-latam-amazon",
+      "heading": "Tabla de equivalencias: Plazas de Latinoamérica a tallas de Amazon.com",
+      "level": 2,
+      "paragraphs": [
+        "Usa la siguiente matriz para traducir las medidas reales de tu colchón a la talla estadounidense correspondiente antes de añadir al carrito."
+      ],
+      "table": {
+        "caption": "Conversión de camas en Latinoamérica a tallas USA de Amazon",
+        "headers": [
+          "Nombre en Latam",
+          "Medida habitual colchón (cm)",
+          "Talla Amazon USA recomendada",
+          "Medida talla USA (cm)",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "1 Plaza / Sencilla",
+            "80–90 × 190 cm",
+            "Twin",
+            "99 × 190 cm",
+            "Sobra un poco de ancho; remeter debajo"
+          ],
+          [
+            "1,5 Plazas",
+            "105 × 190–200 cm",
+            "Twin XL (largo) o Full",
+            "99 × 203 / 137 × 190 cm",
+            "Twin XL si mide 200 cm de largo y es fino"
+          ],
+          [
+            "2 Plazas / Matrimonial",
+            "135–140 × 190 cm",
+            "Full",
+            "137 × 190 cm",
+            "Encaje casi exacto en Argentina/México/Colombia"
+          ],
+          [
+            "2 Plazas ancha / Queen",
+            "150–160 × 200 cm",
+            "Queen",
+            "152 × 203 cm",
+            "Ideal para Chile/Perú 2 plazas (150 cm) y Queen"
+          ],
+          [
+            "King (Sudamérica)",
+            "180 × 200 cm",
+            "King (o EU 180)",
+            "193 × 203 cm",
+            "La King USA es 13 cm más ancha; usar tensores"
+          ],
+          [
+            "Super King",
+            "200 × 200 cm",
+            "King / California King",
+            "193 × 203 / 183 × 213 cm",
+            "Comprueba largo y alto antes de pedir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-caso-especial-1-5-plazas-y-king-180",
+      "heading": "Los dos puntos conflictivos: 1,5 plazas y cama de 180 cm",
+      "level": 2,
+      "paragraphs": [
+        "La cama de 1,5 plazas (105 cm de ancho) no existe en el catálogo estándar estadounidense. Si compras una bajera Twin (99 cm de ancho) para un colchón de 105 cm y 28 cm de alto, las costuras quedarán muy tirantes. En ese caso, suele funcionar mejor una talla Full (137 cm) remetiendo el sobrante o usando tensores elásticos por debajo.",
+        "Algo similar pasa con el King de 180 × 200 cm muy común en Argentina, Chile y Perú: la talla King americana mide 193 × 203 cm, así que te sobrarán unos 13 cm de ancho. Si tu colchón es muy alto (32–36 cm), ese sobrante se absorbe bastante bien; si es bajo (22 cm), necesitarás pinzas tensoras para que no forme arrugas."
+      ],
+      "callout": {
+        "label": "Consejo para envío internacional",
+        "text": "Antes de pagar envío a tu país en Amazon, mide el alto total del colchón con topper incluido: la profundidad de bolsillo (pocket depth) debe superar en al menos 5 cm la altura del colchón."
+      }
+    },
+    {
+      "id": "fundas-de-almohada-en-packs-usa",
+      "heading": "Ojo con el tamaño de las fundas de almohada incluidas",
+      "level": 2,
+      "paragraphs": [
+        "Los juegos de sábanas de Amazon.com incluyen siempre dos fundas individuales (una sola en talla Twin/Twin XL). Las tallas Twin, Full y Queen traen fundas Standard/Queen de 51 × 76 cm aproximadamente, mientras que los sets King incluyen fundas King de 51 × 91 cm.",
+        "Si en tu país utilizas almohadas estándar de 50 × 70 cm, las fundas Queen americanas te quedarán cómodas con un ligero margen en el extremo. En cambio, si usas almohadas King muy largas de 90 cm sobre una cama Queen, tendrás que comprar un par de fundas King sueltas aparte."
+      ]
+    },
+    {
+      "id": "checklist-antes-de-comprar-amazon",
+      "heading": "Checklist rápido de 30 segundos antes de confirmar el pedido",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar devoluciones internacionales costosas, comprueba estos cuatro puntos en la ficha del producto:"
+      ],
+      "bullets": [
+        "Mide ancho × largo × alto del colchón en centímetros con un metro físico.",
+        "Verifica si el juego incluye sábana encimera (Flat Sheet) además de la bajera (Fitted Sheet).",
+        "Elige elástico completo 360° si tu colchón está en una medida intermedia (como 140 o 150 cm).",
+        "Revisa el peso del paquete si utilizas casillero internacional o courier en tu país."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una sábana Full sirve para una cama de 2 plazas de 150 cm?",
+      "answer": "No es recomendable si el colchón mide más de 22 cm de alto: la talla Full mide 137 cm de ancho y quedará demasiado tensa en 150 cm. Para 150 × 200 cm debes elegir talla Queen (152 × 203 cm)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre King y California King en Amazon?",
+      "answer": "La King estándar (Eastern King) mide 193 × 203 cm (más ancha), mientras que la California King mide 183 × 213 cm (más estrecha y más larga). Si tu cama mide 180 × 200 cm, la California King suele sobrar menos de ancho, aunque sobrarán 13 cm de largo."
+    },
+    {
+      "question": "¿Todas las sábanas de Amazon.com traen sábana superior (encimera)?",
+      "answer": "Casi todos los 'Sheet Sets' americanos de 3 o 4 piezas incluyen bajera (fitted), encimera (flat) y funda(s) de almohada. Si solo buscas funda nórdica, en inglés debes buscar 'Duvet Cover Set'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-cama-tensores-sabanas",
+    "bed-scrunchie-tensor-360-sabana-bajera",
+    "como-blanquear-sabanas-amarillas-percarbonato-sin-lejia",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

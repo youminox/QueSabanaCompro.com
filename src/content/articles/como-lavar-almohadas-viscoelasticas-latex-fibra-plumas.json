@@ -1,0 +1,209 @@
+{
+  "id": 59,
+  "slug": "como-lavar-almohadas-viscoelasticas-latex-fibra-plumas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "almohadas-fundas-descanso",
+  "title": "Cómo Lavar Almohadas de Fibra, Plumas, Viscoelástica y Látex",
+  "metaDescription": "Cuáles pueden entrar en lavadora y cómo limpiar en seco con bicarbonato y espuma suave las viscoelásticas sin destruir el núcleo.",
+  "primaryKeyword": "como lavar almohadas viscoelasticas fibra latex",
+  "secondaryKeywords": [
+    "como lavar almohadas viscoelasticas fibra latex",
+    "mash allerban fibra amazon",
+    "guia almohadas fundas descanso",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Cómo Lavar Almohadas de Fibra, Plumas, Viscoelástica y Látex",
+  "amazonBrandsModels": [
+    "Mash Allerban Fibra",
+    "Pikolin Home Visco Cervical"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Guía de lavado según núcleo: Fibra, Plumas/Plumón, Viscoelástica y Látex",
+    "threadOrGsm": "Frecuencia ideal: fundas cada 7–15 días | núcleos cada 3–6 meses",
+    "pocketDepth": "Aplica a almohadas estándar, cervicales y de lectura",
+    "thermalFeel": "Mantener el núcleo seco y limpio reduce ácaros y malos olores",
+    "keyAlert": "NUNCA metas un bloque sólido de viscoelástica o látex en la lavadora ni lo escurras retorciéndolo: se desgarra por dentro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo las almohadas de fibra hueca y las de plumas o plumón pueden entrar en la lavadora (en ciclo suave, con detergente líquido y sin suavizante). Las almohadas viscoelásticas y de látex NO se lavan nunca a máquina porque el agua y el centrifugado rompen su estructura celular; deben limpiarse en superficie con paño húmedo, jabón neutro y bicarbonato, lavando únicamente sus fundas exteriores.",
+  "products": [
+    {
+      "name": "Mash Almohada Allerban Fibra Lavable 40 °C",
+      "badge": "La más fácil de lavar",
+      "bestFor": "Quienes necesitan meter la almohada entera en la lavadora por alergias o sudoración",
+      "fabricComposition": "Doble funda 100 % algodón + fibra Dacron Allerban",
+      "threadCountOrGsm": "Firmeza media lavable",
+      "pocketDepthCm": "70 a 150 cm",
+      "careTemp": "Lavadora 40 °C (núcleo y funda)",
+      "priceRange": "24 € – 38 € / $28 – $44 USD",
+      "keySpecs": [
+        "Resiste lavados completos sin apelmazarse",
+        "Funda exterior con cremallera para lavado frecuente",
+        "Tratamiento antiácaros integrado"
+      ],
+      "pros": [
+        "Higiene integral real sin riesgo de dañar el núcleo",
+        "Secado rápido en horizontal"
+      ],
+      "cons": [
+        "Menor sujeción cervical rígida que una viscoelástica"
+      ],
+      "analysis": "Si tu prioridad es la limpieza profunda frecuente, la Mash Allerban de fibra hueca es mucho más práctica que cualquier espuma: tanto la funda como el relleno aguantan ciclos a 40 °C en casa sin perder su tratamiento antiácaros.",
+      "queryES": "Mash almohada allerban fibra",
+      "queryUS": "washable hypoallergenic fiber bed pillow"
+    },
+    {
+      "name": "Pikolin Home Almohada Viscoelástica Desenfundable",
+      "badge": "Viscoelástica con doble funda",
+      "bestFor": "Quienes buscan soporte cervical pero quieren proteger al máximo el núcleo no lavable",
+      "fabricComposition": "Núcleo 100 % viscoelástico + doble funda transpirable",
+      "threadCountOrGsm": "Firmeza media",
+      "pocketDepthCm": "70 a 150 cm",
+      "careTemp": "Solo funda exterior lavable a 40 °C",
+      "priceRange": "32 € – 48 € / $38 – $55 USD",
+      "keySpecs": [
+        "Funda interior protectora + funda exterior lavable con cremallera",
+        "Núcleo perforado para mayor ventilación",
+        "Tratamiento higiénico en tejido exterior"
+      ],
+      "pros": [
+        "La doble funda frena el sudor antes de que manche la espuma",
+        "Mantiene la ergonomía cervical intacta"
+      ],
+      "cons": [
+        "El núcleo interior nunca debe sumergirse en agua"
+      ],
+      "analysis": "En almohadas viscoelásticas como la Pikolin Home, la clave para no tener que lavar el núcleo es precisamente contar con doble funda y añadir un protector impermeable transpirable si sudas mucho.",
+      "queryES": "Pikolin Home almohada viscoelastica",
+      "queryUS": "removable cover memory foam cervical pillow"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-rapida-segun-material",
+      "heading": "Resumen rápido: qué admite lavadora y qué debe limpiarse en seco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter una almohada en el tambor, revisa siempre la etiqueta del fabricante. Cada núcleo reacciona de forma completamente distinta al agua, al centrifugado y al calor."
+      ],
+      "table": {
+        "caption": "Protocolo seguro de lavado según el material del núcleo",
+        "headers": [
+          "Tipo de almohada",
+          "¿Admite lavadora?",
+          "Temperatura máxima",
+          "Secado recomendado"
+        ],
+        "rows": [
+          [
+            "Fibra hueca siliconada",
+            "Sí (núcleo y funda)",
+            "30–40 °C",
+            "Horizontal al aire o secadora baja"
+          ],
+          [
+            "Plumas / Plumón natural",
+            "Sí (ciclo delicado)",
+            "30 °C",
+            "Secadora baja con pelotas de tenis"
+          ],
+          [
+            "Viscoelástica (bloque)",
+            "NO (solo funda)",
+            "Paño húmedo en núcleo",
+            "Sombra total (nunca sol directo)"
+          ],
+          [
+            "Viscoelástica triturada",
+            "Solo funda (salvo indicación)",
+            "Limpieza puntual",
+            "Aireado en sombra"
+          ],
+          [
+            "Látex natural o sintético",
+            "NO (solo funda)",
+            "Paño húmedo muy escurrido",
+            "Sombra ventilada (el sol lo cuartea)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-limpiar-almohada-viscoelastica-y-latex",
+      "heading": "Paso a paso para limpiar almohadas viscoelásticas y de látex sin romperlas",
+      "level": 2,
+      "paragraphs": [
+        "La espuma viscoelástica y el látex actúan como esponjas densas: si las empapas bajo el grifo o las metes en la lavadora, absorben varios kilos de agua y al intentar levantarlas o centrifugarlas se desgarran por su propio peso. Además, la humedad atrapada en el centro tarda días en evaporarse y genera moho.",
+        "Para higienizar el núcleo sin dañarlo, retira todas las fundas (lávalas aparte a 40 °C) y sigue este método en seco o semihúmedo."
+      ],
+      "bullets": [
+        "Aspira suavemente ambas caras del núcleo con el cepillo de tapicería para retirar polvo y piel muerta.",
+        "Si hay olor o manchas leves de sudor, espolvorea bicarbonato sódico por toda la superficie, déjalo actuar 1–2 horas y vuelve a aspirar.",
+        "Para manchas puntuales, frota con un paño de microfibra apenas humedecido en agua tibia con unas gotas de jabón neutro, sin empapar.",
+        "Deja secar completamente en un lugar ventilado y siempre a la sombra antes de volver a poner la funda."
+      ],
+      "callout": {
+        "label": "Prohibido el sol directo",
+        "text": "Nunca pongas una almohada de látex o viscoelástica al sol para airearla: los rayos UV oxidan y resecan la espuma, haciéndola quebradiza."
+      }
+    },
+    {
+      "id": "como-lavar-almohadas-de-fibra-y-plumas",
+      "heading": "Cómo lavar almohadas de fibra o plumón en lavadora sin que se deformen",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que el tambor de la lavadora se desequilibre durante el centrifugado, conviene lavar dos almohadas a la vez (una frente a otra) o añadir dos toallas blancas limpias para compensar el peso.",
+        "Utiliza un tercio de la dosis habitual de detergente líquido suave —el exceso de espuma cuesta mucho aclararlo del interior— y programa un aclarado extra. Nunca uses suavizante, ya que apelmaza tanto la silicona de la fibra como los copos naturales de plumón."
+      ]
+    },
+    {
+      "id": "quitar-manchas-amarillas-sudor",
+      "heading": "Cómo prevenir y tratar las manchas amarillas de sudor",
+      "level": 2,
+      "paragraphs": [
+        "El tono amarillento de las almohadas aparece por la combinación de sudor nocturno, aceites naturales del cabello y saliva. Cuando la mancha está en la funda exterior lavable, un remojo de 30 minutos con percarbonato de sodio en agua templada devuelve el blanco sin dañar el algodón.",
+        "Para que el sudor no llegue nunca al núcleo viscoelástico, la solución más eficaz cuesta menos de 12 euros: colocar un protector de almohada impermeable y transpirable de Tencel o algodón entre el núcleo y la funda de la sábana."
+      ]
+    },
+    {
+      "id": "cuando-toca-renovar-almohada",
+      "heading": "Señales claras de que tu almohada ya no se recupera con un lavado",
+      "level": 2,
+      "paragraphs": [
+        "Lavar una almohada mejora la higiene, pero no devuelve la firmeza perdida a los materiales fatigados. Si doblas tu almohada de fibra por la mitad y al soltarla no vuelve sola a su posición plana, el relleno ha perdido su resiliencia.",
+        "En viscoelástica y látex, si notas grietas profundas, olor persistente tras airearla o dolor cervical al despertar, es momento de jubilarla (habitualmente cada 2–3 años en fibra y 3–5 años en viscoelástica)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una almohada viscoelástica en la secadora solo con aire frío?",
+      "answer": "No es recomendable. Aunque uses aire frío, el golpeteo constante dentro del tambor puede fracturar la espuma o deformar las celdas cervicales."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que lavar la funda y la almohada?",
+      "answer": "La funda de la sábana debe lavarse cada semana; la funda protectora interior cada 2 o 4 semanas; y el núcleo (en almohadas de fibra o plumón) cada 3 a 6 meses."
+    },
+    {
+      "question": "¿Puedo usar lejía para blanquear una almohada de fibra?",
+      "answer": "No. La lejía debilita las fibras, amarillea los tejidos sintéticos con el tiempo y deja vapores irritantes difíciles de aclarar del relleno. Usa percarbonato de sodio o jabón neutro."
+    }
+  ],
+  "relatedSlugs": [
+    "coop-home-goods-original-almohada-ajustable",
+    "mash-allerban-vs-viscomash-gel-almohadas",
+    "mejores-almohadas-cervicales-viscoelasticas",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

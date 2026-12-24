@@ -1,0 +1,262 @@
+{
+  "id": 127,
+  "slug": "sabanas-termicas-coralina-nacarina-sedalina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sabanas-invierno-microfibra-tallas",
+  "title": "Mejores Sábanas Térmicas de Coralina, Nacarina y Sedalina",
+  "metaDescription": "Para dormitorios muy fríos en invierno: comparativa de sábanas polares ultrasuaves de Todocama, Burrito Blanco, Estela y Manterol.",
+  "primaryKeyword": "mejores sabanas coralina sedalina invierno",
+  "secondaryKeywords": [
+    "mejores sabanas coralina sedalina invierno",
+    "todocama coralina térmica amazon",
+    "comparativa sabanas invierno microfibra tallas",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): Mejores Sábanas Térmicas de Coralina, Nacarina y Sedalina",
+  "amazonBrandsModels": [
+    "Todocama Coralina Térmica",
+    "Burrito Blanco Coralina",
+    "Estela Nacarina",
+    "Manterol Sedalina"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Microfibra Térmica Perchada (Coralina / Nacarina / Sedalina)",
+    "threadOrGsm": "180 a 240 g/m² (según modelo)",
+    "pocketDepth": "28 a 32 cm (tallaje español de 90 a 180 cm)",
+    "thermalFeel": "Calor inmediato al contacto, cero sensación fría inicial",
+    "keyAlert": "No las laves nunca con suavizante ni a más de 30 °C: apelmaza el pelo térmico y reduce su esponjosidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores sábanas térmicas de invierno combinan un gramaje mínimo de 180–220 g/m² con tratamiento antibolitas en las dos caras. Todocama Coralina Térmica lidera en Amazon España por su relación calor-precio; Burrito Blanco Coralina destaca en durabilidad de gomas y medidas españolas; Estela Nacarina ofrece un pelo más fino y aterciopelado, mientras que Manterol Sedalina aporta la máxima densidad para casas sin calefacción.",
+  "comparisonTable": {
+    "caption": "Comparativa de sábanas de coralina, nacarina y sedalina en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de tejido",
+      "Gramaje aprox.",
+      "Altura bajera",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Todocama Coralina Térmica",
+        "Coralina doble cara",
+        "200 g/m²",
+        "Hasta 30 cm",
+        "28 € – 42 €"
+      ],
+      [
+        "Burrito Blanco Coralina",
+        "Coralina perchada",
+        "210–220 g/m²",
+        "Hasta 30 cm",
+        "39 € – 56 €"
+      ],
+      [
+        "Estela Nacarina",
+        "Nacarina microfibra fina",
+        "190–210 g/m²",
+        "Hasta 30 cm",
+        "35 € – 52 €"
+      ],
+      [
+        "Manterol Sedalina",
+        "Sedalina alta densidad",
+        "220–240 g/m²",
+        "Hasta 32 cm",
+        "44 € – 65 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Todocama Juego de Sábanas Coralina Térmica",
+      "badge": "Más vendida calidad-precio",
+      "bestFor": "Dormitorios fríos que buscan calor instantáneo al meterse en la cama sin gastar mucho",
+      "fabricComposition": "100 % poliéster microfibra coralina de doble perchado",
+      "threadCountOrGsm": "200 g/m²",
+      "pocketDepthCm": "Hasta 30 cm (largo 190/200 cm)",
+      "careTemp": "Lavado a 30 °C; secado rápido al aire",
+      "priceRange": "28 € – 42 € / $32 – $48 USD",
+      "keySpecs": [
+        "Juego completo de 3 o 4 piezas (bajera, encimera y fundas)",
+        "Tacto muy esponjoso por ambas caras",
+        "Disponible en 90, 105, 135, 150 y 180 cm"
+      ],
+      "pros": [
+        "Elimina por completo el golpe de frío al entrar entre las sábanas",
+        "Seca en apenas un par de horas incluso en invierno húmedo",
+        "Precio muy competitivo para camas de matrimonio"
+      ],
+      "cons": [
+        "Genera algo de electricidad estática si el ambiente es muy seco",
+        "Los diseños lisos son básicos frente a marcas textiles tradicionales"
+      ],
+      "analysis": "Todocama ha dado en el clavo con un juego de coralina sencillo, tupido y sorprendentemente económico. Con unos 200 gramos por metro cuadrado, retiene el calor corporal en cuestión de segundos sin resultar tan pesado como una manta gruesa. Al estar perchada por las dos caras, tanto el contacto con la piel como la superficie exterior mantienen esa suavidad acolchada que tanto se agradece en enero. Su punto fuerte en Amazon España es la disponibilidad en todas las tallas nacionales, incluidas las de 105 y 135 cm. No tiene los remates decorativos de marcas clásicas, pero en confort térmico puro rinde al mismo nivel por bastante menos dinero.",
+      "queryES": "Todocama juego sabanas coralina termica invierno",
+      "queryUS": "microplush coral fleece winter sheet set"
+    },
+    {
+      "name": "Burrito Blanco Juego de Sábanas Coralina",
+      "badge": "Mejor confección española",
+      "bestFor": "Quienes buscan gomas resistentes, tallaje exacto y diseños elegantes duraderos",
+      "fabricComposition": "100 % microfibra coralina peinada antibolitas",
+      "threadCountOrGsm": "210–220 g/m²",
+      "pocketDepthCm": "Hasta 30 cm",
+      "careTemp": "Lavado a 30 °C sin suavizante",
+      "priceRange": "39 € – 56 € / $45 – $65 USD",
+      "keySpecs": [
+        "Tratamiento antipilling en superficie de contacto",
+        "Elástico perimetral firme en la sábana bajera",
+        "Embozo de encimera bien rematado y estable"
+      ],
+      "pros": [
+        "No pierde pelo en los primeros lavados como las coralinas baratas",
+        "Colores y estampados invernales muy cuidados",
+        "Aguanta varias temporadas sin deformarse"
+      ],
+      "cons": [
+        "Precio entre 10 y 15 € superior a las gamas básicas",
+        "En colchones de 35 cm con topper queda justa la bajera"
+      ],
+      "analysis": "Burrito Blanco traslada su experiencia en sábanas de algodón al terreno térmico con una coralina de tacto más compacto y menos propensa a soltar pelusa. La diferencia respecto a juegos sin marca se percibe sobre todo tras cinco o seis lavadoras: el pelo sigue erguido y mullido, y las costuras de la sábana bajera mantienen la tensión sin ceder. Además, cuida mucho la estética del dormitorio con tonos empolvados y cenefas discretas que combinan fácil con edredones lisos. Es la compra recomendada si quieres un juego térmico que dure cuatro o cinco inviernos en perfecto estado.",
+      "queryES": "Burrito Blanco juego sabanas coralina",
+      "queryUS": "Burrito Blanco fleece winter sheet set"
+    },
+    {
+      "name": "Estela Juego de Sábanas Nacarina",
+      "badge": "Tacto más fino y sedoso",
+      "bestFor": "Personas que quieren calor invernal sin sensación peluda o abultada",
+      "fabricComposition": "100 % microfibra nacarina de filamento ultrafino",
+      "threadCountOrGsm": "190–210 g/m²",
+      "pocketDepthCm": "Hasta 30 cm",
+      "careTemp": "Lavado a 30 °C en programa suave",
+      "priceRange": "35 € – 52 € / $40 – $60 USD",
+      "keySpecs": [
+        "Pelo más corto, denso y aterciopelado que la coralina clásica",
+        "Menor volumen al doblar y guardar en el armario",
+        "Incluye bajera, encimera y funda(s) de almohada"
+      ],
+      "pros": [
+        "Textura aterciopelada muy agradable para pieles sensibles",
+        "No abulta en exceso dentro del tambor de la lavadora",
+        "Buen equilibrio térmico sin provocar sudoración excesiva"
+      ],
+      "cons": [
+        "Abriga ligeramente menos que una sedalina de 240 g/m²",
+        "Stock más limitado en medidas de 180 cm"
+      ],
+      "analysis": "La nacarina de Estela es el punto intermedio perfecto para quienes encuentran la coralina tradicional demasiado gruesa o 'peluda'. Sus filamentos son más finos y están más pegados a la trama, creando un acabado aterciopelado con un ligero reflejo nacarado. Al acostarte, la sensación térmica es cálida al instante, pero la caída de la sábana encimera sobre el cuerpo resulta más ligera y fluida. También supone una ventaja práctica en casa: ocupa menos espacio en la lavadora y en el cajón cuando llega la primavera. Ideal para pisos con calefacción moderada o zonas de costa húmedas.",
+      "queryES": "Estela juego sabanas nacarina invierno",
+      "queryUS": "velveteen plush microfleece sheet set"
+    },
+    {
+      "name": "Manterol Juego de Sábanas Sedalina",
+      "badge": "Máximo poder calorífico",
+      "bestFor": "Dormitorios muy fríos, casas de pueblo o personas extremadamente frioleras",
+      "fabricComposition": "100 % poliéster sedalina de alta densidad",
+      "threadCountOrGsm": "220–240 g/m²",
+      "pocketDepthCm": "Hasta 32 cm",
+      "careTemp": "Lavado a 30 °C; evitar plancha y suavizante",
+      "priceRange": "44 € – 65 € / $50 – $75 USD",
+      "keySpecs": [
+        "Fibra ultrasuave de pelo denso tipo terciopelo térmico",
+        "Gran capacidad aislante incluso con temperaturas bajo cero",
+        "Fabricación española con acabados de larga duración"
+      ],
+      "pros": [
+        "Calor envolvente superior que permite reducir el gramaje del nórdico",
+        "Tacto extremadamente suave, casi como una manta ligera",
+        "Altura de bajera ligeramente más generosa (32 cm)"
+      ],
+      "cons": [
+        "Puede dar demasiado calor en dormitorios con calefacción nocturna",
+        "Peso mayor al tender después del lavado"
+      ],
+      "analysis": "Manterol es sinónimo de abrigo textil en España, y su gama de sedalina representa el escalón más alto en densidad y suavidad dentro de las sábanas térmicas. A diferencia de la coralina básica, la sedalina utiliza un hilo micro-tupido que recuerda al terciopelo suave, reteniendo una cámara de aire caliente pegada al cuerpo. Es la elección indiscutible si duermes en una habitación orientada al norte, sin radiadores o en zonas de montaña donde el termómetro baja de 14 °C por la noche. Si sueles pasar calor a mitad de madrugada, te convendrá más una franela de algodón o una nacarina más ligera.",
+      "queryES": "Manterol juego sabanas sedalina invierno",
+      "queryUS": "Manterol heavy fleece winter sheet set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-coralina-nacarina-sedalina",
+      "heading": "Coralina, nacarina y sedalina: en qué se diferencian realmente",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las tres pertenecen a la familia de las sábanas térmicas de microfibra perchada, cada nombre comercial responde a un grosor de filamento y a una longitud de pelo distinta. Conocer esa diferencia evita comprar un tejido demasiado caluroso o más fino de lo que esperabas.",
+        "Todas comparten una gran ventaja frente al algodón de franela: no necesitan plancha, pesan poco para el calor que generan y se secan en una fracción del tiempo."
+      ],
+      "bullets": [
+        "Coralina: pelo medio y muy esponjoso; el estándar más equilibrado en calor y precio.",
+        "Nacarina: pelo más corto, fino y compacto, con brillo sutil y tacto aterciopelado.",
+        "Sedalina: la más densa y sedosa (220–240 g/m²); máxima suavidad y retención térmica."
+      ],
+      "callout": {
+        "label": "Comparación rápida",
+        "text": "Si vienes de sábanas de algodón y temes sentir demasiado agobio, empieza por nacarina; si pasas frío incluso con nórdico, ve directo a sedalina."
+      }
+    },
+    {
+      "id": "transpirabilidad-y-cuando-evitarlas",
+      "heading": "Cuándo elegir sábanas térmicas y cuándo apostar por franela de algodón",
+      "level": 2,
+      "paragraphs": [
+        "Las sábanas de coralina y sedalina son imbatibles para eliminar la sensación helada al meter los pies en la cama, pero al estar fabricadas en poliéster microfibra no gestionan la sudoración igual que una fibra natural.",
+        "Si tu habitación baja de 16 °C por la noche o tienes problemas circulatorios y pies fríos, su efecto aislante es una bendición. Por el contrario, si tienes sudores nocturnos, sofocos o duermes con calefacción alta, te resultará mucho más confortable una sábana de franela 100 % algodón peinado."
+      ]
+    },
+    {
+      "id": "trucos-lavado-cero-bolitas",
+      "heading": "Cómo lavar sábanas térmicas para que sigan suaves sin hacer bolitas",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido con la coralina y la sedalina es añadir suavizante pensando que quedarán aún más mullidas. En realidad, el suavizante deja una película cerosa sobre los microfilamentos sintéticos que los apelmaza, reduce su capacidad de retener aire caliente y favorece el mal olor.",
+        "Lávalas siempre solas —sin mezclar con vaqueros, cremalleras ni toallas— en agua fría o a 30 °C con detergente líquido normal. Si notas electricidad estática en invierno, basta con añadir medio vaso de vinagre blanco de limpieza en el cajetín del aclarado."
+      ],
+      "bullets": [
+        "Temperatura máxima: 30 °C.",
+        "Centrifugado medio (800–1000 rpm) para no machacar el pelo.",
+        "Prohibida la plancha y las secadoras a alta temperatura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu juego de sábanas de invierno",
+    "paragraphs": [
+      "Fíjate primero en el gramaje declarado (busca al menos 190–200 g/m² para que no claree ni se aplaste en un mes) y comprueba que el juego incluya las cuatro piezas habituales en España si usas encimera. En Amazon conviene revisar las medidas de la funda de almohada, ya que en camas de 135 y 150 cm algunos packs traen una funda corrida y otros dos fundas individuales de 75 cm.",
+      "Todocama Coralina Térmica es la compra más práctica si buscas calidez inmediata al mejor precio. Si prefieres acabados textiles más cuidados y mayor resistencia al lavado año tras año, Burrito Blanco Coralina o Manterol Sedalina justifican de sobra la pequeña diferencia de presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué da más calor: la franela de algodón o la coralina?",
+      "answer": "La coralina y la sedalina retienen el calor más rápido al contacto y dan una sensación térmica más intensa, pero la franela de algodón transpira mejor si sueles sudar."
+    },
+    {
+      "question": "¿Las sábanas de coralina encogen en la lavadora?",
+      "answer": "No, al ser 100 % microfibra de poliéster apenas encogen si se lavan a 30 °C y se secan al aire."
+    },
+    {
+      "question": "¿Se pueden usar con un relleno nórdico encima?",
+      "answer": "Sí, aunque si el nórdico es muy grueso (350–400 g/m²) y la habitación no es helada, puede resultar demasiado caluroso combinar ambos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sabanas-invierno-franela-coralina",
+    "mellanni-iconic-vs-utopia-bedding-microfibra",
+    "sabanas-bajeras-colchon-alto-bolsillo-profundo",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

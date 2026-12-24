@@ -1,0 +1,213 @@
+{
+  "id": 37,
+  "slug": "que-altura-firmeza-almohada-segun-postura-dormir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "almohadas-fundas-descanso",
+  "title": "Qué Altura y Firmeza de Almohada Elegir según tu Postura",
+  "metaDescription": "Guía biomecánica para alinear cabeza y columna si duermes de lado, boca arriba, boca abajo o cambias de postura.",
+  "primaryKeyword": "que altura y firmeza almohada elegir postura",
+  "secondaryKeywords": [
+    "que altura y firmeza almohada elegir postura",
+    "coop home goods original amazon",
+    "guia almohadas fundas descanso",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Qué Altura y Firmeza de Almohada Elegir según tu Postura",
+  "amazonBrandsModels": [
+    "Coop Home Goods Original",
+    "Mash ViscoMash Gel"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Viscoelástica Ajustable, Bloque Visco y Fibra Hueca",
+    "threadOrGsm": "Alturas desde 7 cm (baja) hasta 15 cm (alta)",
+    "pocketDepth": "Alineación cervical neutra en colchones blandos o firmes",
+    "thermalFeel": "De fresco perforado/bambú a acogida media viscoelástica",
+    "keyAlert": "La firmeza de tu colchón cambia la altura de almohada que necesitas: un colchón blando hunde el hombro y pide almohada más baja"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La almohada correcta debe mantener tu cabeza alineada con la columna vertebral sin inclinar el cuello hacia arriba ni dejarlo caer hacia abajo. Si duermes de lado necesitas altura media-alta (12–15 cm) y firmeza media-alta; boca arriba pide altura media (10–12 cm) y firmeza media; y boca abajo requiere una almohada muy baja (6–9 cm) y blanda.",
+  "products": [
+    {
+      "name": "Coop Home Goods Original (Almohada Ajustable)",
+      "badge": "Adaptable a cualquier postura",
+      "bestFor": "Quienes cambian de postura por la noche o no aciertan con una altura fija",
+      "fabricComposition": "Funda de rayón de bambú y poliéster; relleno de espuma viscoelástica triturada + microfibra",
+      "threadCountOrGsm": "Altura regulable (de 8 a 16 cm aprox.)",
+      "pocketDepthCm": "Disponible en Standard, Queen y King",
+      "careTemp": "Funda exterior lavable a 30–40 °C",
+      "priceRange": "70 € – 95 € / $65 – $85 USD",
+      "keySpecs": [
+        "Cremallera interior para quitar o añadir relleno hasta clavar tu altura",
+        "Incluye bolsa extra de espuma de repuesto",
+        "Certificación CertiPUR-US y Greenguard Gold"
+      ],
+      "pros": [
+        "Elimina el riesgo de comprar una almohada demasiado alta o demasiado baja",
+        "Mantiene buen soporte lateral sin resultar rígida como un bloque"
+      ],
+      "cons": [
+        "Precio superior al de una almohada viscoelástica convencional",
+        "Requiere un par de noches de ajuste sacando o metiendo relleno"
+      ],
+      "analysis": "El mayor problema de comprar una almohada online es no poder probar la altura en tu propio colchón. Coop Home Goods resuelve esa incertidumbre permitiendo abrir la cremallera y ajustar los centímetros exactos hasta que tu cuello quede recto.",
+      "queryES": "Coop Home Goods Original almohada ajustable",
+      "queryUS": "Coop Home Goods Original Adjustable Pillow"
+    },
+    {
+      "name": "Mash ViscoMash Gel (Bloque Viscoelástico)",
+      "badge": "Clásica española boca arriba / lado",
+      "bestFor": "Durmientes de espalda o costado que prefieren núcleo sólido firme y fresco",
+      "fabricComposition": "Núcleo viscoelástico perforado con partículas de gel; doble funda lavable",
+      "threadCountOrGsm": "Altura fija aprox. 13 cm (firmeza media)",
+      "pocketDepthCm": "Medidas españolas de 70, 75, 90, 105, 135 y 150 cm",
+      "careTemp": "Funda exterior lavable a 40 °C",
+      "priceRange": "38 € – 58 € / $45 – $65 USD",
+      "keySpecs": [
+        "Núcleo perforado para evacuar el calor de la cabeza",
+        "Disponible en largos españoles para cama individual o matrimonio",
+        "Firmeza estable que no se hunde durante la noche"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en medidas españolas",
+        "Acogida progresiva que alivia tensión cervical"
+      ],
+      "cons": [
+        "Demasiado alta para dormir boca abajo"
+      ],
+      "analysis": "Para quienes buscan una almohada de bloque viscoelástico tradicional en medidas españolas de 70 o 75 cm, Mash ViscoMash Gel ofrece una altura media-alta muy equilibrada y buena ventilación.",
+      "queryES": "Mash ViscoMash Gel almohada viscoelastica",
+      "queryUS": "memory foam gel pillow medium firm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-postura-altura-firmeza",
+      "heading": "Tabla biomecánica: altura y firmeza ideales según cómo duermes",
+      "level": 2,
+      "paragraphs": [
+        "Tu cuello no debería quedar ni flexionado hacia el pecho ni arqueado hacia atrás. Cuando la almohada es demasiado alta o demasiado baja durante siete horas seguidas, los músculos trapecios trabajan en tensión toda la noche y aparecen las contracturas matutinas.",
+        "Usa esta tabla como referencia principal según la postura en la que pasas más tiempo."
+      ],
+      "table": {
+        "caption": "Altura y firmeza recomendada según postura principal al dormir",
+        "headers": [
+          "Postura principal",
+          "Altura recomendada",
+          "Firmeza ideal",
+          "Objetivo postural"
+        ],
+        "rows": [
+          [
+            "De lado (lateral)",
+            "Media-alta (12 – 15 cm)",
+            "Media-alta",
+            "Rellenar el hueco exacto entre hombro y oreja"
+          ],
+          [
+            "Boca arriba (supino)",
+            "Media (10 – 12 cm)",
+            "Media",
+            "Sujetar la curva cervical sin empujar la barbilla al pecho"
+          ],
+          [
+            "Boca abajo (prono)",
+            "Baja (6 – 9 cm)",
+            "Blanda",
+            "Evitar hiperextensión y torsión forzada del cuello"
+          ],
+          [
+            "Mixta (cambia mucho)",
+            "Ajustable (10 – 13 cm)",
+            "Media adaptable",
+            "Ceder boca arriba y sostener al girar de lado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factor-colchon-y-hombros",
+      "heading": "El factor olvidado: el grosor de tus hombros y la dureza del colchón",
+      "level": 2,
+      "paragraphs": [
+        "Dos personas que duermen de lado pueden necesitar almohadas de distinta altura. La distancia desde el cuello hasta el borde exterior del hombro varía mucho según la complexión física, pero también según cuánto se hunda el hombro dentro del colchón.",
+        "En un colchón muy firme (como un látex duro o muelles firmes), el hombro apenas se hunde, así que necesitas una almohada más alta para mantener la cabeza horizontal. En cambio, en un colchón blando o con topper viscoelástico de 7 cm, el hombro se hunde varios centímetros y una almohada muy alta te torcerá el cuello hacia arriba."
+      ],
+      "callout": {
+        "label": "Prueba rápida del espejo",
+        "text": "Túmbate de lado en tu cama y pide a alguien que te haga una foto desde atrás: si tu nariz apunta hacia arriba o hacia el colchón, la altura de la almohada es incorrecta."
+      }
+    },
+    {
+      "id": "materiales-relleno-almohada",
+      "heading": "Viscoelástica, fibra hueca o látex: cuál mantiene mejor la altura",
+      "level": 2,
+      "paragraphs": [
+        "No basta con acertar la altura al sacar la almohada de la caja; también importa cuánto se comprime bajo el peso de la cabeza (unos 4,5 a 5 kg).",
+        "Las almohadas económicas de fibra hueca son muy frescas y blandas, pero pierden altura rápidamente a los pocos meses. La viscoelástica en bloque mantiene una altura constante y alivia muy bien las cervicales, mientras que la espuma viscoelástica triturada (como la de Coop Home Goods) combina esa estabilidad con la posibilidad de moldear y ajustar el grosor a medida."
+      ],
+      "bullets": [
+        "Si duermes boca abajo, huye de bloques viscoelásticos altos de 14 cm; busca fibra muy fina o plumón blando.",
+        "Si duermes en pareja con distinta postura, es mucho mejor usar dos almohadas individuales de 70–75 cm que una almohada corrida de 150 cm."
+      ]
+    },
+    {
+      "id": "senales-almohada-incorrecta-manana",
+      "heading": "Señales claras al despertar de que tu almohada no tiene la altura adecuada",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta esperar a tener una tortícolis para saber que fallaste con la altura de la almohada. El cuerpo envía avisos muy concretos durante las primeras horas de la mañana que delatan si te faltan o te sobran centímetros de soporte.",
+        "Aprender a interpretar estas señales te ahorrará comprar otro modelo con las mismas medidas equivocadas.",
+        "Haz una comprobación sencilla cada tres meses: apoya la almohada sobre una superficie plana y observa si recupera su grosor original en menos de diez segundos tras presionarla con la palma. Si queda hundida en el centro o notas grumos duros en la zona de apoyo de la cabeza, el relleno ha perdido capacidad de sostén aunque por fuera la funda siga limpia."
+      ],
+      "bullets": [
+        "Te despiertas con el brazo dormido o metiendo la mano debajo de la almohada: es demasiado baja para tu postura lateral y tu cuerpo busca ganar altura.",
+        "Notas rigidez en la nuca, dolor de cabeza tensional o roncas más boca arriba: la almohada es demasiado alta o firme y empuja la barbilla hacia el pecho.",
+        "Te duele la parte baja del cuello al dormir boca abajo: estás usando un bloque demasiado grueso que mantiene las cervicales en torsión toda la noche."
+      ]
+    },
+    {
+      "id": "medidas-espana-vs-latinoamerica-fundas",
+      "heading": "Cuidado con las tallas de almohada entre España, Estados Unidos y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle práctico que genera muchas devoluciones es mezclar medidas españolas con tallaje estadounidense o latinoamericano. En España es habitual usar almohadas individuales de 70 × 40 cm o 75 × 40 cm (o una sola pieza de 135 o 150 cm), mientras que en gran parte de Latinoamérica y Estados Unidos predominan los formatos Standard (50 × 66 cm), Queen (50 × 76 cm) y King (50 × 91 cm).",
+        "Si compras una almohada americana tipo Coop Home Goods en medida Queen y luego le pones una funda española estándar de 70 × 40 cm, la funda apretará el relleno, volverá la almohada mucho más dura y aumentará su altura efectiva en dos o tres centímetros."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad",
+        "text": "Mide siempre tanto el largo como el ancho de tu almohada actual antes de encargar fundas sueltas o juegos de sábanas importados."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las almohadas cervicales con forma de ola son mejores para el dolor de cuello?",
+      "answer": "Funcionan muy bien si duermes casi inmóvil boca arriba o de lado en la postura exacta del contorno. Sin embargo, si te mueves mucho o duermes boca abajo, el escalón de la ola puede resultar incómodo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la almohada?",
+      "answer": "Por higiene y pérdida de soporte, las almohadas de fibra suelen durar entre 1 y 2 años, y las de viscoelástica o látex de calidad entre 3 y 4 años."
+    },
+    {
+      "question": "¿Es mejor una almohada larga de 150 cm o dos de 75 cm?",
+      "answer": "Dos individuales de 70 o 75 cm son casi siempre mejores: permiten que cada persona elija su altura y firmeza ideal y evitan que los movimientos de tu pareja tiren de tu almohada."
+    }
+  ],
+  "relatedSlugs": [
+    "coop-home-goods-original-almohada-ajustable",
+    "mash-allerban-vs-viscomash-gel-almohadas",
+    "mejores-almohadas-cervicales-viscoelasticas",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

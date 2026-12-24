@@ -1,0 +1,205 @@
+{
+  "id": 188,
+  "slug": "ropa-cama-con-perros-gatos-pelos-zarpas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidas-cuidado-accesorios-cama",
+  "title": "Qué Ropa de Cama Usar si Duermes con Perros o Gatos",
+  "metaDescription": "Por qué el percal tupido repele pelos y uñas mientras la microfibra los atrae por estática y el satén se engancha fácilmente.",
+  "primaryKeyword": "que sabanas usar con perros y gatos pelos",
+  "secondaryKeywords": [
+    "que sabanas usar con perros y gatos pelos",
+    "brooklinen classic percale amazon",
+    "guia medidas cuidado accesorios cama",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Qué Ropa de Cama Usar si Duermes con Perros o Gatos",
+  "amazonBrandsModels": [
+    "Brooklinen Classic Percale",
+    "SafeRest Waterproof Protector"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Algodón Percal tupido (200–300 hilos) vs. Microfibra, Satén y Lino",
+    "threadOrGsm": "Trama cerrada 1×1 sin hilos largos flotantes",
+    "pocketDepth": "Compatible con protectores impermeables lavables hasta 60 °C",
+    "thermalFeel": "Fresca, resistente al rascado ligero y antiestática",
+    "keyAlert": "Evita la microfibra barata (atrae el pelo por estática como un imán) y el satén o lino abierto (las uñas sacan hilos al instante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 924,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si duermes con perros o gatos, el mejor tejido para tu ropa de cama es el algodón percal de 200 a 300 hilos. Su trama cruzada uno a uno es muy cerrada y plana, por lo que no genera electricidad estática (los pelos se sacuden con la mano) y resiste mucho mejor los arañazos que el satén, el bambú o el lino de trama abierta. Acompáñalo siempre de un protector impermeable lavable a 60 °C.",
+  "products": [
+    {
+      "name": "Brooklinen Classic Percale (100% Algodón Percal)",
+      "badge": "Tejido ideal antipelo",
+      "bestFor": "Camas compartidas con perros y gatos que buscan frescor y resistencia al roce",
+      "fabricComposition": "100 % algodón de fibra larga en ligamento percal 1×1",
+      "threadCountOrGsm": "270 hilos",
+      "pocketDepthCm": "Hasta 38 cm",
+      "careTemp": "Lavado frecuente a 40 °C",
+      "priceRange": "135 € – 175 € / $139 – $169 USD",
+      "keySpecs": [
+        "Superficie mate y apretada donde el pelo no se incrusta",
+        "Cero electricidad estática frente a tejidos sintéticos",
+        "Aguanta lavados semanales repetidos volviéndose más suave"
+      ],
+      "pros": [
+        "Los pelos salen con una sacudida rápida antes de meter en la lavadora",
+        "Muy resistente a las patas sucias y al rascado suave"
+      ],
+      "cons": [
+        "Precio elevado; como alternativa económica sirve Burrito Blanco Percal"
+      ],
+      "analysis": "El percal de 270 hilos de Brooklinen reúne exactamente las propiedades textiles que necesita un hogar con mascotas: fibra natural antiestática, tejido plano sin hilos flotantes donde se enganchen las uñas de los gatos y alta densidad que impide que el pelo corto de perros (como beagle o bulldog francés) se clave en la tela como agujas.",
+      "queryES": "Brooklinen Classic Percale sabanas",
+      "queryUS": "Brooklinen Classic Percale sheet set"
+    },
+    {
+      "name": "SafeRest Protector de Colchón Impermeable",
+      "badge": "Escudo para el colchón",
+      "bestFor": "Proteger el colchón contra patas mojadas, babas, vómitos o accidentes de mascotas",
+      "fabricComposition": "Superficie de rizo 100 % algodón + membrana impermeable hipoalergénica",
+      "threadCountOrGsm": "Rizo absorbente silencioso",
+      "pocketDepthCm": "Hasta 45 cm",
+      "careTemp": "Lavado higiénico hasta 60 °C",
+      "priceRange": "28 € – 42 € / $28 – $40 USD",
+      "keySpecs": [
+        "Bloquea líquidos y caspa animal antes de que lleguen al núcleo del colchón",
+        "Libre de vinilo y PVC ruidoso",
+        "Resiste lavados repetidos"
+      ],
+      "pros": [
+        "Evita manchas y olores permanentes en el colchón",
+        "Fácil de quitar y lavar en 1 hora"
+      ],
+      "cons": [
+        "En verano da un punto extra de calor frente a dormir sin protector"
+      ],
+      "analysis": "Incluso con las mejores sábanas, un perro que vuelve del parque húmedo o un gato con bolas de pelo puede arruinar un colchón caro en segundos. SafeRest actúa como barrera impermeable silenciosa y admite lavados frecuentes a alta temperatura para eliminar alérgenos.",
+      "queryES": "SafeRest protector colchon impermeable",
+      "queryUS": "SafeRest waterproof mattress protector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-unos-tejidos-atraen-pelos-y-otros-no",
+      "heading": "La física textil detrás del pelo en la cama: estática y ligamento",
+      "level": 2,
+      "paragraphs": [
+        "Quien convive con mascotas sabe que hay sábanas que parecen aspiradoras de pelo incluso recién salidas de la lavadora, mientras que otras se limpian con un simple manotazo. No es casualidad: depende de dos factores físicos del tejido.",
+        "El primero es la electricidad estática. Las fibras sintéticas como la microfibra de poliéster, la coralina o el satén barato se cargan con el roce del animal y atraen el pelo suelto como un imán. El segundo factor es la estructura del tejido (ligamento): el satén deja hilos largos expuestos en la superficie ('flotantes'), perfectos para que la uña de un gato o perro saque un hilo al amasar o escarbar."
+      ]
+    },
+    {
+      "id": "tabla-mejores-y-peores-tejidos-mascotas",
+      "heading": "Ranking de tejidos para dormir con perros y gatos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar tu próximo juego de sábanas o funda nórdica, revisa cómo se comporta cada material frente a pelos, uñas y lavados semanales intensos."
+      ],
+      "table": {
+        "caption": "Comportamiento de los tejidos de cama frente a mascotas",
+        "headers": [
+          "Tejido",
+          "Repelencia al pelo",
+          "Resistencia a uñas",
+          "Veredicto con mascotas"
+        ],
+        "rows": [
+          [
+            "Algodón Percal (200–300 hilos)",
+            "Muy alta (cero estática)",
+            "Muy alta (trama 1×1 apretada)",
+            "Mejor opción general"
+          ],
+          [
+            "Colcha Bouti / Piqué tupido",
+            "Alta",
+            "Alta (protege la capa inferior)",
+            "Ideal como cubrecama diurno"
+          ],
+          [
+            "Algodón Satén (400+ hilos)",
+            "Media-alta",
+            "Baja (hilos flotantes se enganchan)",
+            "Evitar si tu gato amasa mucho"
+          ],
+          [
+            "Lino lavado",
+            "Media",
+            "Baja (trama abierta y cara)",
+            "Poco práctico con zarpas"
+          ],
+          [
+            "Microfibra / Coralina",
+            "Muy baja (imán de pelos)",
+            "Media",
+            "Peor opción si tu perro muda mucho"
+          ],
+          [
+            "Seda natural",
+            "Alta",
+            "Nula (se rasga al instante)",
+            "Prohibida si suben mascotas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-lavado-eliminar-pelos-lavadora",
+      "heading": "Cómo lavar sábanas llenas de pelo sin atascar la lavadora",
+      "level": 2,
+      "paragraphs": [
+        "Meter unas sábanas cubiertas de pelo directamente al tambor con agua y detergente es un error: el pelo mojado se apelmaza, se pega a las gomas de la puerta y acaba atascando el filtro de desagüe.",
+        "Sigue esta rutina antes y durante el lavado:"
+      ],
+      "bullets": [
+        "Sacude las sábanas al aire libre o pásales un guante de goma húmedo antes de meterlas a lavar.",
+        "Si tienes secadora, haz un ciclo de 10 minutos SIN CALOR (solo aire) antes de lavar: el filtro atrapará hasta el 70 % del pelo seco.",
+        "Añade medio vaso de vinagre blanco de limpieza en el cajetín del suavizante para soltar la estática que retiene el pelo adherido a la fibra."
+      ],
+      "callout": {
+        "label": "Estrategia de capas",
+        "text": "Coloca un plaid o manta de algodón lavable a los pies de la cama durante el día: tu mascota dormirá sobre ella y protegerá tu funda nórdica."
+      }
+    },
+    {
+      "id": "colores-inteligentes-y-protectores",
+      "heading": "El color inteligente y la doble protección del colchón",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el blanco hotelero permite lavar con oxígeno activo (percarbonato) a 60 °C para desinfectar, también delata al segundo cualquier huella de pata o barro. Los tonos gris piedra, topo, beige arena o azul pizarra disimulan mucho mejor el pelaje diario entre lavado y lavado.",
+        "Por último, nunca prescindas de un buen protector impermeable bajo la sábana bajera y de fundas protectoras con cremallera en las almohadas si tu gato duerme junto a tu cabeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El algodón de bambú resiste bien las uñas de los gatos?",
+      "answer": "No demasiado. La mayoría de sábanas de bambú se tejen en ligamento satén muy suave y resbaladizo, donde las uñas sacan hilos con bastante facilidad."
+    },
+    {
+      "question": "¿Cada cuánto debo lavar las sábanas si mi perro duerme dentro de la cama?",
+      "answer": "Lo ideal desde el punto de vista higiénico es lavarlas cada 3 a 5 días a 40–60 °C (si el tejido lo permite) y cambiar el protector de colchón al menos una vez al mes."
+    },
+    {
+      "question": "¿Sirve el percal barato de 144 hilos para mascotas?",
+      "answer": "Es mejor que la microfibra, pero un percal de 200 a 300 hilos tiene la trama más cerrada y soporta mucho mejor las uñas sin abrirse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-cama-tensores-sabanas",
+    "bed-scrunchie-tensor-360-sabana-bajera",
+    "como-blanquear-sabanas-amarillas-percarbonato-sin-lejia",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

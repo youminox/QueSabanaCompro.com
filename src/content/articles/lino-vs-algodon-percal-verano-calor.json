@@ -1,0 +1,203 @@
+{
+  "id": 56,
+  "slug": "lino-vs-algodon-percal-verano-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sabanas-bambu-lino-seda",
+  "title": "Lino vs Algodón Percal en Verano: Cuál Regula Mejor el Calor",
+  "metaDescription": "Comparamos absorción de humedad, tacto rústico vs crujiente, arrugas naturales y longevidad entre sábanas de lino y percal.",
+  "primaryKeyword": "lino vs algodon percal verano",
+  "secondaryKeywords": [
+    "lino vs algodon percal verano",
+    "simple&opulence lino francés amazon",
+    "guia sabanas bambu lino seda",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Lino vs Algodón Percal en Verano: Cuál Regula Mejor el Calor",
+  "amazonBrandsModels": [
+    "Simple&Opulence Lino Francés",
+    "Brooklinen Classic Percale"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Lino Europeo (fibra de tallo de lino) vs Algodón Percal (ligamento 1×1)",
+    "threadOrGsm": "Lino: 150–170 GSM | Percal: 180–300 hilos",
+    "pocketDepth": "Ambos disponibles en tallas estándar y profundas",
+    "thermalFeel": "Lino: máxima evacuación de humedad | Percal: frescor seco y ligero",
+    "keyAlert": "El lino auténtico tiene tacto texturizado y se arruga mucho; si buscas suavidad lisa sin textura rústica, el percal es más agradable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El lino gana ligeramente en noches de calor húmedo porque su fibra hueca absorbe hasta un 20 % de su peso en humedad sin sentirse mojada y libera el calor más rápido. Sin embargo, el algodón percal (200–300 hilos) ofrece una superficie mucho más lisa, ligera y económica, siendo la mejor opción si duermes en verano seco o no soportas el tacto rústico y las arrugas marcadas del lino.",
+  "products": [
+    {
+      "name": "Simple&Opulence Juego de Sábanas 100% Lino Francés",
+      "badge": "Referencia en lino",
+      "bestFor": "Quienes sudan en verano húmedo y adoran la estética relajada y texturizada del lino lavado",
+      "fabricComposition": "100 % lino francés lavado a la piedra (Normandía)",
+      "threadCountOrGsm": "160–170 GSM",
+      "pocketDepthCm": "Hasta 36–40 cm",
+      "careTemp": "Lavado a 30–40 °C ciclo suave",
+      "priceRange": "110 € – 175 € / $120 – $185 USD",
+      "keySpecs": [
+        "Pre-lavado enzimático para suavizar la fibra desde el estreno",
+        "Termorregulación natural apta para todo el año",
+        "Certificado OEKO-TEX Standard 100"
+      ],
+      "pros": [
+        "Evapora el sudor nocturno más rápido que el algodón",
+        "Se vuelve notablemente más suave con el paso de los años"
+      ],
+      "cons": [
+        "Precio elevado y tendencia natural a arrugarse",
+        "Suelta algo de pelusa en los dos primeros lavados"
+      ],
+      "analysis": "Simple&Opulence es una de las marcas más populares en Amazon para probar sábanas de lino europeo auténtico sin llegar a precios de boutique de 300 euros. Al venir prelavado, evita esa rigidez áspera del lino crudo de antaño y deja pasar el aire con facilidad en noches tropicales.",
+      "queryES": "Simple Opulence sabanas lino frances",
+      "queryUS": "Simple Opulence 100 French Linen Sheet Set"
+    },
+    {
+      "name": "Brooklinen Classic Percale Juego de Sábanas",
+      "badge": "Referencia en percal",
+      "bestFor": "Dormidores calurosos que buscan tacto liso, crujiente y fresco de hotel de verano",
+      "fabricComposition": "100 % algodón de fibra larga en ligamento percal",
+      "threadCountOrGsm": "270 hilos",
+      "pocketDepthCm": "Hasta 38 cm",
+      "careTemp": "Lavado en frío o 40 °C",
+      "priceRange": "115 € – 160 € / $135 – $175 USD",
+      "keySpecs": [
+        "Tejido mate 1×1 muy transpirable",
+        "Etiquetas 'Long' y 'Short' para colocar la bajera sin fallos",
+        "Acabado fresco y ligero sin brillo"
+      ],
+      "pros": [
+        "Superficie mucho más uniforme y suave al roce que el lino",
+        "Más fácil de doblar y mantener visualmente ordenado"
+      ],
+      "cons": [
+        "Retiene algo más de humedad si sudas en abundancia frente al lino"
+      ],
+      "analysis": "Brooklinen Classic Percale ilustra a la perfección lo que ofrece un buen percal veraniego: 270 hilos bien equilibrados que dejan circular la brisa del ventilador y ofrecen ese contacto frío inicial al meter las piernas en la cama. Es mucho más amable para pieles sensibles al roce texturizado que el lino.",
+      "queryES": "juego sabanas algodon percal 250 hilos",
+      "queryUS": "Brooklinen Classic Percale Sheet Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-fibra-calor-humedad",
+      "heading": "Cómo gestionan el sudor y el calor el lino y el percal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos son tejidos vegetales muy porosos, su comportamiento microscópico frente al sudor nocturno es distinto. El lino procede del tallo de la planta y tiene fibras más gruesas y huecas que permiten un flujo de aire constante entre la piel y el colchón.",
+        "Además, el lino es capaz de absorber hasta una quinta parte de su propio peso en humedad antes de sentirse húmedo al tacto, secándose con rapidez. El algodón percal también transpira muy bien gracias a su entramado abierto de un hilo por uno, pero si sudas mucho en plena ola de calor, el algodón tarda algo más en evaporar esa humedad."
+      ],
+      "bullets": [
+        "Noches de verano húmedo (costa o zonas tropicales): el lino se siente menos pegajoso.",
+        "Noches de verano seco o con aire acondicionado: el percal ofrece un frescor más liso y ligero.",
+        "Sensación térmica inicial: el percal resulta más frío al primer contacto al meterse en la cama."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-lino-vs-percal",
+      "heading": "Diferencias prácticas de tacto, peso y durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la temperatura, la experiencia de dormir sobre lino o sobre algodón percal cambia por completo por el tacto de la tela y la estética de la cama hecha."
+      ],
+      "table": {
+        "caption": "Lino Europeo frente a Algodón Percal en uso real de verano",
+        "headers": [
+          "Criterio",
+          "Lino 100 %",
+          "Algodón Percal (200–300 hilos)"
+        ],
+        "rows": [
+          [
+            "Tacto en la piel",
+            "Texturizado, rústico, se suaviza con años",
+            "Liso, mate y ligeramente crujiente"
+          ],
+          [
+            "Evacuación de humedad",
+            "Sobresaliente (seca muy rápido)",
+            "Muy buena (algo más lenta si empapas)"
+          ],
+          [
+            "Arrugas",
+            "Muy pronunciadas (estética natural)",
+            "Moderadas si se tiende estirado"
+          ],
+          [
+            "Vida útil estimada",
+            "7 a 12 años (fibra muy resistente)",
+            "4 a 7 años con lavado semanal"
+          ],
+          [
+            "Precio habitual",
+            "Alto (100 € – 200 €)",
+            "Accesible a medio (38 € – 130 €)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sensacion-al-roce-y-arrugas",
+      "heading": "El factor tacto: por qué el lino divide opiniones",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran sábanas de lino esperando la suavidad sedosa del satén o de la viscosa de bambú, y se decepcionan el primer día. El lino tiene irregularidades naturales en el hilo (llamadas slubs) que le dan una textura ligeramente granulada.",
+        "Con el paso de los meses y los lavados esa aspereza inicial desaparece y da paso a una suavidad orgánica muy apreciada. No obstante, si tienes piel atópica o prefieres deslizar las piernas sobre una superficie uniforme sin fricción, el percal te resultará mucho más cómodo desde la primera noche."
+      ],
+      "callout": {
+        "label": "Cuidado con las mezclas 55/45",
+        "text": "Si ves sábanas etiquetadas como 'Linen Blend' a mitad de precio, suelen mezclar 55 % lino con 45 % algodón: se arrugan menos y son más suaves, aunque pierden parte de la evacuación extrema del lino puro."
+      }
+    },
+    {
+      "id": "durabilidad-y-lavado",
+      "heading": "Resistencia al paso de los veranos y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "La fibra de lino es aproximadamente el doble de resistente que la de algodón cuando está mojada, lo que significa que soporta décadas de uso si se cuida bien. Eso sí, requiere lavados suaves sin sobrecargar el tambor y un secado a la sombra para no resecar la fibra.",
+        "El algodón percal es más indulgente con la lavadora diaria, cuesta bastante menos reemplazarlo y no suelta pelusa inicial en la secadora como ocurre con el lino recién estrenado."
+      ]
+    },
+    {
+      "id": "como-elegir-entre-ambos",
+      "heading": "Resumen rápido: cuál elegir según tu dormitorio",
+      "level": 2,
+      "paragraphs": [
+        "Elige lino si vives en una zona cálida y húmeda, sudas con facilidad incluso durmiendo destapado, buscas una estética relajada sin plancha y estás dispuesto a invertir más de 100 euros en un juego que mejore con los años.",
+        "Elige algodón percal de 200 a 300 hilos si buscas el máximo frescor con presupuesto contenido, te gusta la sensación limpia y crujiente de sábana recién estirada y prefieres un tejido liso sobre la piel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El lino sirve también para invierno o es solo de verano?",
+      "answer": "Sirve para todo el año. Gracias a sus fibras huecas actúa como aislante térmico natural: refresca cuando hace calor y retiene el calor corporal cuando se combina con un buen edredón nórdico en invierno."
+    },
+    {
+      "question": "¿Por qué las sábanas de lino sueltan tanta pelusa al principio?",
+      "answer": "Es completamente normal en lino lavado a la piedra (stonewashed) debido a los extremos cortos de fibra vegetal. Tras los primeros 3 o 4 lavados independientes, la pelusa desaparece casi por completo."
+    },
+    {
+      "question": "¿Qué es más fresco en verano: percal de 200 hilos o satén de 400 hilos?",
+      "answer": "El percal de 200 a 300 hilos siempre es más fresco que el satén de 400 hilos, porque su entramado abierto deja circular mejor el aire y no envuelve tanto el cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "lilysilk-funda-almohada-seda-mulberry-22-momme",
+    "mejores-sabanas-frescas-verano-personas-calurosas",
+    "sabanas-bambu-100-viscosa-lyocell",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

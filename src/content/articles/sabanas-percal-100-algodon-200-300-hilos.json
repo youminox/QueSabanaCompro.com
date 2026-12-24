@@ -1,0 +1,252 @@
+{
+  "id": 125,
+  "slug": "sabanas-percal-100-algodon-200-300-hilos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "sabanas-algodon-hilos",
+  "title": "Mejores Sábanas de Percal 100% Algodón (200 a 300 Hilos)",
+  "metaDescription": "Guía de compra de sábanas de percal mate y crujiente: frescura transpirable de hotel clásico con modelos reales de Burrito Blanco, Brooklinen y Lane Linen.",
+  "primaryKeyword": "sabanas percal 100 algodon",
+  "secondaryKeywords": [
+    "sabanas percal 100 algodon",
+    "brooklinen classic percale amazon",
+    "comparativa sabanas algodon hilos",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): Mejores Sábanas de Percal 100% Algodón (200 a 300 Hilos)",
+  "amazonBrandsModels": [
+    "Brooklinen Classic Percale",
+    "California Design Den Percal 300",
+    "Burrito Blanco Percal",
+    "Lane Linen Orgánico"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "100 % Algodón en ligamento Percal (cruzado 1 sobre 1)",
+    "threadOrGsm": "200 a 300 hilos reales (el punto dulce del percal)",
+    "pocketDepth": "30 cm (Burrito Blanco) a 38–40 cm (marcas USA)",
+    "thermalFeel": "Acabado mate, crujiente, seco y muy transpirable",
+    "keyAlert": "Un percal auténtico nunca supera los 300–400 hilos; si anuncia 800 hilos es satén o marketing inflado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores sábanas de percal 100 % algodón entre 200 y 300 hilos ofrecen un tejido mate, aireado y ligeramente crujiente ideal para dormir fresco todo el año sin efecto pegajoso. En Amazon destacan Brooklinen Classic Percale (270 hilos) como referencia boutique, California Design Den Percal 300 hilos por su relación calidad-precio, Burrito Blanco Percal 200 hilos para camas españolas y Lane Linen en algodón orgánico GOTS.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores sábanas de percal 100 % algodón (200–300 hilos) en Amazon",
+    "headers": [
+      "Modelo",
+      "Hilos",
+      "Fibra",
+      "Altura bajera",
+      "Tallaje",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Brooklinen Classic Percale",
+        "270 hilos",
+        "100 % algodón fibra larga",
+        "Hasta 38 cm",
+        "USA (Twin a Cal King)",
+        "135 € – 175 €"
+      ],
+      [
+        "California Design Den Percal",
+        "300 hilos",
+        "100 % algodón fibra larga",
+        "Hasta 40 cm",
+        "USA / algunas medidas EU",
+        "48 € – 72 €"
+      ],
+      [
+        "Burrito Blanco Percal",
+        "200 hilos",
+        "100 % algodón peinado",
+        "Hasta 30 cm",
+        "España (90 a 180 cm)",
+        "38 € – 58 €"
+      ],
+      [
+        "Lane Linen Percal Orgánico",
+        "300 hilos",
+        "100 % algodón orgánico GOTS",
+        "Hasta 38–40 cm",
+        "USA (Twin a King)",
+        "55 € – 85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brooklinen Classic Percale Core Sheet Set (270 Hilos)",
+      "badge": "Referencia hotel clásico",
+      "bestFor": "Calurosos que buscan el tacto crujiente de camisa recién planchada con acabado de lujo",
+      "fabricComposition": "100 % algodón de fibra larga en ligamento percal 1 sobre 1",
+      "threadCountOrGsm": "270 hilos reales monocapa",
+      "pocketDepthCm": "Hasta 38 cm (15 pulgadas)",
+      "careTemp": "Lavado a 30–40 °C; secadora baja",
+      "priceRange": "135 € – 175 € / $149 – $189 USD",
+      "keySpecs": [
+        "Certificación OEKO-TEX Standard 100",
+        "Etiquetas interiores 'Long' y 'Short' para hacer la cama rápido",
+        "Garantía de 365 días de la marca"
+      ],
+      "pros": [
+        "Frescor seco excepcional incluso en habitaciones cálidas",
+        "Se vuelve más suave en cada lavado sin perder su caída estructurada",
+        "Costuras y elásticos muy resistentes"
+      ],
+      "cons": [
+        "Precio elevado frente a California Design Den",
+        "Se arruga más que la gama Luxe Sateen si no se saca rápido de la secadora"
+      ],
+      "analysis": "Brooklinen Classic Percale es la definición moderna del percal bien hecho. Con 270 hilos monocapa de algodón de fibra larga, evita el exceso de densidad que ahoga la transpiración y consigue esa textura mate, ligera y fresca que recuerda a las sábanas impecables de los mejores hoteles clásicos. Al acostarte notas el tejido aireado y fresco contra las piernas; tras cinco o seis lavados pierde cualquier rigidez inicial manteniendo su carácter crujiente y duradero.",
+      "queryES": "Brooklinen Classic Percale sabanas",
+      "queryUS": "Brooklinen Classic Percale Core Sheet Set"
+    },
+    {
+      "name": "California Design Den Percal 300 Hilos 100% Algodón",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Quienes quieren percal fresco de 300 hilos y bolsillo profundo gastando la mitad",
+      "fabricComposition": "100 % algodón de fibra larga",
+      "threadCountOrGsm": "300 hilos reales",
+      "pocketDepthCm": "Hasta 40 cm con elástico completo",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "48 € – 72 € / $50 – $78 USD",
+      "keySpecs": [
+        "Certificación OEKO-TEX Standard 100",
+        "Etiquetas de orientación Cabeza/Pies en la bajera",
+        "Bolsillos profundos válidos para colchones con topper"
+      ],
+      "pros": [
+        "Precio imbatible para 300 hilos de algodón fibra larga",
+        "Muy fresca, mate y resistente al peeling",
+        "Sujeción sobresaliente en colchones de hasta 38 cm"
+      ],
+      "cons": [
+        "Tacto algo más firme los dos primeros usos hasta ablandarse",
+        "Tallaje estadounidense predominante en Amazon"
+      ],
+      "analysis": "Si te gusta el concepto de Brooklinen Classic Percale pero no quieres gastar 150 euros en un juego de sábanas, California Design Den Percal 300 hilos es la compra más inteligente de Amazon. Ofrece transpirabilidad pura, cero brillo artificial, costuras limpias y una bajera profunda con elástico firme por unos 55–65 euros. Con dos lavados iniciales se vuelve muy cómoda para todo el año.",
+      "queryES": "California Design Den percal 300 hilos",
+      "queryUS": "California Design Den 300 Thread Count Percale Cotton Sheets"
+    },
+    {
+      "name": "Burrito Blanco Juego de Sábanas Percal 100% Algodón",
+      "badge": "Mejor para camas españolas",
+      "bestFor": "Camas nacionales de 90, 105, 135, 150 y 180 cm con encimera tradicional",
+      "fabricComposition": "100 % algodón peinado en ligamento percal",
+      "threadCountOrGsm": "200 hilos",
+      "pocketDepthCm": "Hasta 30 cm (largo 190/200 cm)",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "38 € – 58 € / $44 – $65 USD",
+      "keySpecs": [
+        "Pack español completo: bajera + encimera rematada + 1 o 2 fundas de almohada",
+        "Medidas exactas de 90 a 180 cm",
+        "Tejido mate fresco muy duradero"
+      ],
+      "pros": [
+        "Ajuste perfecto en colchones y almohadas españolas sin conversiones",
+        "Excelente durabilidad tras años de uso semanal",
+        "Precio muy competitivo en Amazon.es"
+      ],
+      "cons": [
+        "No sirve para colchones de 35–40 cm con topper grueso",
+        "Cuidado en Amazon al elegir variante: verifica que sea la serie 100 % algodón y no la 50/50"
+      ],
+      "analysis": "Burrito Blanco representa la escuela española clásica del percal de 200 hilos: un tejido honesto, mate, muy aireado y pensado para durar años en el armario familiar. A diferencia de las marcas norteamericanas, incluye sábanas encimeras con jaretón cuidado y fundas adaptadas a nuestras almohadas de 70/75 cm o corridas de 135/150 cm.",
+      "queryES": "Burrito Blanco juego sabanas percal 100 algodon",
+      "queryUS": "Burrito Blanco 200 thread count percale sheets"
+    },
+    {
+      "name": "Lane Linen Juego de Sábanas Percal Orgánico 300 Hilos",
+      "badge": "Mejor opción orgánica GOTS",
+      "bestFor": "Pieles sensibles o atópicas que buscan percal ecológico certificado",
+      "fabricComposition": "100 % algodón orgánico certificado GOTS",
+      "threadCountOrGsm": "300 hilos",
+      "pocketDepthCm": "Hasta 38–40 cm",
+      "careTemp": "Lavado a 30–40 °C",
+      "priceRange": "55 € – 85 € / $60 – $92 USD",
+      "keySpecs": [
+        "Doble certificación GOTS y OEKO-TEX Standard 100",
+        "Libre de pesticidas, blanqueantes clorados y acabados antiarrugas químicos",
+        "Tonos neutros suaves"
+      ],
+      "pros": [
+        "Máxima tranquilidad dermatológica para pieles reactivas",
+        "Frescor seco excelente con buena densidad de 300 hilos"
+      ],
+      "cons": [
+        "Al no llevar resinas antiarrugas, requiere sacudir y tender bien estirada",
+        "Tallaje USA"
+      ],
+      "analysis": "Lane Linen demuestra que el algodón orgánico certificado GOTS no tiene por qué costar el triple. Su percal de 300 hilos ofrece el mismo frescor crujiente y durabilidad que las opciones convencionales, con el plus de evitar tintes y acabados químicos potencialmente irritantes.",
+      "queryES": "Lane Linen percal algodon organico 300 hilos",
+      "queryUS": "Lane Linen Organic Cotton Percale 300 Thread Count"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-200-300-hilos-es-el-rango-perfecto-en-percal",
+      "heading": "Por qué 200 a 300 hilos es el rango perfecto en sábanas de percal",
+      "level": 2,
+      "paragraphs": [
+        "El percal se teje mediante un ligamento tafetán sencillo: un hilo por encima y un hilo por debajo en forma de cuadrícula simétrica. Esa estructura abierta es la que deja pasar el aire con tanta facilidad y crea su famoso tacto mate y fresco.",
+        "Precisamente por ese cruce 1 a 1, un percal auténtico de calidad oscila siempre entre 200 y 300 hilos. Si ves sábanas que anuncian 'percal de 600 u 800 hilos', o bien usan hilos retorcidos de varios cabos que taponan la transpiración, o directamente son tejido satén mal etiquetado."
+      ],
+      "bullets": [
+        "200 hilos (ej. Burrito Blanco): máxima circulación de aire y ligereza para verano.",
+        "270–300 hilos (ej. Brooklinen / California Design Den): equilibrio ideal entre frescor, opacidad y suavidad.",
+        "Menos de 180 hilos: tejido demasiado abierto que suele resultar áspero y transparente."
+      ]
+    },
+    {
+      "id": "percal-vs-saten-cual-te-conviene",
+      "heading": "Percal frente a Satén: cómo decidir en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos se fabrican con 100 % algodón, la sensación en la cama es opuesta. El percal es mate, ligero, ligeramente crujiente y muy fresco; el satén tiene un brillo sutil, cae con más peso sobre el cuerpo, se siente sedoso y abriga un poco más.",
+        "Si pasas calor por la noche o te encanta la sensación limpia y seca de entrar en sábanas frescas, elige percal. Si eres friolero o priorizas el tacto cremoso sin arrugas, quédate con el satén."
+      ],
+      "callout": {
+        "label": "Cómo domar las arrugas del percal sin planchar",
+        "text": "El percal de algodón puro se arruga más que la microfibra o el satén. Saca las sábanas de la lavadora nada más terminar el programa, dales dos sacudidas enérgicas sujetando las esquinas y tiéndelas bien estiradas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué juego de percal 100 % algodón comprar",
+    "paragraphs": [
+      "Las sábanas de percal de 200 a 300 hilos siguen siendo la opción más versátil, duradera y transpirable para quien quiere dormir fresco sin renunciar al algodón natural. Si buscas medidas españolas exactas (90, 135, 150 o 180 cm) con encimera incluida y precio ajustado, Burrito Blanco Percal 200 Hilos es una apuesta segura para años de lavados.",
+      "Si tienes colchón alto de hasta 38–40 cm o medidas internacionales (Twin, Full, Queen, King), California Design Den Percal 300 Hilos ofrece la mejor relación calidad-precio de Amazon. Y si buscas certificación orgánica GOTS para pieles sensibles o el acabado boutique de hotel clásico sin mirar tanto el presupuesto, Lane Linen y Brooklinen Classic Percale completan el podio con nota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las sábanas de percal de 200–300 hilos raspan?",
+      "answer": "Al sacarlas nuevas del paquete pueden sentirse firmes por el apresto de confección, pero tras los dos primeros lavados a 40 °C la fibra de algodón se abre y quedan suaves, conservando ese toque crujiente y fresco tan agradable."
+    },
+    {
+      "question": "¿Qué dura más, una sábana de percal o una de satén?",
+      "answer": "A igual calidad de algodón, el percal suele ser más resistente al roce diario y a las bolitas porque su cruce 1 sobre 1 deja hilos más cortos expuestos en la superficie, mientras que el satén deja flotar 4 hilos seguidos."
+    },
+    {
+      "question": "¿Sirven las sábanas de percal para invierno?",
+      "answer": "Sí, aunque al meterte en la cama se sienten más frescas los primeros segundos que la franela o el satén. Combinadas con un buen relleno nórdico funcionan perfectamente todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "burrito-blanco-vs-bassols-sabanas-algodon",
+    "california-design-den-saten-400-hilos",
+    "mejores-juegos-de-sabanas-calidad-precio",
+    "coop-home-goods-original-almohada-ajustable"
+  ]
+}

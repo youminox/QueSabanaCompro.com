@@ -1,0 +1,219 @@
+{
+  "id": 191,
+  "slug": "marca-reig-marti-colchas-edredones",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "edredones-fundas-nordicas-mantas",
+  "title": "Reig Martí: Mejores Colchas Bouti, Edredones Sherpa y Plaids",
+  "metaDescription": "Análisis de diseño textil y confección española Reig Martí en Amazon.es: colecciones jacquard de verano y edredones con borreguillo.",
+  "primaryKeyword": "reig marti colchas edredones opiniones",
+  "secondaryKeywords": [
+    "reig marti colchas edredones opiniones",
+    "reig martí bouti jacquard amazon",
+    "comparativa edredones fundas nordicas mantas",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Reig Martí: Mejores Colchas Bouti, Edredones Sherpa y Plaids",
+  "amazonBrandsModels": [
+    "Reig Martí Bouti Jacquard",
+    "Reig Martí Edredón Sherpa",
+    "Reig Martí Manta Plaid"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Tejido Jacquard (algodón/poliéster), Microseda Sherpa y Poliéster de alta densidad",
+    "threadOrGsm": "100–120 g/m² en colchas bouti; 300–450 g/m² en edredones sherpa",
+    "pocketDepth": "Tallaje español (90, 105, 135, 150, 180 cm) con caída amplia",
+    "thermalFeel": "Desde frescor decorativo en bouti hasta abrigo envolvente en sherpa",
+    "keyAlert": "Los edredones Sherpa de cama 150/180 cm son voluminosos: verifica la capacidad de tu lavadora (mínimo 9 kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Reig Martí es uno de los fabricantes textiles españoles más reconocidos en colchas y edredones, destacando en Amazon.es por su confección cuidada, tejidos jacquard tejidos en telar (no simples estampados) y una caída impecable sobre la cama. Su catálogo brilla especialmente en las colchas bouti de entretiempo, los edredones con reverso sherpa para invierno y los plaids decorativos de sofá y pie de cama.",
+  "comparisonTable": {
+    "caption": "Colecciones estrella de Reig Martí en Amazon.es",
+    "headers": [
+      "Producto Reig Martí",
+      "Temporada ideal",
+      "Composición / Relleno",
+      "Acabado clave",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Colcha Bouti Jacquard",
+        "Primavera / Verano / Entretiempo",
+        "Jacquard mezcla algodón + fibra fina 100g",
+        "Relieve tejido duradero y esquinas redondeadas",
+        "65 € – 105 €"
+      ],
+      [
+        "Edredón Conforter Sherpa",
+        "Invierno frío",
+        "Microseda exterior + borreguillo interior",
+        "Calor inmediato sin funda nórdica",
+        "75 € – 120 €"
+      ],
+      [
+        "Manta Plaid Sofá / Cama",
+        "Otoño / Invierno",
+        "Poliéster sedalina / chenilla",
+        "Pie de cama decorativo y ligero",
+        "22 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reig Martí Colcha Bouti Jacquard",
+      "badge": "Estrella del catálogo",
+      "bestFor": "Vestir el dormitorio de abril a octubre con estética elegante y cero arrugas",
+      "fabricComposition": "Tejido jacquard (mezcla algodón y poliéster) con relleno fino de 100 g/m²",
+      "threadCountOrGsm": "100–120 g/m²",
+      "pocketDepthCm": "Para camas de 90, 105, 135, 150 y 180 cm (largo 270 cm)",
+      "careTemp": "Lavado delicado a 30 °C",
+      "priceRange": "65 € – 105 € / $72 – $115 USD",
+      "keySpecs": [
+        "Tejido jacquard con dibujos entrelazados que no pierden color al lavar",
+        "Esquinas inferiores redondeadas para evitar arrastres en el suelo",
+        "Suele incluir 1 o 2 fundas de cojín decorativas a juego"
+      ],
+      "pros": [
+        "Caída pesada y estructurada que deja la cama impecable en dos minutos",
+        "Mucho más resistente al roce que las colchas estampadas baratas"
+      ],
+      "cons": [
+        "Precio superior a colchas de importación genéricas"
+      ],
+      "analysis": "La colcha bouti jacquard es el producto que mejor define a Reig Martí. A diferencia de las colchas económicas con dibujos impresos que se apagan tras cinco lavados, el jacquard integra el diseño en el propio tejido, aportando relieve táctil y una caída con cuerpo que oculta perfectamente las sábanas inferiores. Con unos 100 g/m² de acolchado fino, abriga lo justo para las noches suaves de primavera, verano con aire acondicionado y principios de otoño. Además, las esquinas inferiores redondeadas y el ribete perimetral hacen que no tropiece con las patas de la cama.",
+      "queryES": "Reig Marti colcha bouti jacquard",
+      "queryUS": "Reig Marti jacquard bouti bedspread"
+    },
+    {
+      "name": "Reig Martí Edredón Conforter Sherpa (Borreguillo)",
+      "badge": "Máximo calor invernal",
+      "bestFor": "Dormitorios fríos que buscan una pieza todo-en-uno lista para usar sin funda",
+      "fabricComposition": "Cara superior aterciopelada o jacquard; reverso interior sherpa cálido; relleno fibra hueca",
+      "threadCountOrGsm": "350–450 g/m² totales",
+      "pocketDepthCm": "Medidas españolas de 90 a 180 cm",
+      "careTemp": "Lavado a 30 °C en tambor amplio (9+ kg)",
+      "priceRange": "75 € – 120 € / $82 – $130 USD",
+      "keySpecs": [
+        "Reverso de borreguillo ultra suave que elimina la sensación fría inicial",
+        "No requiere comprar funda nórdica aparte",
+        "Cintas o pespuntes que fijan el relleno interior"
+      ],
+      "pros": [
+        "Abriga muchísimo desde el primer segundo",
+        "Estética mullida y acogedora muy superior a una manta suelta"
+      ],
+      "cons": [
+        "En cama de 150 o 180 cm cuesta meterlo en lavadoras domésticas pequeñas"
+      ],
+      "analysis": "Si no te gusta lidiar con fundas nórdicas que se enrollan por dentro, el edredón sherpa de Reig Martí resuelve todo el invierno de una vez. Combina una cara superior elegante con un interior de borreguillo suave que retiene el calor corporal al instante. Es especialmente cómodo en casas de campo o pisos con poca calefacción, aunque conviene tener presente su volumen a la hora de lavarlo al final de la temporada.",
+      "queryES": "Reig Marti edredon sherpa borreguillo",
+      "queryUS": "Reig Marti sherpa comforter"
+    },
+    {
+      "name": "Reig Martí Manta Plaid Decorativa",
+      "badge": "Complemento versátil",
+      "bestFor": "Pie de cama estilo hotel, lectura en sofá o capa extra en noches frescas",
+      "fabricComposition": "Poliéster sedalina / terciopelo suave o chenilla según colección",
+      "threadCountOrGsm": "220–280 g/m²",
+      "pocketDepthCm": "130×170 cm o 140×200 cm aprox.",
+      "careTemp": "Lavado a 30 °C; secado rápido",
+      "priceRange": "22 € – 38 € / $25 – $42 USD",
+      "keySpecs": [
+        "Textura suave con flecos o dobladillo limpio",
+        "Ligera y fácil de lavar en cualquier lavadora",
+        "Tonos coordinados con las colecciones de colchas de la marca"
+      ],
+      "pros": [
+        "Aporta textura y color al dormitorio con poca inversión",
+        "Muy práctica para el sofá"
+      ],
+      "cons": [
+        "Tamaño individual, no cubre una cama de matrimonio completa"
+      ],
+      "analysis": "Los plaids de Reig Martí son el recurso más sencillo para rematar una cama lisa con nórdico blanco o una colcha neutra. Colocados doblados al pie de la cama, añaden calidez visual y ofrecen una manta extra rápida para la siesta o los pies fríos sin deshacer la cama.",
+      "queryES": "Reig Marti manta plaid sofa cama",
+      "queryUS": "Reig Marti throw blanket plaid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-reig-marti-confeccion-espanola",
+      "heading": "Qué diferencia a Reig Martí de las colchas económicas de importación",
+      "level": 2,
+      "paragraphs": [
+        "Con sede en Valencia (España), Reig Martí lleva décadas especializada en ropa de cama de exterior —colchas, edredones, fundas nórdicas y cojines— más que en sábanas bajeras básicas.",
+        "Esa especialización se nota en tres detalles concretos: la densidad real del tejido jacquard (que evita que la colcha se vea fina o arrugada), la estabilidad de las costuras tras varios lavados y un patronaje largo (270 cm) que cubre bien incluso colchones altos modernos sin quedarse corto en los laterales."
+      ]
+    },
+    {
+      "id": "bouti-vs-funda-nordica-reig-marti",
+      "heading": "Colcha bouti frente a funda nórdica: qué elegir en Reig Martí",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente duda entre comprar una colcha bouti de Reig Martí o un juego de funda nórdica de la misma marca. La decisión depende de la época del año y de tu clima:",
+        "La colcha bouti tiene un relleno fijo fino (unos 100 g/m²) que no se puede sacar: es perfecta para primavera, verano, climas costeros suaves o dormitorios con calefacción central fuerte. La funda nórdica, en cambio, es un saco vacío pensado para meter un relleno de 250–400 g/m² en invierno."
+      ],
+      "callout": {
+        "label": "Ojo con los cojines",
+        "text": "Muchas colchas bouti de Reig Martí incluyen las fundas de cojín de 50×70 o 50×50 cm a juego, pero SIN relleno interior; comprueba la descripción antes de pedir."
+      }
+    },
+    {
+      "id": "medidas-caida-colcha-segun-cama",
+      "heading": "Cómo acertar con el tamaño de colcha según la altura de tu cama",
+      "level": 2,
+      "paragraphs": [
+        "Una colcha bouti luce elegante cuando cae de forma equilibrada por ambos lados del colchón hasta tapar el somier o el marco del canapé, pero sin arrastrar por el suelo.",
+        "Las medidas estándar de Reig Martí (180×270 cm para cama de 90; 235×270 cm para cama de 135; 250×270 cm para cama de 150; 270×270 cm para cama de 180) están pensadas para camas de altura normal. Si tienes un colchón extraalto de 35 cm sobre un canapé alto, en cama de 150 cm puede convenirte elegir la talla de 160/180 cm para ganar caída lateral."
+      ]
+    },
+    {
+      "id": "lavado-jacquard-y-sherpa",
+      "heading": "Cuidados de lavado para tejidos jacquard y sherpa",
+      "level": 2,
+      "paragraphs": [
+        "Los tejidos jacquard agradecen lavados en agua fría o a 30 °C con centrifugado suave (800 rpm) para no forzar el acolchado interno. En los modelos Sherpa, evita por completo el suavizante y la secadora caliente, ya que apelmazan los rizos del borreguillo y le quitan su tacto esponjoso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿qué comprar de Reig Martí?",
+    "paragraphs": [
+      "Si buscas una colcha de entretiempo con diseño textil auténtico y caída de tienda especializada, las colchas bouti jacquard de Reig Martí son una de las mejores opciones de Amazon.es.",
+      "Para invierno frío, sus edredones Sherpa ofrecen calor inmediato y tacto muy agradable, siempre que dispongas de una lavadora amplia o lavandería cercana para su limpieza anual. Y si solo quieres dar un toque acogedor al pie de la cama, sus plaids coordinados rematan el dormitorio con muy poco gasto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las colchas bouti de Reig Martí sirven para invierno?",
+      "answer": "Por sí solas son de entretiempo (100 g/m² aprox.). En invierno solo bastan en zonas muy cálidas o pisos con calefacción constante; en dormitorios fríos necesitarás añadir una manta debajo o usar un nórdico."
+    },
+    {
+      "question": "¿Incluyen los cojines rellenos las colchas Reig Martí?",
+      "answer": "Normalmente incluyen 1 o 2 fundas de cojín decorativas a juego (según ancho de cama), pero el relleno del cojín suele venderse por separado."
+    },
+    {
+      "question": "¿Se puede lavar en lavadora un edredón Sherpa de Reig Martí?",
+      "answer": "Las tallas de 90 y 105 cm caben en lavadoras de 7–8 kg; para medidas de 135, 150 y 180 cm se recomienda lavadora de 9–10 kg o acudir a una lavandería autoservicio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-edredones-rellenos-nordicos",
+    "mejores-juegos-fundas-nordicas-algodon-lino",
+    "pikolin-home-edredon-nordico-ecolofil-300g",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

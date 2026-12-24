@@ -1,0 +1,219 @@
+{
+  "id": 193,
+  "slug": "marca-brooklinen-sabanas-fundas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sabanas-algodon-hilos",
+  "title": "Brooklinen: Comparativa entre Classic Percale, Luxe Sateen y Linen",
+  "metaDescription": "Desglosamos el catálogo estrella de Brooklinen: qué línea elegir según tu clima, tallas USA y equivalencias en Europa.",
+  "primaryKeyword": "brooklinen sabanas espana usa opiniones",
+  "secondaryKeywords": [
+    "brooklinen sabanas espana usa opiniones",
+    "brooklinen classic percale amazon",
+    "comparativa sabanas algodon hilos",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Brooklinen: Comparativa entre Classic Percale, Luxe Sateen y Linen",
+  "amazonBrandsModels": [
+    "Brooklinen Classic Percale",
+    "Brooklinen Luxe Sateen",
+    "Brooklinen Washed Linen"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "100 % Algodón de fibra larga (Percal y Satén) y 100 % Lino Europeo",
+    "threadOrGsm": "270 hilos (Classic Percale), 480 hilos (Luxe Sateen), lino lavado",
+    "pocketDepth": "38 cm (15 pulgadas) en bajeras con etiquetas 'Long/Short Side'",
+    "thermalFeel": "Muy fresca (Percal/Lino) vs. sedosa y ligeramente más cálida (Luxe Sateen)",
+    "keyAlert": "Brooklinen usa exclusivamente tallas estadounidenses (Twin, Full, Queen, King, Cal King); su precio duplica al de California Design Den"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Brooklinen es la marca directa al consumidor más famosa de Estados Unidos en ropa de cama de gama media-alta, presente también en Amazon. Sus tres pilares son Classic Percale (270 hilos, mate y ultra fresco), Luxe Core Sateen (480 hilos, suave con brillo sutil) y Washed Linen (lino europeo relajado). Ofrece acabados excelentes, aunque su precio (130–280 $) obliga a compararla con opciones más económicas como California Design Den.",
+  "comparisonTable": {
+    "caption": "Las tres líneas principales de Brooklinen comparadas",
+    "headers": [
+      "Colección",
+      "Tejido y densidad",
+      "Tacto y caída",
+      "Clima recomendado",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Classic Percale",
+        "100 % algodón percal 270 hilos",
+        "Crujiente, mate y ligero",
+        "Calurosos y verano",
+        "135 € – 175 €"
+      ],
+      [
+        "Luxe Core Sateen",
+        "100 % algodón satén 480 hilos",
+        "Sedoso, fluido y con cuerpo",
+        "Todo el año / Invierno",
+        "155 € – 200 €"
+      ],
+      [
+        "Washed Linen",
+        "100 % lino europeo lavado",
+        "Texturizado, suelto y orgánico",
+        "Climas húmedos y verano",
+        "230 € – 290 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brooklinen Classic Percale Core Sheet Set",
+      "badge": "Favorita para verano",
+      "bestFor": "Personas calurosas que buscan tacto de camisa fresca y alta transpirabilidad",
+      "fabricComposition": "100 % algodón de fibra larga en ligamento percal 1×1",
+      "threadCountOrGsm": "270 hilos",
+      "pocketDepthCm": "38 cm (15 pulgadas)",
+      "careTemp": "Lavado a 30–40 °C; secadora baja",
+      "priceRange": "135 € – 175 € / $139 – $169 USD",
+      "keySpecs": [
+        "Etiquetas 'Long Side / Short Side' en la bajera para hacer la cama sin fallos",
+        "Certificación Oeko-Tex Standard 100",
+        "Disponible en lisos y rayas minimalistas combinables"
+      ],
+      "pros": [
+        "Ventilación sobresaliente que evita sudar por la noche",
+        "Gana mucha suavidad tras los primeros 4–5 lavados"
+      ],
+      "cons": [
+        "Se arruga con facilidad si no se saca rápido de la secadora y su precio es alto"
+      ],
+      "analysis": "El juego Classic Percale de 270 hilos es el producto que dio fama mundial a Brooklinen. A pesar de tener 'solo' 270 hilos —una cifra honesta para un percal de una sola capa—, la calidad de su fibra larga ofrece un tacto crujiente y aireado que resulta muy refrescante en noches cálidas. Incorpora detalles prácticos muy bien pensados, como las etiquetas que indican el lado largo y corto de la sábana bajera y cierres tipo sobre en las fundas de almohada para que no se salgan. Su único freno es el precio: cuesta casi el triple que un percal básico, por lo que conviene valorar si buscas exactamente su estética y suavidad progresiva.",
+      "queryES": "Brooklinen Classic Percale juego sabanas",
+      "queryUS": "Brooklinen Classic Percale Core Sheet Set"
+    },
+    {
+      "name": "Brooklinen Luxe Core Sateen Sheet Set",
+      "badge": "Bestseller de tacto sedoso",
+      "bestFor": "Quienes prefieren sábanas suaves desde el primer día con caída elegante",
+      "fabricComposition": "100 % algodón de fibra larga en ligamento satén 4×1",
+      "threadCountOrGsm": "480 hilos",
+      "pocketDepthCm": "38 cm (15 pulgadas)",
+      "careTemp": "Lavado suave a 30–40 °C",
+      "priceRange": "155 € – 200 € / $159 – $199 USD",
+      "keySpecs": [
+        "Acabado ligeramente lustroso y muy suave al contacto",
+        "Se arruga bastante menos que la versión Percale",
+        "Costuras reforzadas y elástico perimetral ancho"
+      ],
+      "pros": [
+        "Sensación inmediata de hotel boutique sin periodo de adaptación",
+        "Mayor resistencia a las arrugas visibles"
+      ],
+      "cons": [
+        "Retiene algo más de calor corporal que el Percale en agosto"
+      ],
+      "analysis": "Luxe Core Sateen es la colección más vendida de Brooklinen en Estados Unidos. Sus 480 hilos tejidos en satén crean una tela con más cuerpo, caída pesada y un tacto mantecoso que enamora desde la primera noche. Frente al Classic Percale, resulta mucho más amable para pieles sensibles que no disfrutan de la textura crujiente y luce más estirada sobre la cama. Eso sí, en comparativas directas frente a California Design Den 400 hilos, la diferencia de suavidad es sutil mientras que la diferencia de precio supera los 90 euros.",
+      "queryES": "Brooklinen Luxe Sateen sabanas",
+      "queryUS": "Brooklinen Luxe Core Sateen Sheet Set"
+    },
+    {
+      "name": "Brooklinen Washed Linen Sheet Set",
+      "badge": "Estética orgánica",
+      "bestFor": "Dormitorios luminosos y personas que buscan frescor seco en climas húmedos",
+      "fabricComposition": "100 % lino europeo (Bélgica/Francia) prelavado",
+      "threadCountOrGsm": "Lino lavado de peso medio",
+      "pocketDepthCm": "38 cm",
+      "careTemp": "Lavado en agua fría o 30 °C; secado suave",
+      "priceRange": "230 € – 290 € / $249 – $289 USD",
+      "keySpecs": [
+        "Elaborado con lino europeo de fibra larga",
+        "Absorbe hasta un 20 % de humedad sin sentirse mojado",
+        "Look relajado sin necesidad de plancha"
+      ],
+      "pros": [
+        "Termorregulación natural excelente todo el año",
+        "Cada lavado lo vuelve más flexible"
+      ],
+      "cons": [
+        "Precio muy elevado y suelta pelusa durante los primeros lavados"
+      ],
+      "analysis": "La línea de lino lavado de Brooklinen está pensada para quien busca esa estética de revista escandinava y una gran absorción de humedad. Como todo lino auténtico, tiene un tacto ligeramente rugoso comparado con el satén y requiere un presupuesto cercano a los 250 euros.",
+      "queryES": "Brooklinen Washed Linen sabanas lino",
+      "queryUS": "Brooklinen Washed Linen Sheet Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tallas-brooklinen-espana-latam",
+      "heading": "Compatibilidad de tallas Brooklinen en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Si compras Brooklinen desde México, Colombia o Estados Unidos, las tallas Twin, Full, Queen, King y California King coincidirán directamente con tu colchón.",
+        "Si compras desde España, debes aplicar la tabla de equivalencias: la talla Full (137 × 190 cm) encaja en camas de 135 cm; la talla Queen (152 × 203 cm) se adapta bien a camas de 150 × 200 cm gracias a su elástico firme. Sin embargo, la talla King americana (193 × 203 cm) queda ancha en una cama española de 180 cm, y sus fundas de almohada (51 × 76 cm en Queen) no sirven para almohada corrida española de 150 cm."
+      ],
+      "callout": {
+        "label": "Detalle de compra",
+        "text": "En Brooklinen puedes elegir entre 'Core Sheet Set' (bajera + encimera + 2 fundas) o 'Hardcore Bundle' (añade funda nórdica y 2 fundas extra)."
+      }
+    },
+    {
+      "id": "brooklinen-vs-california-design-den",
+      "heading": "¿Vale la pena pagar el sobreprecio de Brooklinen frente a alternativas de Amazon?",
+      "level": 2,
+      "paragraphs": [
+        "Es la pregunta inevitable. Brooklinen ofrece un diseño cromático muy cuidado (rayas finas, tonos tierra, ediciones limitadas), etiquetas de orientación muy útiles y una garantía de marca fuerte en EE. UU.",
+        "Sin embargo, en términos estrictamente textiles, marcas como California Design Den (en tallaje USA) o Bassols (en tallaje español) ofrecen algodones de fibra larga con un rendimiento muy cercano por bastante menos dinero en el primer caso, o acabados más clásicos de hostelería en el segundo."
+      ]
+    },
+    {
+      "id": "durabilidad-real-luxe-vs-classic",
+      "heading": "Durabilidad a largo plazo: por qué el Percale suele envejecer mejor que el Sateen",
+      "level": 2,
+      "paragraphs": [
+        "En las reseñas de usuarios tras dos o tres años de uso, el Classic Percale tiende a aguantar mejor el desgaste que el Luxe Sateen. El motivo es puramente estructural: la trama cruzada 1×1 del percal sujeta cada hilo por ambos lados, reduciendo desgarros en los talones.",
+        "El satén de 480 hilos ofrece una suavidad inicial superior, pero sus hilos largos expuestos son más sensibles al roce de talones secos, uñas de mascotas o lavados con prendas con cremalleras."
+      ]
+    },
+    {
+      "id": "como-lavar-brooklinen",
+      "heading": "Cómo lavar tus sábanas Brooklinen para evitar encogimiento",
+      "level": 2,
+      "paragraphs": [
+        "Lava siempre en agua fría o máximo a 40 °C con detergente líquido suave y sin suavizante. Saca las sábanas de la secadora cuando todavía estén ligeramente húmedas y extiéndelas sobre la cama para minimizar las arrugas del algodón puro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué línea de Brooklinen elegir",
+    "paragraphs": [
+      "Elige Brooklinen Classic Percale si duermes con calor, te gustan las sábanas frescas estilo hotel veraniego y buscas una tela duradera. Elige Luxe Core Sateen si priorizas la suavidad inmediata, menos arrugas y una sensación más abrigada y sedosa.",
+      "Solo recuerda que, si compras desde España y tienes almohada corrida o cama de 180 cm, te resultará mucho más práctico optar por marcas con tallaje europeo como Bassols o Burrito Blanco."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más fresca, Brooklinen Classic Percale o Luxe Sateen?",
+      "answer": "La Classic Percale es claramente más fresca y transpirable gracias a su tejido abierto 1×1 de 270 hilos; la Luxe Sateen (480 hilos) es más densa y abriga un poco más."
+    },
+    {
+      "question": "¿Las sábanas bajeras de Brooklinen sirven para colchones altos?",
+      "answer": "Sí, tienen un bolsillo profundo de 38 cm (15 pulgadas) que cubre sin problema colchones modernos de hasta 34–35 cm."
+    },
+    {
+      "question": "¿Brooklinen incluye sábana encimera en sus sets?",
+      "answer": "Sí, tanto el Core Sheet Set como el Hardcore Bundle incluyen sábana bajera ajustable, sábana encimera plana y dos fundas de almohada (una en talla Twin)."
+    }
+  ],
+  "relatedSlugs": [
+    "burrito-blanco-vs-bassols-sabanas-algodon",
+    "california-design-den-saten-400-hilos",
+    "mejores-juegos-de-sabanas-calidad-precio",
+    "coop-home-goods-original-almohada-ajustable"
+  ]
+}

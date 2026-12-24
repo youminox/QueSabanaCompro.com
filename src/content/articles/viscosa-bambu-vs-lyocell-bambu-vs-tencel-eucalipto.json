@@ -1,0 +1,210 @@
+{
+  "id": 40,
+  "slug": "viscosa-bambu-vs-lyocell-bambu-vs-tencel-eucalipto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sabanas-bambu-lino-seda",
+  "title": "Viscosa de Bambú vs Lyocell de Bambú vs Tencel de Eucalipto",
+  "metaDescription": "Diferencias de proceso ecológico, resistencia en mojado, tacto frío y evacuación de humedad entre las 3 fibras botánicas de moda.",
+  "primaryKeyword": "bambu vs tencel eucalipto sabanas",
+  "secondaryKeywords": [
+    "bambu vs tencel eucalipto sabanas",
+    "bedsure 100% bambú amazon",
+    "guia sabanas bambu lino seda",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Viscosa de Bambú vs Lyocell de Bambú vs Tencel de Eucalipto",
+  "amazonBrandsModels": [
+    "Bedsure 100% Bambú",
+    "Sijo AiryWeight Tencel"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Fibras Regeneradas de Celulosa (Rayón/Viscosa vs Lyocell)",
+    "threadOrGsm": "120 a 145 GSM (equivale a 250–300 hilos)",
+    "pocketDepth": "Ajuste fluido con caída pesada sobre el colchón",
+    "thermalFeel": "Frescas al tacto, sedosas y altamente transpirables",
+    "keyAlert": "Muchos packs baratos etiquetados como 'bambú' en Amazon son en realidad mezcla 60 % poliéster / 40 % rayón"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tres proceden de pulpa vegetal, pero se diferencian en el proceso químico y en su resistencia al lavado. La viscosa (o rayón) de bambú es muy suave y asequible, aunque usa solventes más agresivos y es algo más frágil en mojado; el lyocell de bambú emplea un circuito cerrado más ecológico y resiste mejor; y el Tencel de eucalipto (marca registrada de Lenzing) ofrece el mayor control de calidad, durabilidad y evacuación de humedad.",
+  "products": [
+    {
+      "name": "Bedsure 100 % Viscosa de Bambú Cooling",
+      "badge": "Mejor precio en bambú",
+      "bestFor": "Probar la suavidad y frescura del bambú puro sin superar los 60–75 €",
+      "fabricComposition": "100 % rayón/viscosa derivado de bambú",
+      "threadCountOrGsm": "135–140 GSM aprox.",
+      "pocketDepthCm": "Hasta 40 cm (16 pulgadas)",
+      "careTemp": "Lavado en agua fría a 30 °C ciclo suave",
+      "priceRange": "50 € – 75 € / $50 – $75 USD",
+      "keySpecs": [
+        "100 % fibra de bambú sin mezcla de poliéster",
+        "Certificación Oeko-Tex Standard 100",
+        "Tacto muy frío y sedoso ideal para verano"
+      ],
+      "pros": [
+        "Excelente relación frescura-precio",
+        "Gran suavidad inmediata sin necesidad de varios lavados"
+      ],
+      "cons": [
+        "Se arruga más que el poliéster y requiere lavado delicado en frío"
+      ],
+      "analysis": "Bedsure demuestra que no hace falta gastar 150 euros para dormir sobre viscosa de bambú auténtica. Su tacto es sedoso, fresco y ligero, siempre que respetes el lavado en frío y evites secadoras calientes.",
+      "queryES": "Bedsure sabanas 100 bambu",
+      "queryUS": "Bedsure 100 Bamboo Sheet Set Cooling"
+    },
+    {
+      "name": "Sijo AiryWeight 100 % Tencel Lyocell",
+      "badge": "Referencia Tencel Eucalipto",
+      "bestFor": "Durmientes exigentes con sudoración nocturna que buscan fibra más duradera y sostenible",
+      "fabricComposition": "100 % Tencel Lyocell de eucalipto",
+      "threadCountOrGsm": "135 GSM aprox.",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 30 °C ciclo delicado",
+      "priceRange": "110 € – 150 € / $120 – $160 USD",
+      "keySpecs": [
+        "Proceso de producción en circuito cerrado que recicla >99 % del agua y disolventes",
+        "Mayor resistencia a la tracción en húmedo que la viscosa estándar",
+        "Menor tendencia a encoger o hacer bolitas tras decenas de lavados"
+      ],
+      "pros": [
+        "Acabado más estable y resistente a largo plazo",
+        "Control de humedad sobresaliente"
+      ],
+      "cons": [
+        "Precio aproximadamente el doble que la viscosa de bambú estándar"
+      ],
+      "analysis": "El Tencel de eucalipto de Sijo se siente ligeramente más firme y menos resbaladizo que la viscosa de bambú económica, con una resistencia superior dentro de la lavadora.",
+      "queryES": "Sijo AiryWeight Tencel sabanas",
+      "queryUS": "Sijo AiryWeight Eucalyptus Tencel Sheet Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-fibras-botanicas",
+      "heading": "Viscosa de Bambú vs. Lyocell de Bambú vs. Tencel de Eucalipto",
+      "level": 2,
+      "paragraphs": [
+        "En el etiquetado textil de Europa y Estados Unidos, el bambú y el eucalipto pertenecen a la familia de las fibras celulósicas regeneradas: se extrae la celulosa de la planta, se disuelve y se hila en filamentos ultrafinos más suaves que el algodón.",
+        "Sin embargo, el método químico usado para disolver esa pulpa cambia por completo la huella ambiental y la resistencia física de la sábana."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de las 3 fibras vegetales frescas",
+        "headers": [
+          "Característica",
+          "Viscosa / Rayón de Bambú",
+          "Lyocell de Bambú",
+          "Tencel Lyocell (Eucalipto)"
+        ],
+        "rows": [
+          [
+            "Proceso de fabricación",
+            "Químico abierto (sosa cáustica / disulfuro)",
+            "Circuito cerrado no tóxico",
+            "Circuito cerrado patentado (Lenzing)"
+          ],
+          [
+            "Resistencia en mojado",
+            "Media-baja (delicada al lavar)",
+            "Alta",
+            "Muy alta"
+          ],
+          [
+            "Tacto y caída",
+            "Muy sedoso, fluido, casi líquido",
+            "Suave y fresco, algo más mate",
+            "Sedoso pero con un punto más de cuerpo"
+          ],
+          [
+            "Rango de precio habitual",
+            "50 € – 85 €",
+            "85 € – 130 €",
+            "105 € – 160 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-detectar-bambu-falso-amazon",
+      "heading": "Cuidado con el truco del 'Bambú' en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar sábanas de bambú por debajo de 35 euros, es muy frecuente encontrar títulos que destacan 'Bamboo Blend' o 'Ultra Soft Bamboo' en letras grandes.",
+        "Cuando bajas a la ficha técnica, muchas de esas sábanas contienen un 60 % o un 70 % de microfibra de poliéster y solo un 30 % de viscosa de bambú. Esa mezcla pierde casi toda la capacidad de evacuación del sudor y tiende a hacer bolitas rápido."
+      ],
+      "callout": {
+        "label": "Checklist rápido",
+        "text": "Exige siempre que la etiqueta diga '100 % Viscosa de Bambú', '100 % Rayón de Bambú' o '100 % Tencel Lyocell'. Descarta mezclas con poliéster si buscas frescor."
+      }
+    },
+    {
+      "id": "cuidado-lavado-fibras-celulosicas",
+      "heading": "Por qué se arrugan o encogen si las lavas como el algodón",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la viscosa de bambú como el Tencel absorben muchísima agua dentro de la lavadora, volviéndose más pesadas durante el centrifugado. Si las lavas a 60 °C o las metes en una secadora muy caliente, pueden encoger hasta un 5 % o marcar arrugas permanentes.",
+        "Lávalas siempre en agua fría o a máximo 30 °C, con detergente líquido suave, centrifugado bajo (800 rpm) y sin lejía ni suavizante. Si las tiendes extendidas nada más terminar el ciclo, el propio peso de la tela húmeda estira la mayoría de los pliegues."
+      ],
+      "bullets": [
+        "Elige Viscosa de Bambú 100 % si quieres probar la frescura botánica al mejor precio y no te importa cuidar el lavado.",
+        "Elige Tencel de Eucalipto si buscas máxima durabilidad a lo largo de los años y certificación ecológica estricta."
+      ]
+    },
+    {
+      "id": "como-distinguir-calidad-real-en-etiqueta",
+      "heading": "Checklist para verificar autenticidad, gramaje y certificaciones antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Como el mercado está lleno de juegos que usan el término «bambú» como simple gancho comercial, conviene revisar cuatro datos objetivos en la ficha del producto antes de decidirte. No te quedes solo con el tacto anunciado en las imágenes promocionales.",
+        "Una fibra celulósica bien confeccionada dura años si tiene el gramaje adecuado y un proceso de hilado controlado.",
+        "Presta atención también al tipo de tejido: tanto el bambú como el Tencel suelen tejerse en ligamento satén fluido o en sarga suave. Si buscas máxima frescura veraniega, evita variantes acolchadas o cepilladas y quédate con un tejido liso de una sola capa."
+      ],
+      "bullets": [
+        "Composición exacta 100 %: rechaza cualquier juego que mezcle viscosa o lyocell con poliéster o microfibra.",
+        "Gramaje equilibrado: busca entre 130 y 145 GSM; por debajo de 110 GSM la tela puede transparentar y rasgarse en la zona de los pies.",
+        "Certificaciones fiables: OEKO-TEX Standard 100 garantiza ausencia de sustancias nocivas, y la etiqueta oficial TENCEL™ acredita el proceso en circuito cerrado de Lenzing.",
+        "Profundidad de bolsillo: asegúrate de que la bajera cubra el alto real de tu colchón más topper para evitar tensión excesiva en las costuras."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-presupuesto-espana-latam",
+      "heading": "Cuál elegir según tu presupuesto y disponibilidad en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España, México, Colombia o Estados Unidos, la viscosa de bambú 100 % es la puerta de entrada más accesible: por 50 a 75 euros obtienes ese tacto frío y fluido inmediato que alivia las noches de verano, siempre que la laves en frío y sin suavizante.",
+        "Si duermes con sudoración intensa todo el año, lavas las sábanas cada semana sin falta o quieres una fibra más resistente al desgaste en húmedo, invertir en Tencel Lyocell de eucalipto compensa a medio plazo porque mantiene mejor la estructura del tejido lavado tras lavado.",
+        "Por último, ten en cuenta el tacto personal antes de decidirte por el material. Quienes adoran una caída muy fluida, sedosa y casi líquida sobre la piel suelen disfrutar más con la viscosa de bambú de 135 GSM; en cambio, quienes prefieren una tela fresca pero con un punto extra de cuerpo y estabilidad al moverse por la cama se sienten más cómodos con el Tencel Lyocell de eucalipto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Tencel y el Lyocell son lo mismo?",
+      "answer": "Sí en cuanto a proceso: Tencel es la marca comercial registrada por la empresa austriaca Lenzing para su fibra Lyocell (normalmente de eucalipto o haya), garantizando trazabilidad y circuito cerrado."
+    },
+    {
+      "question": "¿Qué da más frío al acostarse, el bambú o el Tencel?",
+      "answer": "En el primer contacto son prácticamente idénticos: ambos se sienten más fríos y sedosos que el algodón. Con el paso de las horas, el Tencel de eucalipto gestiona ligeramente mejor picos altos de humedad."
+    },
+    {
+      "question": "¿Hacen bolitas las sábanas de bambú?",
+      "answer": "Las sábanas de 100 % bambú o Tencel de buena densidad (130–145 GSM) rara vez hacen bolitas si se lavan solas en ciclo suave. Las mezclas baratas de bambú con poliéster sí suelen hacer bolitas en pocos meses."
+    }
+  ],
+  "relatedSlugs": [
+    "lilysilk-funda-almohada-seda-mulberry-22-momme",
+    "mejores-sabanas-frescas-verano-personas-calurosas",
+    "sabanas-bambu-100-viscosa-lyocell",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

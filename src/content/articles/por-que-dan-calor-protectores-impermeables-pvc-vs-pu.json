@@ -1,0 +1,202 @@
+{
+  "id": 60,
+  "slug": "por-que-dan-calor-protectores-impermeables-pvc-vs-pu",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "protectores-toppers-colchon",
+  "title": "Por Qué Dan Calor Algunos Protectores Impermeables (PVC vs PU)",
+  "metaDescription": "Cómo funcionan las membranas microporosas de poliuretano bajo Tencel o algodón para bloquear líquidos dejando escapar el vapor.",
+  "primaryKeyword": "protector colchon impermeable sin calor pvc vs pu",
+  "secondaryKeywords": [
+    "protector colchon impermeable sin calor pvc vs pu",
+    "pikolin home protector tencel amazon",
+    "guia protectores toppers colchon",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Por Qué Dan Calor Algunos Protectores Impermeables (PVC vs PU)",
+  "amazonBrandsModels": [
+    "Pikolin Home Protector Tencel",
+    "Velfont Savia Tencel"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Membrana PVC/Vinilo (no transpirable) vs Poliuretano Microporoso PU + Tencel/Algodón",
+    "threadOrGsm": "Lámina PU ultrafina impermeable + capa superior natural",
+    "pocketDepth": "Ajuste tipo bajera o funda integral",
+    "thermalFeel": "PU + Tencel: bloquea agua líquida y evacúa vapor de sudor",
+    "keyAlert": "Evita cualquier protector que mencione 'PVC' o 'Vinilo' si duermes en verano o sobre colchón viscoelástico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 953,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los protectores impermeables baratos dan calor y hacen ruido porque usan una lámina sólida de PVC o vinilo que bloquea por completo la circulación de aire. En cambio, los protectores modernos utilizan una membrana microporosa de poliuretano (PU) combinada con tejidos superiores frescos como el Tencel (lyocell) o el algodón, frenando los líquidos pero dejando escapar el vapor corporal.",
+  "products": [
+    {
+      "name": "Pikolin Home Protector Colchón Impermeable Tencel",
+      "badge": "Máxima frescura impermeable",
+      "bestFor": "Personas calurosas que necesitan impermeabilidad sin sensación plástica ni sudor",
+      "fabricComposition": "Superficie 100 % Lyocell Tencel + membrana impermeable transpirable de PU",
+      "threadCountOrGsm": "Tejido liso sedoso de alta absorción",
+      "pocketDepthCm": "Hasta 32 cm",
+      "careTemp": "Lavado hasta 40–60 °C; sin plancha",
+      "priceRange": "28 € – 44 € / $32 – $50 USD",
+      "keySpecs": [
+        "Fibra botánica Tencel de eucalipto con tacto frío natural",
+        "Membrana de poliuretano silenciosa e imperceptible bajo la sábana",
+        "Medidas españolas exactas de 80 a 200 cm"
+      ],
+      "pros": [
+        "Absorbe y libera la humedad mucho mejor que el poliéster o el rizo grueso",
+        "Cero ruido de bolsa al darse la vuelta"
+      ],
+      "cons": [
+        "Faldón válido hasta 32 cm (justo en colchones americanos muy altos)"
+      ],
+      "analysis": "El protector de Tencel de Pikolin Home ejemplifica la evolución del sector: combina la lámina de PU microporosa con lyocell de eucalipto en superficie, ofreciendo un contacto liso y fresco que apenas altera la transpiración del colchón.",
+      "queryES": "Pikolin Home protector colchon impermeable tencel",
+      "queryUS": "Tencel waterproof mattress protector polyurethane"
+    },
+    {
+      "name": "Velfont Protector Impermeable Savia Tencel",
+      "badge": "Alternativa Tencel extra suave",
+      "bestFor": "Pieles sensibles y colchones viscoelásticos que retienen calor",
+      "fabricComposition": "100 % Tencel + lámina Neotherm (PU microporoso)",
+      "threadCountOrGsm": "Punto Tencel elástico",
+      "pocketDepthCm": "Hasta 30–32 cm",
+      "careTemp": "Lavado a 60 °C",
+      "priceRange": "30 € – 48 € / $35 – $54 USD",
+      "keySpecs": [
+        "Membrana Neotherm altamente transpirable",
+        "Tejido termorregulador de origen natural",
+        "Elástico en todo el perímetro para evitar bolsas"
+      ],
+      "pros": [
+        "Mantiene la adaptabilidad del colchón sin efecto tambor",
+        "Apto para lavados frecuentes a 60 °C"
+      ],
+      "cons": [
+        "Precio ligeramente superior a los protectores básicos de algodón"
+      ],
+      "analysis": "Velfont Savia utiliza una membrana de poliuretano de alta permeabilidad al vapor bajo tejido Tencel elástico, evitando que el calor quede atrapado entre tu espalda y el núcleo viscoelástico.",
+      "queryES": "Velfont protector impermeable savia tencel",
+      "queryUS": "Velfont Tencel breathable waterproof mattress cover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-de-por-que-dan-calor",
+      "heading": "El problema físico: agua líquida frente a vapor de sudor",
+      "level": 2,
+      "paragraphs": [
+        "Cada noche una persona libera entre 200 y 400 mililitros de humedad en forma de vapor corporal y sudoración leve. Cuando duermes sobre un colchón normal con una sábana de algodón, ese vapor atraviesa la tela y se disipa en el interior del colchón.",
+        "Si interpones una lámina plástica sólida de PVC o vinilo, creas un efecto invernadero: el vapor choca contra el plástico, se condensa en la sábana bajera y eleva la temperatura percibida en la espalda, provocando despertares por calor incluso en invierno."
+      ],
+      "bullets": [
+        "PVC / Vinilo: barrera hermética total; retiene calor, cruje y se cuartea con los lavados.",
+        "Poliuretano (PU) microporoso: lámina flexible con poros microscópicos más pequeños que una gota de agua pero más grandes que una molécula de vapor.",
+        "Resultado: el líquido derramado no pasa al colchón, pero el aire caliente y el vapor sí escapan."
+      ]
+    },
+    {
+      "id": "comparativa-pvc-vs-pu-tencel",
+      "heading": "PVC frente a Poliuretano (PU) y tejidos superiores",
+      "level": 2,
+      "paragraphs": [
+        "No basta con que la membrana trasera sea de PU; el tejido que toca tu sábana bajera también condiciona cuánto calor sientes al acostarte."
+      ],
+      "table": {
+        "caption": "Comportamiento térmico y acústico según combinación de materiales",
+        "headers": [
+          "Tipo de protector",
+          "Transpiración",
+          "Ruido al moverse",
+          "Sensación en verano"
+        ],
+        "rows": [
+          [
+            "PVC / Vinilo económico",
+            "Nula",
+            "Alto (efecto plástico)",
+            "Muy caluroso y húmedo"
+          ],
+          [
+            "Poliéster liso + PU",
+            "Media-baja",
+            "Muy bajo",
+            "Algo cálido en noches de julio"
+          ],
+          [
+            "Rizo algodón + PU",
+            "Buena",
+            "Bajo",
+            "Confortable (absorbe humedad)"
+          ],
+          [
+            "Tencel (Lyocell) + PU",
+            "Excelente",
+            "Imperceptible",
+            "El más fresco y seco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-papel-del-tencel-y-el-algodon",
+      "heading": "Por qué combinar PU con Tencel o bambú reduce la sudoración",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la membrana de PU deje pasar el vapor, si la tela superior es poliéster barato, ese tejido sintético se calentará rápido bajo tu cuerpo. En cambio, fibras celulósicas como el Tencel (lyocell de eucalipto) o el algodón peinado absorben la humedad inicial y la distribuyen para que se evapore rápido.",
+        "Por eso en personas calurosas o en colchones viscoelásticos —que de por sí ya abrigan más que los de muelles— la pareja Tencel + PU marca una diferencia enorme frente a un cubrecolchón acolchado de fibra sintética."
+      ],
+      "callout": {
+        "label": "Ojo con los protectores acolchados impermeables",
+        "text": "Si un protector combina membrana impermeable + relleno acolchado de poliéster grueso, añadirá una capa extra de aislamiento térmico ideal para invierno, pero dará más calor en verano."
+      }
+    },
+    {
+      "id": "como-cuidar-la-membrana-pu",
+      "heading": "Errores de lavado que arruinan la transpirabilidad del PU",
+      "level": 2,
+      "paragraphs": [
+        "La lámina microporosa de poliuretano es muy fina (a menudo de apenas unas micras) para no restar suavidad. Si utilizas suavizante en la lavadora, los residuos grasos taponan esos microporos y reducen su transpirabilidad.",
+        "Asimismo, secarlo a temperatura alta en secadora o plancharlo puede fundir la membrana y crear grietas por las que luego se filtra el líquido. Lávalo a 30–40 °C (o hasta 60 °C si el fabricante lo autoriza) y sécalo al aire."
+      ]
+    },
+    {
+      "id": "necesitas-realmente-impermeable",
+      "heading": "¿Cuándo elegir impermeable y cuándo basta un cubrecolchón transpirable?",
+      "level": 2,
+      "paragraphs": [
+        "Si hay niños pequeños, mascotas, incontinencia o sueles desayunar en la cama, un protector impermeable con membrana de PU es imprescindible para salvar la garantía del colchón, ya que casi todos los fabricantes anulan la cobertura si detectan manchas de humedad o cercos amarillos en la tela.",
+        "Si vives solo, no sudas en exceso y tu único objetivo es proteger la tela del colchón del polvo y el roce diario, un cubrecolchón 100 % algodón o Tencel no impermeable transpirará todavía un punto más y te ofrecerá una superficie totalmente libre de barreras sintéticas. Para quienes buscan un término medio, conviene combinar un protector fino de PU bajo una sábana bajera de algodón percal de 200 hilos o bambú refrescante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los protectores de poliuretano (PU) caducan o pierden impermeabilidad?",
+      "answer": "Con un uso normal y lavado sin suavizante ni secadora caliente, una buena membrana de PU dura entre 3 y 5 años. Con el paso de muchos lavados puede microfisurarse, momento en que conviene renovarlo."
+    },
+    {
+      "question": "¿Un protector impermeable Tencel quita adaptabilidad a mi colchón viscoelástico?",
+      "answer": "Los modelos de punto Tencel elástico se estiran en cuatro direcciones y no crean el efecto tambor tenso que endurece la superficie del colchón."
+    },
+    {
+      "question": "¿Cómo sé en Amazon si un protector lleva PVC o PU?",
+      "answer": "Busca términos como 'Poliuretano (PU)', 'libre de vinilo / PVC / ftalatos' o 'membrana transpirable'. Desconfía de protectores impermeables muy baratos (menos de 10 €) que no especifican el material de la barrera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-protectores-colchon-impermeables-transpirables",
+    "mejores-toppers-sobrecolchones-viscoelasticos",
+    "pikolin-home-protector-colchon-impermeable-tencel",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

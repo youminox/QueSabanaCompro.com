@@ -1,0 +1,222 @@
+{
+  "id": 168,
+  "slug": "marca-sijo-ropa-cama-eucalipto-tencel",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sabanas-bambu-lino-seda",
+  "title": "Sijo Home: Comparativa de Sábanas, Fundas y Nórdicos de Eucalipto",
+  "metaDescription": "Analizamos la gama termorreguladora de Sijo (AiryWeight Tencel, French Linen y Clima) para durmientes calurosos.",
+  "primaryKeyword": "sijo ropa de cama tencel opiniones",
+  "secondaryKeywords": [
+    "sijo ropa de cama tencel opiniones",
+    "sijo airyweight tencel amazon",
+    "comparativa sabanas bambu lino seda",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Sijo Home: Comparativa de Sábanas, Fundas y Nórdicos de Eucalipto",
+  "amazonBrandsModels": [
+    "Sijo AiryWeight Tencel",
+    "Sijo French Linen",
+    "Sijo Clima Duvet"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Tencel Lyocell de Eucalipto, Lino Francés y Fibra Clima PCM",
+    "threadOrGsm": "130 GSM (AiryWeight) / 170 GSM (Linen)",
+    "pocketDepth": "Hasta 40 cm (16 pulgadas)",
+    "thermalFeel": "Frescura activa y evacuación rápida del sudor nocturno",
+    "keyAlert": "Sijo AiryWeight usa Tencel Lyocell de eucalipto en circuito cerrado, más resistente que la viscosa de bambú"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Sijo Home en Amazon, las sábanas Sijo AiryWeight Eucalyptus Tencel son la compra estrella para durmientes calurosos que buscan tacto frío, sedoso y gran resistencia a las bolitas. Sijo French Linen es la mejor alternativa si prefieres textura mate aireada para todo el año y climas húmedos, mientras que el relleno nórdico Sijo Clima destaca para quienes sudan bajo el edredón en invierno.",
+  "comparisonTable": {
+    "caption": "Catálogo Sijo Home en Amazon: comparativa entre sus tres líneas principales",
+    "headers": [
+      "Línea Sijo",
+      "Material principal",
+      "Tacto y caída",
+      "Mejor uso térmico",
+      "Altura / Medidas",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Sijo AiryWeight Tencel",
+        "100 % Tencel Lyocell (eucalipto)",
+        "Liso, sedoso y frío",
+        "Sudoración nocturna y verano",
+        "Hasta 40 cm (Twin–Cal King)",
+        "125 € – 165 €"
+      ],
+      [
+        "Sijo French Linen",
+        "100 % lino francés de Normandía",
+        "Mate con textura natural",
+        "Cuatro estaciones / humedad",
+        "Hasta 40 cm (Twin–Cal King)",
+        "190 € – 245 €"
+      ],
+      [
+        "Sijo Clima Duvet / Comforter",
+        "Exterior Tencel + relleno Clima PCM",
+        "Mullido y ligero",
+        "Nórdico refrescante para calurosos",
+        "Twin, Full/Queen, King",
+        "150 € – 210 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sijo AiryWeight Eucalyptus Tencel Sheet Set",
+      "badge": "Estrella de la marca",
+      "bestFor": "Personas calurosas, sudores nocturnos y pieles sensibles que quieren frescor sedoso",
+      "fabricComposition": "100 % Tencel Lyocell auténtico procedente de pulpa de eucalipto austriaco",
+      "threadCountOrGsm": "130 GSM aprox.",
+      "pocketDepthCm": "Hasta 40 cm con elástico completo",
+      "careTemp": "Lavado en frío ciclo delicado; secar al aire o secadora mínima",
+      "priceRange": "125 € – 165 € / $135 – $180 USD",
+      "keySpecs": [
+        "Certificación OEKO-TEX Standard 100 libre de químicos irritantes",
+        "Absorbe un 50 % más de humedad que el algodón tradicional",
+        "Opciones con o sin sábana encimera en algunos packs"
+      ],
+      "pros": [
+        "Sensación genuinamente fría al deslizarse entre las sábanas",
+        "Más resistente al desgarro y al pilling que el rayón de bambú barato",
+        "No acumula electricidad estática y es muy amable con pieles atópicas"
+      ],
+      "cons": [
+        "Precio claramente superior a marcas económicas de bambú como Bedsure",
+        "Se arruga si se deja amontonada en la lavadora"
+      ],
+      "analysis": "Sijo AiryWeight es una de las mejores referencias de Tencel Lyocell puro en Amazon. A diferencia de las sábanas etiquetadas genéricamente como 'bambú' (que suelen fabricarse mediante proceso de viscosa química más agresivo y menos duradero), el Lyocell de eucalipto de Sijo se hila en circuito cerrado logrando una fibra más uniforme y resistente en húmedo. Al tacto tiene un punto intermedio muy logrado: es sedoso y fresco sin llegar a resultar tan resbaladizo como la seda o algunos satenes sintéticos. Su fuerte real aparece a mitad de la noche: si sueles despertarte con la espalda húmeda, el Tencel absorbe el vapor al instante y lo libera hacia fuera manteniendo la cama seca.",
+      "queryES": "Sijo AiryWeight Tencel sabanas eucalipto",
+      "queryUS": "Sijo AiryWeight Eucalyptus Tencel Sheet Set"
+    },
+    {
+      "name": "Sijo TempTune / French Linen Sheet Set",
+      "badge": "Mejor textura natural",
+      "bestFor": "Amantes del lino europeo lavado a la piedra que buscan transpirabilidad máxima",
+      "fabricComposition": "100 % lino francés cultivado en Normandía",
+      "threadCountOrGsm": "170 GSM aprox.",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado en frío o 30 °C; secado suave",
+      "priceRange": "190 € – 245 € / $205 – $265 USD",
+      "keySpecs": [
+        "Prelavado enzimático para suavidad inmediata sin rigidez extrema",
+        "Estética relajada con caída orgánica de boutique",
+        "Termorregulación excelente en verano y templada en invierno"
+      ],
+      "pros": [
+        "Fibra hueca extremadamente duradera que mejora durante años",
+        "Ideal para habitaciones húmedas o personas que odian el tacto sedoso"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas de lino en Amazon",
+        "Aspecto arrugado inherente al lino auténtico"
+      ],
+      "analysis": "Para quienes prefieren un tacto mate con cuerpo y textura frente a la suavidad lisa del eucalipto, la línea French Linen de Sijo utiliza lino francés prelavado de muy buena densidad (en torno a 170 GSM). Frente a linos más baratos que se sienten ásperos o demasiado finos, Sijo logra una caída equilibrada y colores modernos muy bien teñidos. Es una sábana para todo el año que respira mejor que cualquier algodón.",
+      "queryES": "Sijo French Linen sabanas lino",
+      "queryUS": "Sijo French Linen Sheet Set"
+    },
+    {
+      "name": "Sijo Clima Tech / Cooling Comforter (Edredón Nórdico)",
+      "badge": "Nórdico para calurosos",
+      "bestFor": "Quienes necesitan arroparse con peso ligero en invierno sin sudar bajo el edredón",
+      "fabricComposition": "Exterior 100 % Tencel Lyocell + relleno reciclado con fibra Clima termorreguladora",
+      "threadCountOrGsm": "Peso medio ligero para todo el año",
+      "pocketDepthCm": "Lazos en las esquinas para sujetar a funda nórdica",
+      "careTemp": "Lavable a máquina en ciclo suave con agua fría",
+      "priceRange": "150 € – 210 € / $160 – $225 USD",
+      "keySpecs": [
+        "Material de cambio de fase (PCM) que absorbe picos de calor corporal",
+        "Puede usarse directamente como edredón sin funda o dentro de funda Tencel",
+        "Acolchado en caja para evitar que el relleno se desplace"
+      ],
+      "pros": [
+        "Evita el efecto horno de los nórdicos sintéticos tradicionales",
+        "Muy suave y adaptable al cuerpo sin resultar pesado"
+      ],
+      "cons": [
+        "Insuficiente si vives en zonas muy frías sin calefacción en invierno"
+      ],
+      "analysis": "El Sijo Clima Comforter completa el ecosistema de descanso fresco de la marca. Su combinación de cubierta exterior de eucalipto con fibras termorreguladoras en el interior mantiene una temperatura estable cuando duermes tapado, siendo un alivio notable para parejas donde uno pasa calor bajo cualquier edredón de pluma o poliéster.",
+      "queryES": "Sijo Clima edredon nordico refrescante",
+      "queryUS": "Sijo Cooling Comforter Eucalyptus Tencel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eucalipto-tencel-vs-bambu-convencional",
+      "heading": "Tencel de eucalipto Sijo vs sábanas de bambú baratas: dónde está la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, el Tencel de eucalipto y la viscosa de bambú se sienten parecidos: ambos son frescos, suaves y fluidos. Sin embargo, existen diferencias importantes en fabricación y resistencia que explican el precio de Sijo.",
+        "La mayoría de las sábanas económicas de bambú se producen mediante el proceso tradicional de viscosa/rayón, que debilita ligeramente la fibra cuando está mojada. El Tencel Lyocell de Sijo utiliza un proceso de circuito cerrado más limpio que preserva una fibra más fuerte, menos propensa a romperse o formar bolitas tras decenas de lavados."
+      ],
+      "bullets": [
+        "Si tienes presupuesto ajustado: Bedsure 100 % Bambú cumple muy bien por la mitad de precio.",
+        "Si buscas mayor longevidad en Tencel puro y acabados cuidados: Sijo AiryWeight justifica la inversión."
+      ],
+      "callout": {
+        "label": "Nota sobre tallas",
+        "text": "Sijo comercializa sus juegos en tallaje americano (Twin, Full, Queen, King, Cal King). Para cama española de 150×200 cm elige Queen; para 135×190 cm elige Full."
+      }
+    },
+    {
+      "id": "cuidados-lavado-tencel-sijo",
+      "heading": "Cómo cuidar el Tencel de Sijo para que no pierda suavidad ni haga bolitas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Tencel Lyocell es más resistente que la viscosa básica, sigue siendo una fibra celulósica delicada frente a la fricción intensa y al calor extremo.",
+        "Lávalo siempre en agua fría o máximo a 30 °C con detergente líquido suave, sin lejía ni suavizantes comerciales, y evita mezclarlo en el tambor con toallas gruesas o prendas con cremalleras."
+      ]
+    },
+    {
+      "id": "funda-almohada-o-juego-completo",
+      "heading": "¿Conviene comprar el set completo o empezar por las fundas de almohada?",
+      "level": 2,
+      "paragraphs": [
+        "Si dudas entre el tacto liso del AiryWeight Tencel y la textura natural del French Linen, una forma inteligente de probar la marca es empezar por un par de fundas de almohada sueltas de Tencel (mucho más económicas que el juego completo) para comprobar en tu piel cómo gestiona el calor y la humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué producto de Sijo Home merece más la pena",
+    "paragraphs": [
+      "Sijo Home se ha ganado un hueco destacado en el segmento medio-alto de ropa de cama termorreguladora gracias a materiales certificados y un enfoque real en el descanso fresco.",
+      "El producto con mejor relación valor-prestaciones de toda su gama es el juego Sijo AiryWeight Eucalyptus Tencel: ofrece una sensación fría inmediata, excelente control de la humedad nocturna y mayor durabilidad que las alternativas económicas de viscosa de bambú.",
+      "Si prefieres una estética orgánica mate y vives en un clima húmedo, Sijo French Linen es una apuesta sólida a largo plazo, mientras que Sijo Clima Comforter resuelve el problema de sudar bajo el edredón durante las noches de entretiempo e invierno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las sábanas Sijo AiryWeight incluyen sábana encimera?",
+      "answer": "Depende de la variante seleccionada en Amazon: Sijo ofrece tanto el 'Sheet Set' completo (bajera, encimera y 2 fundas) como kits sin encimera pensados para quienes duermen solo con funda nórdica. Revisa siempre la descripción de piezas incluidas."
+    },
+    {
+      "question": "¿Se arrugan mucho las sábanas de eucalipto Tencel?",
+      "answer": "Tienen una arruga natural moderada tras el lavado, menos marcada que el algodón percal pero mayor que la microfibra. Si las sacas enseguida de la lavadora y las tiendes estiradas, quedan bastante lisas."
+    },
+    {
+      "question": "¿Sirven para colchones muy altos con topper?",
+      "answer": "Sí, las bajeras de Sijo cuentan con bolsillo profundo de hasta 40 cm (16 pulgadas), suficiente para la mayoría de colchones híbridos o con sobrecolchón."
+    }
+  ],
+  "relatedSlugs": [
+    "lilysilk-funda-almohada-seda-mulberry-22-momme",
+    "mejores-sabanas-frescas-verano-personas-calurosas",
+    "sabanas-bambu-100-viscosa-lyocell",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

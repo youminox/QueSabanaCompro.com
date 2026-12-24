@@ -1,0 +1,225 @@
+{
+  "id": 190,
+  "slug": "marca-estela-sabanas-invierno-algodon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sabanas-invierno-microfibra-tallas",
+  "title": "Sábanas Estela: Análisis de Gamas de Algodón, Franela y Pirineo",
+  "metaDescription": "Conoce la firma textil española Estela en Amazon.es: colores lisos combinables, tejidos térmicos de invierno y tallas exactas.",
+  "primaryKeyword": "estela sabanas opiniones espana",
+  "secondaryKeywords": [
+    "estela sabanas opiniones espana",
+    "estela percal liso amazon",
+    "comparativa sabanas invierno microfibra tallas",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Sábanas Estela: Análisis de Gamas de Algodón, Franela y Pirineo",
+  "amazonBrandsModels": [
+    "Estela Percal Liso",
+    "Estela Franela",
+    "Estela Pirineo Térmica"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Algodón Percal 100 %, Franela de Algodón, Polialgodón y Tejido Pirineo",
+    "threadOrGsm": "180–200 hilos en percal; 160–220 g/m² en invierno",
+    "pocketDepth": "Altura española estándar de 28 a 30 cm (largo 190/200 cm)",
+    "thermalFeel": "Amplia cobertura estacional: fresca en algodón y muy cálida en Pirineo",
+    "keyAlert": "Su punto fuerte son las colecciones lisas bicolores y la posibilidad de comprar piezas sueltas para combinar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Estela (Textils Mora / Estela) es una marca española clásica muy valorada en Amazon.es por ofrecer sábanas lisas combinables, tallaje exacto nacional y una gama invernal muy completa que abarca desde franela 100 % algodón hasta tejido Pirineo térmico. Frente a Burrito Blanco, Estela destaca por su paleta de colores lisos modernos y una relación calidad-precio muy competitiva en juegos de invierno.",
+  "comparisonTable": {
+    "caption": "Gamas principales de Estela en Amazon.es",
+    "headers": [
+      "Colección Estela",
+      "Composición",
+      "Clima ideal",
+      "Punto fuerte",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Estela Percal Liso",
+        "100 % algodón percal",
+        "Primavera / Verano / Todo el año",
+        "Colores lisos combinables + frescor",
+        "34 € – 52 €"
+      ],
+      [
+        "Estela Franela",
+        "100 % algodón perchado",
+        "Invierno moderado",
+        "Calor natural sin electricidad estática",
+        "38 € – 55 €"
+      ],
+      [
+        "Estela Pirineo Térmica",
+        "100 % poliéster perchado fino",
+        "Invierno frío",
+        "Ligereza, calor rápido y cero arrugas",
+        "30 € – 46 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Estela Juego de Sábanas Percal Liso 100% Algodón",
+      "badge": "Básico combinable",
+      "bestFor": "Dormitorios actuales que buscan colores lisos frescos con tallaje español",
+      "fabricComposition": "100 % algodón peinado en ligamento percal",
+      "threadCountOrGsm": "180–200 hilos",
+      "pocketDepthCm": "Hasta 30 cm (largo 190/200 cm)",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "34 € – 52 € / $38 – $58 USD",
+      "keySpecs": [
+        "Carta extensa de colores lisos (blanco, perla, topo, mostaza, azul)",
+        "Incluye bajera, encimera con jaretón y funda(s) de almohada",
+        "También disponible en piezas sueltas en Amazon"
+      ],
+      "pros": [
+        "Permite combinar bajera de un color con encimera de otro",
+        "Buen tacto fresco y precio algo más contenido que Burrito Blanco"
+      ],
+      "cons": [
+        "El primer lavado resulta algo rígido hasta que asienta el apresto"
+      ],
+      "analysis": "La colección Percal Liso de Estela es una alternativa muy seria cuando quieres sábanas de algodón puro sin estampados recargados. Su mayor atractivo frente a otros fabricantes nacionales es la variedad cromática de tonos lisos y la disponibilidad de bajeras o encimeras sueltas en los mismos tintes, lo que permite renovar solo la sábana bajera desgastada o jugar con contrastes bicolores en la cama. En transpirabilidad cumple con nota en noches de verano y mantiene bien el color si se lava del revés sin blanqueantes agresivos.",
+      "queryES": "Estela juego sabanas percal liso algodon",
+      "queryUS": "Estela cotton percale sheets"
+    },
+    {
+      "name": "Estela Juego de Sábanas Franela 100% Algodón",
+      "badge": "Invierno transpirable",
+      "bestFor": "Personas que buscan abrigo invernal natural sin sudoración sintética",
+      "fabricComposition": "100 % algodón perchado suave",
+      "threadCountOrGsm": "165–175 g/m²",
+      "pocketDepthCm": "Hasta 30 cm",
+      "careTemp": "Lavado a 30 °C del revés",
+      "priceRange": "38 € – 55 € / $42 – $62 USD",
+      "keySpecs": [
+        "Tejido afelpado cálido por ambas caras",
+        "Sin electricidad estática ni efecto sudor",
+        "Medidas completas de 90 a 180 cm"
+      ],
+      "pros": [
+        "Muy agradable al tacto desde el primer contacto",
+        "Equilibrio térmico excelente bajo un relleno nórdico medio"
+      ],
+      "cons": [
+        "Suelta algo de pelusa en los dos primeros lavados y tarda más en secar"
+      ],
+      "analysis": "La franela de algodón de Estela es un clásico de invierno en hogares españoles con calefacción moderada. Al entrar en la cama evita el choque frío del percal liso, pero como sigue siendo 100 % algodón deja respirar la piel durante la noche. Es especialmente recomendable si duermes bajo un relleno nórdico de 250–300 g/m² y quieres sumar confort sin convertir la cama en una sauna.",
+      "queryES": "Estela sabanas franela 100 algodon",
+      "queryUS": "Estela cotton flannel sheet set"
+    },
+    {
+      "name": "Estela Juego de Sábanas Pirineo Térmica",
+      "badge": "Máxima ligereza térmica",
+      "bestFor": "Casas frías con poco tiempo para secar ropa y presupuestos ajustados",
+      "fabricComposition": "100 % poliéster microfibra tejido Pirineo",
+      "threadCountOrGsm": "180–200 g/m² aprox.",
+      "pocketDepthCm": "Hasta 30 cm",
+      "careTemp": "Lavado a 30 °C; secado rápido sin plancha",
+      "priceRange": "30 € – 46 € / $34 – $52 USD",
+      "keySpecs": [
+        "Pelo más corto y compacto que la coralina gruesa",
+        "No se arruga ni necesita planchado",
+        "Peso ligero sobre las piernas"
+      ],
+      "pros": [
+        "Calor instantáneo con menos sensación de agobio que el borreguillo",
+        "Seca en pocas horas incluso en días húmedos"
+      ],
+      "cons": [
+        "Tejido sintético: menos transpirable que la franela de algodón"
+      ],
+      "analysis": "Mucha gente confunde el tejido Pirineo con la coralina. En Estela, las sábanas Pirineo tienen un perchado más corto, fino y compacto que imita la franela pero con la ligereza y el secado rápido del poliéster microfibra. Si la coralina de pelo largo te resulta demasiado calurosa o voluminosa, el tejido Pirineo ofrece un punto intermedio muy cómodo para el invierno.",
+      "queryES": "Estela sabanas pirineo invierno",
+      "queryUS": "Estela thermal winter sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pirineo-vs-franela-vs-coralina-estela",
+      "heading": "Pirineo, franela o coralina: cómo diferenciar las gamas de invierno de Estela",
+      "level": 2,
+      "paragraphs": [
+        "Estela trabaja los tres grandes tejidos térmicos del invierno español, y elegir el equivocado puede hacerte pasar frío o sudar en exceso.",
+        "La franela es 100 % algodón cepillado: respira muy bien, pesa un poco más y nunca da chispazos estáticos. El tejido Pirineo es microfibra sintética de pelo muy corto: calienta al instante, pesa poquísimo y seca rápido. La coralina (también presente en su catálogo) tiene pelo más largo y esponjoso, reservada para las casas más frías."
+      ],
+      "bullets": [
+        "Si sudas con fibras sintéticas: elige Franela 100 % algodón.",
+        "Si buscas lavado rápido, cero plancha y calor moderado-alto: elige Pirineo.",
+        "Si duermes en una habitación por debajo de 15 °C: sube a Coralina."
+      ]
+    },
+    {
+      "id": "ventaja-piezas-sueltas-estela",
+      "heading": "La ventaja práctica de Estela: combinar piezas sueltas lisas",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon.es, Estela destaca porque no te obliga siempre a comprar el pack completo de 3 o 4 piezas. Puedes adquirir sábanas bajeras sueltas, encimeras independientes o juegos de fundas de almohada en los mismos colores lisos.",
+        "Esto resulta muy útil para alargar la vida útil de tus juegos (comprando una bajera extra de repuesto) o para crear combinaciones estéticas sencillas como bajera gris marengo con encimera blanco roto."
+      ],
+      "callout": {
+        "label": "Revisa el largo del colchón",
+        "text": "Estela indica en casi todas sus referencias compatibilidad con largos de 190 y 200 cm, pero verifica si la altura de tu colchón supera los 30 cm."
+      }
+    },
+    {
+      "id": "estela-vs-burrito-blanco-vs-todocama",
+      "heading": "Estela frente a Burrito Blanco y Todocama",
+      "level": 2,
+      "paragraphs": [
+        "Estela ofrece un nivel de confección muy cercano al de Burrito Blanco en sus líneas de algodón y franela, con una estética algo más sobria y minimalista centrada en lisos y bicolores.",
+        "Frente a Todocama, Estela tiene mejor catálogo de algodón 100 % percal y franela natural, mientras que Todocama suele ser algo más barata en coralina pura y toppers viscoelásticos."
+      ]
+    },
+    {
+      "id": "consejos-lavado-estela",
+      "heading": "Cuidados para evitar bolitas en franela y Pirineo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en la franela de algodón como en el tejido Pirineo, el enemigo número uno es el roce en la lavadora con prendas duras. Lávalas siempre del revés, sin llenar el tambor por completo y en programas de 30 °C con centrifugado moderado (máximo 1.000 rpm).",
+        "Evita la secadora a alta temperatura en el tejido Pirineo para no apelmazar ni derretir las microfibras superficiales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir sábanas Estela",
+    "paragraphs": [
+      "Estela es una apuesta muy recomendable si buscas sábanas de tallaje español en colores lisos elegantes, tanto en algodón percal para todo el año como en franela o Pirineo para el invierno.",
+      "Su mejor baza es la versatilidad de combinar piezas sueltas y una relación calidad-precio muy equilibrada entre 30 y 55 euros. Solo recuerda comprobar que tu colchón no supere los 30 cm de grosor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las sábanas Estela Pirineo hacen bolitas con el uso?",
+      "answer": "Tienen tratamiento antipeeling y aguantan bien varios inviernos si se lavan a 30 °C del revés y sin mezclarlas con toallas o cremalleras."
+    },
+    {
+      "question": "¿Qué medida de almohada incluyen los juegos Estela?",
+      "answer": "Depende de la medida de cama: en 90 y 105 cm traen una funda corrida; en 135 y 150 cm conviene comprobar en la ficha si incluye 1 funda corrida o 2 fundas individuales de 75 cm."
+    },
+    {
+      "question": "¿Cuál abriga más, Estela Franela o Estela Pirineo?",
+      "answer": "Al entrar en la cama, el tejido Pirineo se siente más cálido al instante; durante toda la noche abrigan de forma parecida, aunque la franela transpira mejor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sabanas-invierno-franela-coralina",
+    "mellanni-iconic-vs-utopia-bedding-microfibra",
+    "sabanas-bajeras-colchon-alto-bolsillo-profundo",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

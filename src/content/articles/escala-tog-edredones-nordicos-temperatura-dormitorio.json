@@ -1,0 +1,193 @@
+{
+  "id": 33,
+  "slug": "escala-tog-edredones-nordicos-temperatura-dormitorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "edredones-fundas-nordicas-mantas",
+  "title": "Escala TOG y Gramaje en Edredones: Qué Elegir según tu Cuarto",
+  "metaDescription": "Tabla práctica de temperatura de dormitorio (de 12 °C a 24 °C) vinculada al TOG (4.5, 10.5, 13.5) y gramaje en g/m².",
+  "primaryKeyword": "que es escala tog edredon nordico gramaje",
+  "secondaryKeywords": [
+    "que es escala tog edredon nordico gramaje",
+    "pikolin home ecolofil 300g amazon",
+    "guia edredones fundas nordicas mantas",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Escala TOG y Gramaje en Edredones: Qué Elegir según tu Cuarto",
+  "amazonBrandsModels": [
+    "Pikolin Home Ecolofil 300g",
+    "Pikolin Home Dúo 4 Estaciones"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Fibra Hueca Siliconada vs Plumón Natural",
+    "threadOrGsm": "De 100 g/m² (TOG 3–4.5) hasta 450 g/m² (TOG 13.5–15)",
+    "pocketDepth": "Aislamiento térmico medido por resistencia térmica (TOG)",
+    "thermalFeel": "Ajustado según la temperatura real nocturna de la habitación",
+    "keyAlert": "El gramaje (g/m²) NO significa lo mismo en fibra sintética que en plumón: 200 g de plumón abrigan más que 300 g de fibra"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 921,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escala TOG (Thermal Overall Grade) mide la capacidad aislante de un edredón del 1 al 15: cuanto más alto el número, más calor retiene. Para dormitorios cálidos o verano (> 21 °C) basta un TOG 3–4.5 (100–150 g/m² en fibra); para pisos con calefacción en invierno (17–20 °C) el estándar es TOG 9–10.5 (250–300 g/m²); y para habitaciones frías (< 15 °C) necesitas TOG 13.5–15 (400–450 g/m²).",
+  "products": [
+    {
+      "name": "Pikolin Home Edredón Nórdico Ecolofil 300g (TOG ~9-10.5)",
+      "badge": "Estándar invierno en ciudad",
+      "bestFor": "Dormitorios con temperaturas nocturnas entre 16 °C y 20 °C",
+      "fabricComposition": "Microfibra exterior; relleno fibra hueca siliconada Ecolofil",
+      "threadCountOrGsm": "300 g/m² (equivale aprox. a TOG 9.5–10.5)",
+      "pocketDepthCm": "Acolchado a cuadros para repartir la fibra",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "45 € – 65 € / $55 – $75 USD",
+      "keySpecs": [
+        "El gramaje más equilibrado para viviendas urbanas bien aisladas",
+        "Hipoalergénico y lavable en casa",
+        "Buena relación volumen-calor sin resultar pesado"
+      ],
+      "pros": [
+        "No agobia en pisos con calefacción moderada",
+        "Precio muy accesible en todas las medidas"
+      ],
+      "cons": [
+        "Insuficiente si duermes con la ventana abierta en invierno o sin calefacción bajo 14 °C"
+      ],
+      "analysis": "El gramaje de 300 g/m² en fibra hueca siliconada es el equivalente práctico al TOG 10.5 británico. Funciona como relleno único de otoño-invierno en la gran mayoría de pisos de España y zonas templadas de Latinoamérica.",
+      "queryES": "Pikolin Home edredon nordico ecolofil 300g",
+      "queryUS": "Pikolin Home 300gsm duvet insert"
+    },
+    {
+      "name": "Pikolin Home Nórdico Dúo 4 Estaciones (150g + 300g)",
+      "badge": "Cubre TOG 4.5 a 13.5",
+      "bestFor": "Casas con inviernos fríos (< 15 °C) y primaveras templadas",
+      "fabricComposition": "Microfibra Silky Touch; fibra hueca Ecolofil",
+      "threadCountOrGsm": "150 g/m² + 300 g/m² (450 g/m² unidos)",
+      "pocketDepthCm": "Corchetes de unión perimetral",
+      "careTemp": "Lavado por separado a 40 °C",
+      "priceRange": "65 € – 95 € / $75 – $110 USD",
+      "keySpecs": [
+        "Permite saltar de TOG ~4.5 en entretiempo a TOG ~13.5 en pleno enero",
+        "Lavable en lavadora doméstica al separar las dos piezas",
+        "Ahorra espacio frente a dos nórdicos independientes"
+      ],
+      "pros": [
+        "Resuelve el problema de no saber qué TOG fijo comprar",
+        "Aislamiento muy alto en la configuración combinada"
+      ],
+      "cons": [
+        "Más voluminoso al unir las dos capas"
+      ],
+      "analysis": "Si tu dormitorio varía mucho de temperatura entre noviembre y mayo, un sistema Dúo elimina el riesgo de equivocarte de TOG: usas 150 g en entretiempo, 300 g en otoño y los 450 g juntos en olas de frío.",
+      "queryES": "Pikolin Home nordico duo 4 estaciones 150 300",
+      "queryUS": "Pikolin Home 4 seasons duvet insert"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-temperatura-tog-gramaje",
+      "heading": "Tabla maestra: temperatura del dormitorio vs. TOG y gramaje",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al elegir relleno nórdico es guiarse por el frío que hace en la calle en lugar de medir la temperatura real dentro de tu dormitorio a las tres de la madrugada.",
+        "Un piso en Burgos con calefacción nocturna a 20 °C necesita mucho menos abrigo que una casa de piedra en la sierra o un apartamento en Bogotá a 13 °C sin calefacción. Usa esta tabla como referencia directa."
+      ],
+      "table": {
+        "caption": "Guía de elección según temperatura nocturna de la habitación",
+        "headers": [
+          "Temperatura del cuarto",
+          "Escala TOG recomendada",
+          "Gramaje en fibra sintética",
+          "Gramaje en plumón (90 % duvet)"
+        ],
+        "rows": [
+          [
+            "Más de 21 °C (verano / piso cálido)",
+            "TOG 3 – 4.5",
+            "100 – 150 g/m²",
+            "80 – 120 g/m²"
+          ],
+          [
+            "18 °C – 21 °C (entretiempo / calefacción)",
+            "TOG 7.5 – 9",
+            "200 – 250 g/m²",
+            "150 – 180 g/m²"
+          ],
+          [
+            "15 °C – 18 °C (invierno estándar)",
+            "TOG 10.5",
+            "300 g/m²",
+            "200 – 240 g/m²"
+          ],
+          [
+            "Menos de 15 °C (habitación fría)",
+            "TOG 13.5 – 15",
+            "400 – 450 g/m² (o Dúo)",
+            "250 – 300 g/m²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-tog-es-mejor-que-gramaje",
+      "heading": "Por qué el TOG es más fiable que los gramos por metro cuadrado",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica los fabricantes suelen destacar el gramaje (por ejemplo, '300 gramos'), mientras que en Reino Unido y marcas internacionales usan la escala TOG. Entender la diferencia evita compras erróneas.",
+        "El gramaje solo indica cuánto pesa el relleno por cada metro cuadrado, no cuánto aire caliente es capaz de atrapar. Por eso un edredón de plumón de oca de 220 g/m² puede alcanzar un TOG 10.5 idéntico al de un edredón de fibra hueca de 300 g/m², pesando mucho menos sobre tus piernas."
+      ],
+      "callout": {
+        "label": "Regla de conversión rápida",
+        "text": "En fibra sintética estándar, cada 100 g/m² equivalen aproximadamente a 3 puntos de TOG. En plumón natural de alta calidad, el poder aislante por gramo es entre un 30 % y un 40 % superior."
+      }
+    },
+    {
+      "id": "factores-personales-calor",
+      "heading": "Tres factores personales que modifican tu TOG ideal",
+      "level": 2,
+      "paragraphs": [
+        "La tabla de temperatura es un excelente punto de partida, pero conviene ajustarla medio escalón según quién duerma en la cama y qué sábanas utilices debajo."
+      ],
+      "bullets": [
+        "Dormir en pareja: dos cuerpos generan casi el doble de calor bajo el mismo edredón; si dudas entre 300 g y 400 g, quédate con 300 g.",
+        "Tejido de la funda nórdica y sábanas: si vistes la cama con franela o coralina en invierno, resta unos 2–3 puntos de TOG al relleno para no sudar.",
+        "Perfil térmico individual: si sueles tener los pies fríos al acostarte o te destapas con facilidad, un modelo Dúo te permite ajustar la capa sin cambiar de edredón."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-exceso-de-tog",
+      "heading": "El problema oculto de pasarse de TOG",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra un nórdico de 400 o 450 g/m² 'por si acaso hace mucho frío'. El resultado en pisos modernos suele ser microdespertares a mitad de la noche por exceso de sudoración, ya que el cuerpo necesita bajar su temperatura interna para entrar en sueño profundo.",
+        "Si alguna noche puntual hace más frío de lo normal, es mucho más saludable añadir una manta ligera a los pies de un nórdico de 300 g/m² que dormir sudando todo el invierno bajo un TOG 15."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un edredón TOG 10.5 sirve para todo el año?",
+      "answer": "Sirve para otoño, invierno y primaveras frescas en dormitorios de entre 15 °C y 20 °C. En verano con más de 23 °C dará demasiado calor y conviene cambiar a una colcha o a un relleno de TOG 3–4.5."
+    },
+    {
+      "question": "¿Qué significa que un nórdico Dúo tenga TOG 4.5 + 9?",
+      "answer": "Significa que incluye una capa ligera de TOG 4.5 (150 g) para primavera/verano, otra intermedia de TOG 9 (300 g) para otoño, y al abrocharlas juntas alcanzan un TOG 13.5 para frío intenso."
+    },
+    {
+      "question": "¿El gramaje de la funda nórdica afecta al TOG?",
+      "answer": "Sí, ligeramente. Una funda nórdica de franela o terciopelo añade calidez extra, mientras que una funda de percal de algodón o lino mantiene el comportamiento térmico neutro del relleno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-edredones-rellenos-nordicos",
+    "mejores-juegos-fundas-nordicas-algodon-lino",
+    "pikolin-home-edredon-nordico-ecolofil-300g",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

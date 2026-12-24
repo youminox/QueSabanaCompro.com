@@ -1,0 +1,231 @@
+{
+  "id": 179,
+  "slug": "marca-california-design-den-sabanas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sabanas-algodon-hilos",
+  "title": "Sábanas California Design Den: Comparativa de Modelos (300–1000 Hilos)",
+  "metaDescription": "Guía completa de la marca California Design Den en Amazon: diferencias entre Percal 300, Satén 400, 600 y 800 hilos y cuál elegir.",
+  "primaryKeyword": "california design den sabanas marca",
+  "secondaryKeywords": [
+    "california design den sabanas marca",
+    "california design den 400 tc amazon",
+    "comparativa sabanas algodon hilos",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Sábanas California Design Den: Comparativa de Modelos (300–1000 Hilos)",
+  "amazonBrandsModels": [
+    "California Design Den 400 TC",
+    "California Design Den 600 TC",
+    "California Design Den Percal 300"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "100 % Algodón de fibra larga (Percal y Satén según colección)",
+    "threadOrGsm": "300, 400, 600, 800 y 1000 hilos",
+    "pocketDepth": "Deep Pocket de 38 a 43 cm con elástico 360°",
+    "thermalFeel": "Desde fresca y crujiente (Percal 300) hasta densa y sedosa (Satén 600–800)",
+    "keyAlert": "Usa tallaje estadounidense (Twin, Full, Queen, King); revisa la equivalencia si tu cama española mide 135 o 180 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "California Design Den es una de las marcas de sábanas de 100 % algodón más fiables de Amazon porque declara hilos reales de una sola capa (single-ply) y ofrece bolsillo profundo de hasta 40 cm en casi toda su gama. Para la mayoría de usuarios, el Satén de 400 hilos es el punto dulce en suavidad y frescor, mientras que el Percal de 300 hilos gana en verano y el Satén de 600 hilos aporta mayor caída y abrigo.",
+  "comparisonTable": {
+    "caption": "Gama principal de California Design Den en Amazon",
+    "headers": [
+      "Modelo",
+      "Ligamento",
+      "Hilos",
+      "Tacto y caída",
+      "Ideal para",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Percal 300 Hilos",
+        "Percal (1×1)",
+        "300 TC",
+        "Mate, fresco y crujiente",
+        "Personas calurosas y verano",
+        "45 € – 60 €"
+      ],
+      [
+        "Satén 400 Hilos",
+        "Satén (4×1)",
+        "400 TC",
+        "Suave, ligero brillo y fluida",
+        "Uso todo el año (bestseller)",
+        "48 € – 65 €"
+      ],
+      [
+        "Satén 600 Hilos",
+        "Satén (4×1)",
+        "600 TC",
+        "Más gruesa, pesada y sedosa",
+        "Dormitorios frescos y estilo hotel",
+        "65 € – 85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "California Design Den 400 Hilos Satén (Bestseller)",
+      "badge": "Equilibrio perfecto",
+      "bestFor": "Uso diario todo el año con tacto suave sin resultar pesado",
+      "fabricComposition": "100 % algodón de fibra larga en tejido satén",
+      "threadCountOrGsm": "400 hilos reales (single-ply)",
+      "pocketDepthCm": "Hasta 40 cm con elástico completo",
+      "careTemp": "Lavado a 40 °C; secadora baja",
+      "priceRange": "48 € – 65 € / $45 – $65 USD",
+      "keySpecs": [
+        "Etiquetas de 'Head/Foot' para orientar la bajera al primer intento",
+        "Certificación Oeko-Tex Standard 100",
+        "Incluye bajera, encimera y 2 fundas de almohada"
+      ],
+      "pros": [
+        "Suavidad inmediata desde el primer lavado sin efecto plástico",
+        "Gran ajuste en colchones altos de 30 a 38 cm con topper"
+      ],
+      "cons": [
+        "En cama española de 135 cm la talla Full queda bien pero la Queen sobra"
+      ],
+      "analysis": "El juego de 400 hilos en satén es el producto estrella de California Design Den y el motivo por el que la marca acumula decenas de miles de reseñas positivas. A diferencia de muchas marcas genéricas de Amazon que inflan la cifra usando hilos retorcidos de baja calidad, aquí el tejido tiene una densidad real muy equilibrada: es lo bastante tupido para transmitir sensación de lujo hotelero y resistir lavados semanales sin hacer bolitas, pero lo bastante ligero para no agobiar en primavera o verano. Su bajera con goma gruesa de 360 grados y etiquetas de cabecera/pies hace que hacer la cama sea rápido, y se adapta sin arrugas a colchones Queen o camas españolas de 150×200 cm.",
+      "queryES": "California Design Den 400 hilos sabanas",
+      "queryUS": "California Design Den 400 thread count sheet set"
+    },
+    {
+      "name": "California Design Den 600 Hilos Satén",
+      "badge": "Máxima densidad y cuerpo",
+      "bestFor": "Quienes prefieren sábanas con peso notable, caída elegante y tacto muy pulido",
+      "fabricComposition": "100 % algodón de fibra larga en satén denso",
+      "threadCountOrGsm": "600 hilos",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 40 °C; sacar rápido de la secadora",
+      "priceRange": "65 € – 85 € / $65 – $85 USD",
+      "keySpecs": [
+        "Tejido más grueso y opaco que el modelo de 400 hilos",
+        "Menor formación de arrugas profundas gracias al peso de la tela",
+        "Bolsillo profundo compatible con sobrecolchones"
+      ],
+      "pros": [
+        "Sensación envolvente de hotel de alta gama",
+        "Muy resistente al desgaste mecánico"
+      ],
+      "cons": [
+        "Retiene más calor corporal en veranos húmedos sin aire acondicionado"
+      ],
+      "analysis": "Subir al modelo de 600 hilos cambia claramente la experiencia respecto al de 400: la sábana tiene más cuerpo, pesa más al cubrirte y cae con un aspecto más estirado sobre la cama hecha. Es una gran elección para otoño, invierno o dormitorios bien climatizados, y resulta muy satisfactoria si te gusta notar que la tela abraza el cuerpo sin ser rígida. A cambio, tarda algo más en secar al aire y transpira un poco menos en noches tropicales. Si dudas entre el modelo de 600 y las variantes aún más altas de 800 o 1000 hilos de la misma marca, el de 600 suele ser el límite recomendable antes de que la tela se vuelva excesivamente gruesa.",
+      "queryES": "California Design Den 600 hilos sabanas",
+      "queryUS": "California Design Den 600 thread count sheet set"
+    },
+    {
+      "name": "California Design Den Percal 300 Hilos",
+      "badge": "Mejor para calurosos",
+      "bestFor": "Dormitorios cálidos y amantes del tacto mate, fresco y crujiente",
+      "fabricComposition": "100 % algodón orgánico / fibra larga en ligamento percal",
+      "threadCountOrGsm": "300 hilos",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "45 € – 60 € / $45 – $60 USD",
+      "keySpecs": [
+        "Trama abierta 1×1 que maximiza el paso de aire",
+        "Acabado mate sin brillo satinado",
+        "Se ablanda progresivamente con cada lavado"
+      ],
+      "pros": [
+        "La más fresca y transpirable de todo el catálogo",
+        "No se pega a la piel si sudas por la noche"
+      ],
+      "cons": [
+        "Se arruga más que las versiones en satén"
+      ],
+      "analysis": "Si el brillo suave y el tacto deslizante del satén te dan sensación de calor, el Percal de 300 hilos es la joya oculta de California Design Den. Su tejido cruzado uno a uno deja circular el aire con mucha más libertad, logrando ese frescor seco y crujiente de camisa recién planchada que tanto se agradece en julio y agosto. Al principio se nota más firme que el satén de 400 hilos, pero a partir del tercer lavado adquiere una suavidad natural muy agradable sin perder su frescura característica.",
+      "queryES": "California Design Den percal 300 hilos sabanas",
+      "queryUS": "California Design Den 300 thread count percale sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-destaca-california-design-den",
+      "heading": "Qué hace diferente a California Design Den frente a otras marcas de Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de sábanas en Amazon está lleno de marcas anónimas que prometen '1.800 hilos' usando microfibra sintética o algodón de fibra corta trenzado. California Design Den destaca porque trabaja exclusivamente con algodón 100 % de fibra larga y utiliza hilatura de una sola capa (single-ply) verificable.",
+        "Además, toda su producción cuenta con certificación Oeko-Tex Standard 100 y envases textiles reutilizables en lugar de exceso de plástico. Esto se traduce en sábanas que no sueltan pelusa gris en el filtro de la secadora ni pierden el color tras diez lavados."
+      ]
+    },
+    {
+      "id": "guia-hilos-300-vs-400-vs-600-vs-800",
+      "heading": "300, 400, 600 u 800 hilos: dónde está el punto óptimo",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo de la marca existe la tentación de ir directamente al número más alto pensando que 800 o 1.000 hilos siempre es mejor. En la práctica textil, más hilos significa un hilo más apretado y una tela más pesada.",
+        "El escalón entre 300 (percal) y 400 (satén) cubre al 80 % de los durmientes. Subir a 600 hilos tiene sentido si buscas densidad invernal o una cama muy vestida; pasar a 800 o 1.000 hilos solo compensa en climas fríos o si adoras las sábanas gruesas tipo lona sedosa."
+      ],
+      "bullets": [
+        "300 hilos Percal: máxima ventilación, acabado mate y cero sensación térmica.",
+        "400 hilos Satén: suavidad inmediata, peso medio y mejor relación calidad-precio.",
+        "600 hilos Satén: caída pesada, menor arruga y tacto muy denso.",
+        "800–1000 hilos: tejido muy grueso, pensado para invierno o aire acondicionado fuerte."
+      ]
+    },
+    {
+      "id": "como-acertar-tallas-usa-en-espana",
+      "heading": "Cómo acertar con las tallas americanas si compras desde España o Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una marca pensada originalmente para Estados Unidos, sus juegos se venden bajo nomenclatura Twin, Full, Queen, King y California King. Si compras desde México, Colombia o Perú te resultará familiar; si compras desde España, conviene revisar la equivalencia exacta antes de pedir.",
+        "La talla Queen (152 × 203 cm) encaja muy bien en camas españolas de 150 × 200 cm gracias a su elástico potente. Para camas de 135 × 190 cm debes elegir la talla Full (137 × 190 cm). En cambio, en camas de 180 × 200 cm la talla King americana (193 × 203 cm) queda algo ancha en la bajera y necesitará tensores inferiores si tu colchón es bajo."
+      ],
+      "callout": {
+        "label": "Detalle de las almohadas",
+        "text": "Los juegos Queen incluyen dos fundas de 51 × 76 cm (perfectas para dos almohadas individuales de 75 cm, pero no sirven para una almohada corrida de 150 cm)."
+      }
+    },
+    {
+      "id": "cuidado-para-evitar-arrugas",
+      "heading": "Trucos de lavado para reducir arrugas sin planchar",
+      "level": 2,
+      "paragraphs": [
+        "Al ser algodón puro sin mezclas de poliéster antiarrugas, estas sábanas salen con pliegues si las dejas horas amontonadas en el tambor. El truco más efectivo es lavarlas en un ciclo suave a 40 °C sin llenar la lavadora a tope, sacarlas nada más pitar la máquina y sacudirlas con fuerza antes de tender o meter en secadora a baja temperatura.",
+        "Si las colocas directamente sobre el colchón cuando aún conservan un punto mínimo de tibieza, el propio estiramiento de la bajera alisa la superficie en cuestión de minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: qué modelo de California Design Den elegir",
+    "paragraphs": [
+      "Si es tu primera compra de la marca y buscas una apuesta segura para todo el año, quédate con el juego Satén de 400 hilos. Ofrece el mejor equilibrio entre suavidad, frescor, durabilidad y precio, sin los inconvenientes de peso excesivo de los gramajes superiores.",
+      "Si vives en una zona muy calurosa o sudas con facilidad por la noche, el Percal de 300 hilos te dará un descanso mucho más seco y ventilado. Por el contrario, si buscas una sábana con cuerpo invernal y tacto denso de hotel clásico, el Satén de 600 hilos justifica el pequeño salto de precio.",
+      "Solo asegúrate de comprobar el largo y ancho de tu colchón y el formato de tus almohadas antes de confirmar la talla en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las sábanas California Design Den hacen bolitas (peeling)?",
+      "answer": "Al estar confeccionadas con algodón de fibra larga peinado, resisten muy bien el peeling durante años si las lavas separadas de toallas gruesas, vaqueros o prendas con cremalleras."
+    },
+    {
+      "question": "¿Valen para un colchón de 35 cm de altura con topper?",
+      "answer": "Sí. Su bolsillo profundo (Deep Pocket) alcanza entre 38 y 43 cm según modelo, cubriendo sin problemas colchones altos o con sobrecolchón."
+    },
+    {
+      "question": "¿Incluyen sábana encimera todos los juegos?",
+      "answer": "Sí, los juegos estándar de 4 piezas (o 3 piezas en talla Twin) incluyen sábana bajera ajustable, sábana encimera plana y funda(s) de almohada."
+    }
+  ],
+  "relatedSlugs": [
+    "burrito-blanco-vs-bassols-sabanas-algodon",
+    "california-design-den-saten-400-hilos",
+    "mejores-juegos-de-sabanas-calidad-precio",
+    "coop-home-goods-original-almohada-ajustable"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 55,
+  "slug": "mito-sabanas-1500-1800-hilos-microfibra-gsm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sabanas-algodon-hilos",
+  "title": "El Mito de las Sábanas de 1500 o 1800 Hilos: Hilos vs GSM",
+  "metaDescription": "Por qué la microfibra de poliéster no se mide en hilos reales y cómo leer el gramaje GSM para no pagar de más por marketing.",
+  "primaryKeyword": "sabanas 1800 hilos verdad o marketing",
+  "secondaryKeywords": [
+    "sabanas 1800 hilos verdad o marketing",
+    "mellanni iconic amazon",
+    "guia sabanas algodon hilos",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: El Mito de las Sábanas de 1500 o 1800 Hilos: Hilos vs GSM",
+  "amazonBrandsModels": [
+    "Mellanni Iconic",
+    "California Design Den 400 Hilos"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Algodón (medido en hilos/TC) vs Microfibra de poliéster (medida en GSM)",
+    "threadOrGsm": "Rango real óptimo: 200–400 hilos en algodón | 90–120 GSM en microfibra",
+    "pocketDepth": "Aplica a todo tipo de sábanas y fundas nórdicas",
+    "thermalFeel": "Más hilos NO equivale siempre a mayor frescor ni calidad",
+    "keyAlert": "Si ves '1800 hilos' por menos de 30 €, casi siempre es microfibra sintética o algodón de hilos múltiples retorcidos artificialmente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las sábanas anunciadas como '1500' o '1800 hilos' en Amazon son casi siempre puro marketing: o bien son microfibra de poliéster —un tejido que técnicamente se mide en gramos por metro cuadrado (GSM) y no en hilos— o bien usan hilos multifilamento baratos multiplicados en la etiqueta. En algodón real, el punto dulce de confort, transpirabilidad y durabilidad está entre 200 y 400 hilos.",
+  "products": [
+    {
+      "name": "Mellanni Iconic Juego de Sábanas Microfibra",
+      "badge": "Microfibra honesta (GSM)",
+      "bestFor": "Quienes buscan suavidad inmediata sin arrugas y bajo precio sin engañarse con los hilos",
+      "fabricComposition": "100 % microfibra de poliéster doble cepillado",
+      "threadCountOrGsm": "90–95 GSM (comercializada a veces como equivalente '1800 Series')",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado en frío o 30 °C; secado rápido",
+      "priceRange": "28 € – 42 € / $25 – $38 USD",
+      "keySpecs": [
+        "No encoge ni necesita planchado tras el lavado",
+        "Tacto aterciopelado tipo melocotón desde el primer día",
+        "Más de 30 colores resistentes al desteñido"
+      ],
+      "pros": [
+        "Relación suavidad-precio sobresaliente",
+        "Muy resistente a enganchones y arrugas"
+      ],
+      "cons": [
+        "Menos transpirable que el algodón puro en noches de verano"
+      ],
+      "analysis": "Mellanni Iconic es el mejor ejemplo de cómo funciona este mercado en Amazon: aunque muchos compradores la buscan asociada a '1800 Series', su valor real no está en un número ficticio de hilos sino en un cepillado fino de microfibra de unos 90–95 GSM. Si buscas una sábana económica, suave y cero arrugas para invierno o habitaciones templadas, cumple muy bien; si esperas algodón fresco de 1800 hilos, te llevarás una sorpresa.",
+      "queryES": "Mellanni juego sabanas microfibra",
+      "queryUS": "Mellanni Iconic Microfiber Sheet Set"
+    },
+    {
+      "name": "California Design Den 400 Hilos Satén 100% Algodón",
+      "badge": "Algodón real certificado",
+      "bestFor": "Quienes quieren densidad auténtica de hotel, frescor natural y fibra 100 % algodón",
+      "fabricComposition": "100 % algodón de fibra larga en tejido satén",
+      "threadCountOrGsm": "400 hilos reales (single-ply)",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 40 °C",
+      "priceRange": "45 € – 65 € / $45 – $65 USD",
+      "keySpecs": [
+        "Hilos de un solo cabo (single-ply) sin trucos de conteo",
+        "Etiquetas de cabeza/pies para hacer la cama rápido",
+        "Certificación OEKO-TEX libre de sustancias nocivas"
+      ],
+      "pros": [
+        "Transpirabilidad real de fibra natural frente al poliéster",
+        "Tacto sedoso más denso y duradero que cualquier microfibra"
+      ],
+      "cons": [
+        "Se arruga más que la microfibra si no se tiende rápido"
+      ],
+      "analysis": "Comparar una sábana de 400 hilos reales de California Design Den con una de '1800 hilos' de microfibra aclara la trampa de inmediato: la de 400 hilos pesa más en la mano, tiene cuerpo, deja respirar la piel y envejece ganando suavidad. No necesita inflar cifras porque 400 hilos de un solo cabo es prácticamente el estándar de oro en algodón de gama media-alta.",
+      "queryES": "California Design Den sabanas 400 hilos",
+      "queryUS": "California Design Den 400 Thread Count Cotton Sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-fisicamente-imposible",
+      "heading": "Por qué 1800 hilos en una pulgada cuadrada no caben de forma natural",
+      "level": 2,
+      "paragraphs": [
+        "El número de hilos (Thread Count o TC) mide cuántos hilos horizontales (trama) y verticales (urdimbre) se cruzan dentro de una pulgada cuadrada de tela (2,54 × 2,54 cm). En un telar estándar con algodón de fibra larga de buena calidad, resulta físicamente muy difícil tejer más de 400 o 500 hilos reales de un solo cabo en ese espacio.",
+        "Cuando una marca anuncia 1200, 1500 o 1800 hilos, recurre a dos atajos comerciales: o bien utiliza hilos baratos retorcidos de 3 o 4 cabos finos (multiplicando cada hilo por 4 en la etiqueta), o bien directamente vende poliéster microfibra usando el número '1800' como nombre de colección ('1800 Series') para aprovechar que el comprador asocia cifras altas con lujo."
+      ],
+      "bullets": [
+        "Algodón single-ply (un cabo): la medida honesta; entre 200 y 400 hilos es excelente.",
+        "Algodón multi-ply (varios cabos): infla la cifra a 800–1200 hilos con fibras más cortas que hacen bolitas antes.",
+        "Microfibra '1800 Series': nombre comercial sin relación real con un telar de algodón."
+      ]
+    },
+    {
+      "id": "hilos-vs-gsm-tabla-comparativa",
+      "heading": "Hilos (TC) frente a GSM: cómo leer la etiqueta sin que te engañen",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el algodón se evalúa tradicionalmente por hilos y tipo de ligamento (percal o satén), los tejidos sintéticos como la microfibra, la coralina o incluso el bambú de punto se miden por gramaje: gramos por metro cuadrado (GSM). Un GSM más alto indica una tela más gruesa y tupida, no necesariamente más transpirable."
+      ],
+      "table": {
+        "caption": "Guía rápida para interpretar hilos reales y GSM al comprar en Amazon",
+        "headers": [
+          "Material",
+          "Unidad real de calidad",
+          "Rango recomendable",
+          "Señal de alarma en el título"
+        ],
+        "rows": [
+          [
+            "Algodón Percal",
+            "Hilos (TC) single-ply",
+            "180 – 300 hilos",
+            "Promesas de +800 hilos en percal"
+          ],
+          [
+            "Algodón Satén",
+            "Hilos (TC) single-ply",
+            "300 – 500 hilos",
+            "1000–1500 hilos por menos de 45 €"
+          ],
+          [
+            "Microfibra poliéster",
+            "Gramaje (GSM)",
+            "90 – 120 GSM",
+            "Usar '1800 Thread Count' en poliéster"
+          ],
+          [
+            "Bambú / Lyocell",
+            "Hilos o GSM",
+            "300 hilos o 130–150 GSM",
+            "Mezclas ocultas con poliéster barato"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-detectar-el-truco-en-amazon",
+      "heading": "Tres pistas infalibles para detectar sábanas con hilos inflados",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta ser ingeniero textil para cazar el truco en treinta segundos dentro de una ficha de Amazon. Basta con bajar hasta el bloque de detalles técnicos o composición del material.",
+        "La primera pista es el precio: tejer 600 u 800 hilos auténticos de algodón egipcio de fibra larga cuesta mucho dinero en materia prima y telares lentos; nadie puede vender un juego completo por 25 euros. La segunda pista es la palabra 'Microfiber' o '100 % Poliéster' escondida en la descripción bajo un título lleno de cifras."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si el título dice '1800 Hilos' pero en el apartado de Material pone Poliéster o Microfibra, estás comprando una sábana sintética de unos 90–100 GSM, nunca algodón de lujo."
+      }
+    },
+    {
+      "id": "por-que-mas-hilos-puede-dar-mas-calor",
+      "heading": "El efecto secundario de los hilos excesivos: menos ventilación",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en algodón auténtico, buscar la cifra más alta posible puede jugar en tu contra si eres caluroso. A partir de 500 o 600 hilos, los hilos están tan apretados entre sí que dejan menos espacio microscópico para que circule el aire.",
+        "Por eso los hoteles de climas cálidos prefieren sábanas de percal de 200 a 300 hilos: son crujientes, ligeras y dejan escapar el calor corporal mucho mejor que una tela ultradensa de 800 hilos retorcidos."
+      ]
+    },
+    {
+      "id": "que-mirar-entonces",
+      "heading": "Qué datos importan de verdad para dormir mejor",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de perseguir cifras de cuatro dígitos, prioriza tres factores: la composición real (100 % algodón peinado, lino, bambú o microfibra si buscas cero arrugas), el tipo de tejido (percal mate y fresco frente a satén suave y fluido) y la profundidad de la sábana bajera para que no se salga de tu colchón.",
+        "Una buena sábana de 250 o 300 hilos de fibra larga durará el doble de lavados y será mucho más cómoda que una ganga etiquetada como 1800 hilos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las sábanas de microfibra de '1800 series' son malas?",
+      "answer": "No necesariamente son malas, simplemente no tienen 1800 hilos de algodón. Son sábanas de poliéster muy suaves, baratas y resistentes a las arrugas, ideales para habitaciones de invitados o personas frioleras, aunque transpiran menos que el algodón."
+    },
+    {
+      "question": "¿Cuántos hilos reales debe tener una buena sábana de algodón?",
+      "answer": "Para percal fresco de uso diario, entre 200 y 300 hilos es el rango ideal. Para satén más sedoso y con mayor caída, entre 300 y 400 hilos de un solo cabo ofrecen una calidad sobresaliente."
+    },
+    {
+      "question": "¿Qué significa exactamente GSM en las sábanas?",
+      "answer": "Significa gramos por metro cuadrado (g/m²) e indica el peso y grosor del tejido. En microfibra suele oscilar entre 80 y 120 GSM, mientras que en franela de algodón invernal sube a 160–190 GSM."
+    }
+  ],
+  "relatedSlugs": [
+    "burrito-blanco-vs-bassols-sabanas-algodon",
+    "california-design-den-saten-400-hilos",
+    "mejores-juegos-de-sabanas-calidad-precio",
+    "coop-home-goods-original-almohada-ajustable"
+  ]
+}

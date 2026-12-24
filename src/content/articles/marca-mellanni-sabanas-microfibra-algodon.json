@@ -1,0 +1,225 @@
+{
+  "id": 175,
+  "slug": "marca-mellanni-sabanas-microfibra-algodon",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "sabanas-invierno-microfibra-tallas",
+  "title": "Sábanas Mellanni: Comparativa entre Iconic, Algodón y Franela",
+  "metaDescription": "Más allá de la microfibra superventas: comparamos toda la gama Mellanni en Amazon (Iconic 1800, 100% algodón orgánico y franela).",
+  "primaryKeyword": "mellanni sabanas marca opiniones",
+  "secondaryKeywords": [
+    "mellanni sabanas marca opiniones",
+    "mellanni iconic microfibra amazon",
+    "comparativa sabanas invierno microfibra tallas",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): Sábanas Mellanni: Comparativa entre Iconic, Algodón y Franela",
+  "amazonBrandsModels": [
+    "Mellanni Iconic Microfibra",
+    "Mellanni Algodón Orgánico",
+    "Mellanni Franela"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Microfibra Cepillada (Iconic), Algodón Orgánico GOTS y Franela 100 % Algodón",
+    "threadOrGsm": "90 GSM (Iconic) / 300 hilos (Algodón) / 160 GSM (Franela)",
+    "pocketDepth": "Hasta 40 cm (opción Extra Deep en Iconic)",
+    "thermalFeel": "Cálida y sin arrugas (Iconic); fresca (Algodón); muy abrigada (Franela)",
+    "keyAlert": "No todas las sábanas Mellanni son iguales: la Iconic es poliéster y la Orgánica es 100 % algodón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1144,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Mellanni en Amazon, la línea Mellanni Iconic Microfibra es la mejor opción si buscas suavidad inmediata, cero arrugas, secado ultrarrápido y precio económico para habitaciones de uso diario o invitados. Si duermes con calor y prefieres fibras naturales, merece la pena subir a Mellanni 100 % Algodón Orgánico, mientras que Mellanni Franela es la elección ideal para inviernos fríos.",
+  "comparisonTable": {
+    "caption": "Catálogo Mellanni en Amazon: comparativa entre Iconic, Algodón Orgánico y Franela",
+    "headers": [
+      "Línea Mellanni",
+      "Composición",
+      "Densidad",
+      "Tacto y clima",
+      "Altura bajera",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Mellanni Iconic (1800)",
+        "100 % microfibra cepillada",
+        "90 GSM aprox.",
+        "Suave, sin arrugas / Templado",
+        "Hasta 40 cm",
+        "32 € – 45 €"
+      ],
+      [
+        "Mellanni Algodón Orgánico",
+        "100 % algodón orgánico GOTS",
+        "300 hilos (satén/percal)",
+        "Transpirable y fresco / Todo el año",
+        "Hasta 40 cm",
+        "65 € – 85 €"
+      ],
+      [
+        "Mellanni Franela",
+        "100 % algodón cepillado",
+        "160 GSM",
+        "Mullido y muy cálido / Invierno",
+        "Hasta 40 cm",
+        "50 € – 72 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mellanni Iconic Collection Microfiber Sheet Set",
+      "badge": "Superventas histórico",
+      "bestFor": "Quienes odian planchar, hogares con mascotas y dormitorios con clima templado o frío",
+      "fabricComposition": "100 % microfibra de poliéster doblemente cepillada",
+      "threadCountOrGsm": "90 GSM aprox.",
+      "pocketDepthCm": "Hasta 40 cm (existe versión Extra Deep)",
+      "careTemp": "Lavado a 30–40 °C; secado rápido sin plancha",
+      "priceRange": "32 € – 45 € / $32 – $48 USD",
+      "keySpecs": [
+        "Más de 30 colores y estampados resistentes al destinte",
+        "Secado en 2–3 horas sin necesidad de planchado",
+        "Certificación OEKO-TEX Standard 100"
+      ],
+      "pros": [
+        "Suavidad tipo melocotón desde el primer minuto",
+        "Resiste uñas de perros y gatos mejor que el satén de algodón",
+        "Precio muy competitivo por un juego de 4 piezas"
+      ],
+      "cons": [
+        "Da más calor en julio y agosto que el algodón o el bambú",
+        "Puede generar algo de electricidad estática en ambientes muy secos"
+      ],
+      "analysis": "Mellanni Iconic es uno de los productos de hogar con más valoraciones de toda la historia de Amazon por un motivo claro: cumple exactamente lo que promete sin complicaciones. No pretende ser algodón de lujo; es una microfibra doblemente cepillada muy suave, resistente a las manchas cotidianas y prácticamente inmune a las arrugas. La sacas de la lavadora, la tiendes en un piso pequeño y en un par de horas vuelve a estar lista en la cama con un aspecto liso e impecable. Además, su elástico perimetral profundo abraza bien colchones altos sin soltarse. Solo debes evitarla si eres muy caluroso en verano.",
+      "queryES": "Mellanni Iconic juego sabanas microfibra",
+      "queryUS": "Mellanni Iconic Microfiber Sheet Set"
+    },
+    {
+      "name": "Mellanni 100% Organic Cotton Sheet Set",
+      "badge": "Mejor para calurosos",
+      "bestFor": "Quienes aman la fiabilidad de Mellanni pero exigen fibra natural certificada y transpirable",
+      "fabricComposition": "100 % algodón orgánico certificado GOTS de fibra larga",
+      "threadCountOrGsm": "300 hilos",
+      "pocketDepthCm": "Hasta 40 cm con elástico completo",
+      "careTemp": "Lavado a 30–40 °C; secadora baja",
+      "priceRange": "65 € – 85 € / $68 – $92 USD",
+      "keySpecs": [
+        "Certificación orgánica GOTS libre de pesticidas y blanqueantes ópticos",
+        "Tejido transpirable apto para pieles sensibles y verano",
+        "Bolsillo profundo compatible con toppers"
+      ],
+      "pros": [
+        "Evacúa el calor corporal mucho mejor que la línea Iconic",
+        "Tacto limpio, natural y sin sensación estática",
+        "Buena durabilidad frente a lavados semanales"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la versión Iconic de microfibra",
+        "Presenta la arruga natural propia del algodón puro"
+      ],
+      "analysis": "Muchos compradores asocian Mellanni únicamente con el poliéster, pero su colección de 100 % algodón orgánico certificado GOTS es una alternativa muy seria frente a marcas especializadas como Lane Linen o California Design Den. Con 300 hilos reales de fibra larga, ofrece frescor genuino en verano y ausencia total de acabados químicos agresivos. Si en tu dormitorio hace calor o sudas por la noche, esta es la línea de Mellanni que debes elegir.",
+      "queryES": "Mellanni sabanas 100 algodon organico",
+      "queryUS": "Mellanni 100 Organic Cotton Sheet Set GOTS"
+    },
+    {
+      "name": "Mellanni 100% Cotton Flannel Sheet Set",
+      "badge": "Mejor para invierno",
+      "bestFor": "Dormitorios fríos sin calefacción nocturna y personas frioleras",
+      "fabricComposition": "100 % algodón de doble cepillado (franela)",
+      "threadCountOrGsm": "160 GSM",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado en frío o 30 °C; secar suave",
+      "priceRange": "50 € – 72 € / $52 – $78 USD",
+      "keySpecs": [
+        "Doble percheado por ambas caras para calidez inmediata al acostarse",
+        "100 % algodón (transpira mejor que la coralina sintética)",
+        "Bolsillo profundo apto para colchones gruesos"
+      ],
+      "pros": [
+        "Elimina el choque frío de las sábanas en enero y febrero",
+        "Abriga sin generar ese sudor plástico de las mantas de poliéster"
+      ],
+      "cons": [
+        "Suelta algo de pelusa en los dos primeros lavados",
+        "Tarda más en secar al aire en días húmedos"
+      ],
+      "analysis": "La franela de Mellanni apuesta por el algodón 100 % cepillado de 160 GSM, un gramaje intermedio muy acertado: abriga al instante nada más meter los pies en la cama pero mantiene la transpirabilidad natural del algodón para no agobiar bajo el nórdico. Es una opción muy sólida para casas de montaña o inviernos húmedos.",
+      "queryES": "Mellanni sabanas franela 100 algodon",
+      "queryUS": "Mellanni 100 Cotton Flannel Sheet Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "iconico-vs-algodon-vs-franela-diferencias",
+      "heading": "Por qué no debes confundir las gamas de Mellanni al comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al buscar opiniones de Mellanni es leer reseñas de la línea Iconic (microfibra) pensando que aplican igual a la línea de algodón o franela, o viceversa. Aunque comparten un patronaje excelente con bolsillos profundos de 40 cm, su comportamiento térmico es opuesto.",
+        "La Iconic es sintética (poliéster ultrafino): gana en precio, suavidad instantánea y cero arrugas. Las gamas Orgánica y Franela son 100 % algodón: ganan en transpirabilidad y regulación de humedad."
+      ],
+      "bullets": [
+        "¿Vives en piso sin secadora y odias planchar? Mellanni Iconic.",
+        "¿Sufres calor nocturno o tienes piel atópica? Mellanni Algodón Orgánico.",
+        "¿Pasas frío al meterte en la cama en invierno? Mellanni Franela 100 % Algodón."
+      ],
+      "callout": {
+        "label": "Garantía de marca",
+        "text": "Mellanni es conocida en Amazon por su política de satisfacción al cliente: revisa siempre el tallaje americano (Queen = 152×203 cm, Full = 137×190 cm) antes de pedir desde España."
+      }
+    },
+    {
+      "id": "cuidado-de-cada-linea-mellanni",
+      "heading": "Cómo lavar cada línea de Mellanni para alargar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "En la línea Iconic de microfibra, evita el calor alto de secadora y el exceso de suavizante (que reduce su capacidad de absorber algo de aire y genera electricidad estática).",
+        "En la línea de franela, lávala sola en los dos primeros ciclos con media taza de vinagre blanco en el aclarado para fijar las fibras y retirar la pelusa inicial de confección."
+      ]
+    },
+    {
+      "id": "alternativas-si-buscas-medidas-espanolas",
+      "heading": "Cuándo mirar alternativas españolas frente a Mellanni",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cama mide 90 × 190 cm o 105 × 190 cm y quieres ajuste milimétrico sin que sobre tela en los laterales, marcas nacionales como Burrito Blanco o Pikolin Home siguen siendo más exactas que el tallaje americano Twin de Mellanni."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: qué sábanas Mellanni elegir en Amazon",
+    "paragraphs": [
+      "Mellanni se ha ganado su reputación gracias a unos acabados consistentes, elásticos profundos de 40 cm que no saltan del colchón y precios muy competitivos en todas sus colecciones.",
+      "La compra más popular y práctica sigue siendo Mellanni Iconic Microfibra para habitaciones de invitados, pisos húmedos donde cuesta secar la colada o usuarios que priorizan olvidarse de la plancha. Sin embargo, si compras para tu cama principal y tiendes a sudar por la noche, te compensará invertir en Mellanni 100 % Algodón Orgánico.",
+      "Y cuando llegue el frío intenso, Mellanni Franela 100 % Algodón ofrece un abrigo natural mucho más transpirable que las sábanas polares sintéticas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las sábanas Mellanni Iconic dan calor en verano?",
+      "answer": "Al ser 100 % microfibra de poliéster, retienen más calor corporal que el algodón percal o el bambú. En primavera, otoño e invierno son muy cómodas, pero en verano caluroso sin aire acondicionado es mejor optar por la línea de algodón orgánico."
+    },
+    {
+      "question": "¿Qué significa '1800' en las sábanas Mellanni Iconic?",
+      "answer": "Es una denominación comercial de la marca para indicar la finura del hilo de microfibra cepillada, no un recuento real de 1.800 hilos de algodón por pulgada cuadrada."
+    },
+    {
+      "question": "¿Encogen las sábanas Mellanni al lavarlas?",
+      "answer": "La línea Iconic de microfibra no encoge prácticamente nada. Las líneas de algodón orgánico y franela pueden encoger un 2–3 % en el primer lavado si se usa agua caliente, por lo que conviene lavarlas a 30 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sabanas-invierno-franela-coralina",
+    "mellanni-iconic-vs-utopia-bedding-microfibra",
+    "sabanas-bajeras-colchon-alto-bolsillo-profundo",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}

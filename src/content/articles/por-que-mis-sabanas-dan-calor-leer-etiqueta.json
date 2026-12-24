@@ -1,0 +1,209 @@
+{
+  "id": 161,
+  "slug": "por-que-mis-sabanas-dan-calor-leer-etiqueta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sabanas-bambu-lino-seda",
+  "title": "Por Qué tus Sábanas Dan Calor aunque Ponga «Transpirables»",
+  "metaDescription": "Aprende a detectar poliéster camuflado, tejidos excesivamente cerrados y protectores con base de PVC que atrapan el vapor corporal.",
+  "primaryKeyword": "por que mis sabanas dan calor etiqueta composicion",
+  "secondaryKeywords": [
+    "por que mis sabanas dan calor etiqueta composicion",
+    "bedsure 100% bambú amazon",
+    "guia sabanas bambu lino seda",
+    "espana y latinoamerica"
+  ],
+  "searchIntentSummary": "Intención informativa tendencia: Por Qué tus Sábanas Dan Calor aunque Ponga «Transpirables»",
+  "amazonBrandsModels": [
+    "Bedsure 100% Bambú",
+    "Velfont Protector Savia"
+  ],
+  "fabricSpecBadge": {
+    "fabric": "Etiquetas, Ligamentos, Hilos y Capas Inferiores",
+    "threadOrGsm": "Poliéster camuflado, satén de 800+ hilos y láminas PVC",
+    "pocketDepth": "Afecta a sábanas bajeras, protectores y fundas de colchón",
+    "thermalFeel": "Retención de humedad vs evaporación real del sudor",
+    "keyAlert": "'Tacto algodón' o 'microfibra transpirable' suelen significar 100 % poliéster derivado del petróleo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1182,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Muchas sábanas etiquetadas como «transpirables» o «frescas» dan calor por cuatro motivos ocultos: contienen poliéster camuflado bajo nombres como «tacto algodón» o «microfibra de bambú», tienen un número inflado de hilos (600–1000 hilos) que bloquea el paso del aire, llevan siliconas de suavizante que taponan el poro, o descansan sobre un protector de colchón impermeable con plástico PVC.",
+  "products": [
+    {
+      "name": "Bedsure Sábanas 100% Viscosa de Bambú",
+      "badge": "Frescor real verificado",
+      "bestFor": "Personas calurosas que quieren una fibra fresca con evacuación rápida de humedad",
+      "fabricComposition": "100 % rayón/viscosa derivado de bambú (sin mezcla de poliéster)",
+      "threadCountOrGsm": "135 GSM",
+      "pocketDepthCm": "Hasta 40 cm",
+      "careTemp": "Lavado a 30 °C ciclo delicado sin suavizantes",
+      "priceRange": "40 € – 60 € / $40 – $65 USD",
+      "keySpecs": [
+        "Composición pura de fibra celulósica regenerada",
+        "Superficie fría al primer contacto nocturno",
+        "Alta absorción y liberación de humedad corporal"
+      ],
+      "pros": [
+        "No atrapa el vapor de calor como la microfibra sintética",
+        "Suavidad sedosa sin necesidad de acabados químicos"
+      ],
+      "cons": [
+        "Cuidado con variantes de la misma marca en microfibra: lee siempre el título exacto"
+      ],
+      "analysis": "Bedsure vende tanto sábanas de microfibra económica como juegos 100 % viscosa de bambú. Al revisar la etiqueta y elegir la versión pura de bambú, la diferencia térmica en agosto es radical: el vapor corporal atraviesa la tela en lugar de rebotar hacia tu piel.",
+      "queryES": "Bedsure sabanas 100 bambu",
+      "queryUS": "Bedsure 100 Bamboo Sheets Cooling"
+    },
+    {
+      "name": "Velfont Protector de Colchón Savia Bambú Impermeable",
+      "badge": "Base sin efecto invernadero",
+      "bestFor": "Sustituir protectores antiguos de plástico PVC que arruinan sábanas buenas",
+      "fabricComposition": "Tejido 100 % bambú + membrana Neotherm hipertranspirable",
+      "threadCountOrGsm": "145 GSM aprox.",
+      "pocketDepthCm": "Hasta 30–35 cm",
+      "careTemp": "Lavado a 40–60 °C",
+      "priceRange": "30 € – 45 € / $32 – $50 USD",
+      "keySpecs": [
+        "Membrana microporosa sin PVC ni vinilo",
+        "Permite evaporar el calor del colchón hacia arriba",
+        "Tacto silencioso y absorbente"
+      ],
+      "pros": [
+        "Desbloquea la transpirabilidad de todo tu juego de sábanas",
+        "Protege el colchón sin sensación de sudor en la espalda"
+      ],
+      "cons": [
+        "Precio superior al de un cubrecolchón básico de poliéster"
+      ],
+      "analysis": "De nada sirve comprar sábanas de algodón orgánico o bambú si debajo colocas un protector de colchón barato con reverso de plástico rígido. El Velfont Savia combina bambú natural con membrana transpirable Neotherm para que el conjunto de la cama respire.",
+      "queryES": "Velfont protector colchon Savia bambu",
+      "queryUS": "Velfont Savia bamboo mattress protector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-etiquetas-amazon-poliester",
+      "heading": "La trampa de las etiquetas: palabras clave que esconden poliéster",
+      "level": 2,
+      "paragraphs": [
+        "Las descripciones comerciales en internet están llenas de expresiones diseñadas para sonar frescas y naturales sin mentir legalmente. Si no miras la tabla de 'Composición del material' en la ficha técnica, es fácil acabar durmiendo sobre plástico hilado.",
+        "El poliéster (microfibra) es hidrófobo: no absorbe el sudor, sino que lo deja en forma de vapor caliente entre tu cuerpo y la tela, creando esa sensación pegajosa de despertarse empapado a las tres de la madrugada."
+      ],
+      "table": {
+        "caption": "Diccionario real de etiquetas textiles en ropa de cama",
+        "headers": [
+          "Frase en el título o etiqueta",
+          "Qué suele significar realmente",
+          "Transpirabilidad real",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "«Tacto algodón» / «Cotton feel»",
+            "100 % poliéster cepillado",
+            "Baja (retiene calor)",
+            "Evitar si eres caluroso"
+          ],
+          [
+            "«Microfibra de bambú»",
+            "Mezcla mayoritaria de poliéster (60–80 %)",
+            "Media-Baja",
+            "Exigir 100 % viscosa/lyocell de bambú"
+          ],
+          [
+            "«Polialgodón 50/50»",
+            "Mitad algodón, mitad poliéster",
+            "Media",
+            "Aceptable en invierno, justa en verano"
+          ],
+          [
+            "«100 % Algodón Percal / Lino / Tencel»",
+            "Fibra natural o celulósica pura",
+            "Alta",
+            "Mejor elección para climas cálidos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mito-muchos-hilos-mas-calor",
+      "heading": "Por qué unas sábanas de 800 o 1.000 hilos dan más calor que unas de 200",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia popular de que cuantos más hilos tiene una sábana de algodón, mejor es. En realidad, a partir de cierto umbral ocurre el efecto contrario en términos térmicos.",
+        "Para meter 800 o 1.000 hilos en una pulgada cuadrada, los fabricantes retuercen varios cabos y cierran tanto la trama que prácticamente desaparecen los microporos por donde debería circular el aire. Un percal de 200 a 300 hilos de fibra larga siempre ventila mucho mejor que un satén ultradenso de 800 hilos."
+      ],
+      "bullets": [
+        "Percal 200–300 hilos: entramado abierto 1:1, tacto mate y flujo de aire máximo.",
+        "Satén 400–600 hilos: entramado más cerrado, mayor suavidad y retención térmica moderada.",
+        "Más de 800 hilos: tejido grueso y pesado, mejor reservado para invierno o casas muy frías."
+      ]
+    },
+    {
+      "id": "culpable-oculto-bajo-la-sabana",
+      "heading": "El culpable silencioso: el protector del colchón y la espuma viscoelástica",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la sábana es inocente y el calor viene de abajo. Si duermes sobre un colchón viscoelástico de célula cerrada o has colocado un protector impermeable antiguo con base de PVC/vinilo, el calor corporal queda bloqueado en la espalda.",
+        "Haz una prueba sencilla: duerme una noche retirando el protector impermeable antiguo (solo con la sábana bajera). Si notas un alivio inmediato de temperatura, ya sabes que necesitas cambiar a un protector con membrana transpirable de TPU o Poliuretano microperforado."
+      ],
+      "callout": {
+        "label": "Otro error frecuente",
+        "text": "Usar suavizante líquido en cada lavado recubre las fibras de algodón con ceras impermeables que bloquean la transpiración. Sustitúyelo por vinagre blanco cada 3–4 lavados."
+      }
+    },
+    {
+      "id": "como-leer-etiqueta-paso-a-paso",
+      "heading": "Cómo leer la etiqueta en tienda y en Amazon antes de pagar",
+      "level": 2,
+      "paragraphs": [
+        "Las fotos luminosas y palabras como «frescor hotelero», «tacto seda» o «bambú ultrasuave» no tienen valor legal frente a la etiqueta de composición. Antes de añadir un juego de sábanas al carrito, baja siempre hasta el apartado de especificaciones del material y busca el porcentaje exacto de fibras.",
+        "En España y Europa, la normativa textil obliga a detallar la composición real en la etiqueta cosida a la sábana. Si ves términos ambiguos como «microfibra transpirable», «algodón rico» o «mezcla de bambú» sin porcentajes claros, asume que lleva una proporción alta de poliéster."
+      ],
+      "bullets": [
+        "Busca «100 % algodón» (preferiblemente percal de 200–300 hilos), «100 % lino», «100 % Tencel Lyocell» o «100 % viscosa de bambú».",
+        "Desconfía de cifras de 1.200 o 1.800 hilos en juegos baratos: suelen referirse al grosor de hilo de microfibra sintética, no a algodón real.",
+        "Revisa también el gramaje: en bambú o Tencel, entre 125 y 145 GSM ofrece frescor sin perder resistencia."
+      ]
+    },
+    {
+      "id": "protocolo-rescate-sabanas-calurosas",
+      "heading": "Qué hacer si ya tienes sábanas en casa que te dan calor",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de comprar sábanas 100 % algodón o bambú y aun así notas bochorno, el problema puede estar en los acabados químicos de fábrica o en el lavado. Haz un ciclo de limpieza profunda a 40 °C sin detergente excesivo y añade media taza de vinagre blanco en el aclarado para retirar ceras y siliconas.",
+        "Si tras ese lavado la sensación persiste y la etiqueta confirma que la tela es poliéster o satén de altísimo gramaje, reserva ese juego para invitados en invierno y prioriza cambiar primero la sábana bajera y las fundas de almohada, que son las piezas en contacto directo con tu espalda y nuca.",
+        "También conviene revisar la altura del bolsillo de la sábana bajera y la tensión sobre el colchón. Una bajera demasiado tensa sobre espuma viscoelástica comprime la superficie y reduce la pequeña cámara de aire que ayuda a disipar el calor corporal. Combinar una bajera de percal o bambú holgada con una funda de almohada fresca suele resolver más de la mitad de los despertares por calor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las sábanas de microfibra ponen «transpirables» en la caja si dan calor?",
+      "answer": "Porque la microfibra tiene hilos muy finos que dejan pasar algo de aire seco en laboratorio, pero al ser poliéster plástico no absorbe la humedad líquida del sudor, provocando sensación de bochorno cuando el cuerpo transpira."
+    },
+    {
+      "question": "¿Qué tejido es objetivamente el más fresco para dormir en verano?",
+      "answer": "El lino europeo y el Tencel Lyocell lideran en evacuación rápida de humedad, seguidos muy de cerca por el algodón 100 % en ligamento percal de 200–300 hilos y la viscosa de bambú pura."
+    },
+    {
+      "question": "¿El color oscuro de la sábana hace que dé más calor?",
+      "answer": "En interiores a oscuras el color no absorbe radiación solar, aunque los tintes muy oscuros y saturados a veces aportan una mínima rigidez extra al hilo frente a sábanas blancas o crudas sin teñir."
+    }
+  ],
+  "relatedSlugs": [
+    "lilysilk-funda-almohada-seda-mulberry-22-momme",
+    "mejores-sabanas-frescas-verano-personas-calurosas",
+    "sabanas-bambu-100-viscosa-lyocell",
+    "burrito-blanco-vs-bassols-sabanas-algodon"
+  ]
+}
