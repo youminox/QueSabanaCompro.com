@@ -20,6 +20,7 @@ import {
   SITE_TAGLINE,
   SITE_URL,
 } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -102,6 +103,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
