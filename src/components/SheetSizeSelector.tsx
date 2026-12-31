@@ -3,6 +3,12 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  resolveLiveItemForProduct,
+  type LiveAmazonItem,
+} from "@/lib/amazon-creators-client";
 import {
   MATTRESS_PRESETS,
   calculateSheetRecommendation,
@@ -31,6 +37,20 @@ export default function SheetSizeSelector({
   const [lengthCm, setLengthCm] = useState<number>(200);
   const [heightCm, setHeightCm] = useState<number>(30);
   const [thermalProfile, setThermalProfile] = useState<ThermalProfile>("equilibrado");
+  const [storeRegion, setStoreRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveMatch, setLiveMatch] = useState<LiveAmazonItem | null>(null);
+
+  useEffect(() => {
+    setStoreRegion(detectUserAmazonRegion());
+    const onRegionChange = (ev: Event) => {
+      const custom = ev as CustomEvent<AmazonStoreRegion>;
+      if (custom?.detail === "ES" || custom?.detail === "US") {
+        setStoreRegion(custom.detail);
+      }
+    };
+    window.addEventListener("qsc-region-change", onRegionChange);
+    return () => window.removeEventListener("qsc-region-change", onRegionChange);
+  }, []);
 
   useEffect(() => {
     const onPrefill = (ev: Event) => {
@@ -74,6 +94,28 @@ export default function SheetSizeSelector({
   );
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+
+  useEffect(() => {
+    if (storeRegion !== "ES") {
+      setLiveMatch(null);
+      return;
+    }
+    let active = true;
+    const timer = setTimeout(() => {
+      fetchAmazonBundle({ searchQueries: [result.recommendedQueryES] }).then((bundle) => {
+        if (!active) return;
+        const resolved = resolveLiveItemForProduct(
+          { queryES: result.recommendedQueryES },
+          bundle
+        );
+        setLiveMatch(resolved.primary);
+      });
+    }, 250);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [storeRegion, result.recommendedQueryES]);
 
   const handleSelectPreset = (id: string) => {
     const found = MATTRESS_PRESETS.find((p) => p.id === id);
@@ -408,10 +450,52 @@ export default function SheetSizeSelector({
                     Modelo destacado: <span className="text-[#b96d44]">{result.recommendedModelName}</span>
                   </p>
 
+                  {storeRegion === "ES" && liveMatch?.price_display && (
+                    <div className="mt-2.5 flex items-center gap-3 rounded-xl border border-[#ebdcd0] bg-[#fcf7f3] p-2.5">
+                      {(liveMatch.image_medium_url || liveMatch.image_large_url) && (
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-[#ebdcd0] bg-white p-1">
+                          <img
+                            src={liveMatch.image_medium_url || liveMatch.image_large_url || ""}
+                            alt={liveMatch.title || result.recommendedModelName}
+                            loading="lazy"
+                            className="max-h-10 max-w-10 object-contain"
+                          />
+                        </div>
+                      )}
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-baseline gap-1.5">
+                          <span className="font-display text-base font-black text-[#382216]">
+                            {liveMatch.price_display}
+                          </span>
+                          {liveMatch.list_price_display &&
+                            liveMatch.list_price_display !== liveMatch.price_display && (
+                              <span className="text-[11px] text-[#8a6a58] line-through">
+                                {liveMatch.list_price_display}
+                              </span>
+                            )}
+                          {typeof liveMatch.savings_percentage === "number" &&
+                            liveMatch.savings_percentage > 0 && (
+                              <span className="rounded-full bg-[#1e6b3a] px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+                                -{liveMatch.savings_percentage}%
+                              </span>
+                            )}
+                          {liveMatch.in_stock && !liveMatch.is_out_of_stock && (
+                            <span className="font-mono text-[10px] font-bold text-[#1e6b3a]">
+                              ✓ En stock
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
                   <div className="mt-3 flex flex-wrap items-center gap-2">
                     <AmazonButton
                       queryES={result.recommendedQueryES}
                       queryUS={result.recommendedQueryUS}
+                      asinES={liveMatch?.asin}
+                      overrideUrl={storeRegion === "ES" ? liveMatch?.detail_page_url : null}
+                      region={storeRegion}
                       label="Ver sábanas de esta medida"
                       compact
                     />

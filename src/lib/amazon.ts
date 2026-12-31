@@ -76,6 +76,61 @@ export function setUserAmazonRegion(region: AmazonStoreRegion) {
   }
 }
 
+export const HOME_LIVE_SHOWCASE: FeaturedAmazonProduct[] = [
+  {
+    id: "algodon-percal-300",
+    badge: "🧵 Algodón Percal Fresco",
+    name: "California Design Den Percal Orgánico 300 Hilos",
+    subtitle: "Tejido mate crujiente 100% algodón orgánico peinado, ultra transpirable para todo el año.",
+    bestFor: "Quienes prefieren tacto fresco tipo hotel boutique sin brillo",
+    fabric: "100% Algodón Percal 300 TC",
+    pocketDepth: "Hasta 40 cm",
+    cluster: "sabanas-algodon-hilos",
+    articleSlug: "california-design-den-percal-organico-300-hilos",
+    queryES: "California Design Den sabanas algodon percal 300 hilos",
+    queryUS: "California Design Den organic percale cotton sheets 300 thread count",
+  },
+  {
+    id: "saten-egipcio-600",
+    badge: "✨ Satén Algodón Egipcio",
+    name: "California Design Den Satén 600 Hilos 100% Algodón",
+    subtitle: "Fibra larga peinada de caída sedosa, alta densidad sin perder transpirabilidad real.",
+    bestFor: "Máxima suavidad envolvente y acabado lujoso de hotel 5 estrellas",
+    fabric: "100% Algodón Satén 600 TC",
+    pocketDepth: "Hasta 40 cm",
+    cluster: "sabanas-algodon-hilos",
+    articleSlug: "california-design-den-saten-600-hilos",
+    queryES: "California Design Den sabanas saten 600 hilos algodon",
+    queryUS: "California Design Den 600 thread count cotton sateen sheets",
+  },
+  {
+    id: "bambu-tencel-cooling",
+    badge: "🌿 Bambú & Tencel Frío",
+    name: "Bedsure Juego de Sábanas 100% Viscosa de Bambú",
+    subtitle: "Efecto frío inmediato al tacto, alta evacuación de humedad y certificado OEKO-TEX.",
+    bestFor: "Verano intenso y personas con sudoración nocturna",
+    fabric: "100% Viscosa de Bambú",
+    pocketDepth: "Hasta 40 cm",
+    cluster: "sabanas-bambu-lino-seda",
+    articleSlug: "bedsure-sabanas-100-viscosa-bambu-cooling",
+    queryES: "Bedsure sabanas 100 bambu refrescantes",
+    queryUS: "Bedsure 100 bamboo sheets cooling deep pocket",
+  },
+  {
+    id: "bajera-bolsillo-profundo",
+    badge: "📐 Bajera Profunda 40 cm",
+    name: "CGK Unlimited Sábana Bajera Bolsillo Profundo",
+    subtitle: "Elástico perimetral reforzado para colchones altos de 32 a 45 cm o con topper viscoelástico.",
+    bestFor: "Colchones gruesos donde las bajeras estándar se sueltan de noche",
+    fabric: "Bolsillo Extra Profundo Elástico 360°",
+    pocketDepth: "35 a 45 cm",
+    cluster: "medidas-cuidado-accesorios-cama",
+    articleSlug: "cgk-unlimited-sabanas-bolsillo-profundo",
+    queryES: "CGK Unlimited sabana bajera bolsillo profundo 40 cm",
+    queryUS: "CGK Unlimited extra deep pocket fitted sheet 18 to 24 inch",
+  },
+];
+
 export const FEATURED_AMAZON_CATALOG: FeaturedAmazonProduct[] = [
   {
     id: "california-design-den-400",

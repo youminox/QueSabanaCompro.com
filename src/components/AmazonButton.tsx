@@ -14,6 +14,8 @@ interface AmazonButtonProps extends AmazonLinkSpec {
   compact?: boolean;
   showRegionToggle?: boolean;
   className?: string;
+  overrideUrl?: string | null;
+  region?: AmazonStoreRegion;
 }
 
 export default function AmazonButton({
@@ -25,29 +27,34 @@ export default function AmazonButton({
   compact = false,
   showRegionToggle = true,
   className = "",
+  overrideUrl = null,
+  region: controlledRegion,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [detectedRegion, setDetectedRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
+    setDetectedRegion(detectUserAmazonRegion());
     const onRegionChange = (ev: Event) => {
       const custom = ev as CustomEvent<AmazonStoreRegion>;
       if (custom?.detail === "ES" || custom?.detail === "US") {
-        setRegion(custom.detail);
+        setDetectedRegion(custom.detail);
       }
     };
     window.addEventListener("qsc-region-change", onRegionChange);
     return () => window.removeEventListener("qsc-region-change", onRegionChange);
   }, []);
 
-  const href = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const region = controlledRegion ?? detectedRegion;
+  const href =
+    (region === "ES" && overrideUrl) ||
+    buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
 
   return (
     <div className={`inline-flex flex-wrap items-center gap-2 ${className}`}>
       <a
         href={href}
         target="_blank"
-        rel="nofollow sponsored"
+        rel="nofollow sponsored noopener noreferrer"
         data-magnetic=""
         className={`btn-pill btn-espresso shine ${
           compact ? "!px-4 !py-2.5 text-xs" : "text-sm"

@@ -7,7 +7,7 @@ import {
 } from "@/lib/types";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 
 function slugifyHeading(text: string, idx: number): string {
   const base = text
@@ -347,18 +347,18 @@ export default function ArticleLayout({
             </section>
           )}
 
-          {/* Transactional Products Analysis Block */}
+          {/* Transactional Products Analysis Block (Live ES Creators API + Comparison Toggle) */}
           {article.type === "transactional" && article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="mb-10 scroll-mt-24 space-y-5">
-              <h2 className="font-display text-2xl font-black text-[#382216]">
-                {article.transactionalSubtype === "single-product"
+            <AmazonLiveComparisonBlock
+              id="modelos-analizados"
+              heading={
+                article.transactionalSubtype === "single-product"
                   ? "Ficha técnica del modelo y alternativas en Amazon"
-                  : "Modelos analizados y comparativa en Amazon"}
-              </h2>
-              {article.products.map((prod, idx) => (
-                <AmazonProductCard key={prod.name} product={prod} rank={idx + 1} />
-              ))}
-            </section>
+                  : "Modelos analizados y comparativa en Amazon"
+              }
+              products={article.products}
+              showRanks
+            />
           )}
 
           {/* Structured Editorial Sections */}
@@ -397,16 +397,14 @@ export default function ArticleLayout({
 
           {/* Informational Contextual Amazon Recommendations (100% of informational articles) */}
           {article.type === "informational" && article.products && article.products.length > 0 && (
-            <section className="my-10 space-y-4">
-              <div className="flex items-center justify-between gap-2">
-                <h2 className="font-display text-xl font-black text-[#382216]">
-                  Productos recomendados en Amazon para aplicar esta guía
-                </h2>
-              </div>
-              {article.products.map((prod) => (
-                <AmazonProductCard key={prod.name} product={prod} compact />
-              ))}
-            </section>
+            <div className="my-10">
+              <AmazonLiveComparisonBlock
+                heading="Productos recomendados en Amazon para aplicar esta guía"
+                products={article.products}
+                compact
+                showRanks={false}
+              />
+            </div>
           )}
 
           {/* Buyer's Guide (Transactional) */}

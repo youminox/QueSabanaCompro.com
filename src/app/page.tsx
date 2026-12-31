@@ -4,8 +4,7 @@ import JunoHero from "@/components/JunoHero";
 import SheetSizeSelector from "@/components/SheetSizeSelector";
 import JunoScrollStory from "@/components/JunoScrollStory";
 import JunoFabricTrio from "@/components/JunoFabricTrio";
-import AmazonButton from "@/components/AmazonButton";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -226,64 +225,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. FEATURED AMAZON BESTSELLERS (Direct Affiliate Conversion Block) */}
-      <section className="bg-[#faf2ec] py-16">
-        <div className="wrap">
-          <div className="max-w-2xl" data-reveal="">
-            <span className="eyebrow">Catálogo Real Verificado en Amazon</span>
-            <h2 className="mt-2 font-display text-3xl font-black text-[#382216] sm:text-4xl">
-              Básicos superventas para renovar tu dormitorio
-            </h2>
-            <p className="mt-2 text-sm text-[#6b5040]">
-              Detectamos automáticamente si compras desde España (`amazon.es`) o USA/Latinoamérica
-              (`amazon.com`).
-            </p>
-          </div>
-
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {FEATURED_AMAZON_CATALOG.map((item) => (
-              <div
-                key={item.id}
-                data-reveal=""
-                className="linen-card spot flex flex-col justify-between p-5"
-              >
-                <div>
-                  <span className="inline-block rounded-full bg-[#eed0bc]/75 px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#4e3222]">
-                    {item.badge}
-                  </span>
-                  <h3 className="mt-3 font-display text-lg font-extrabold leading-snug text-[#382216]">
-                    {item.name}
-                  </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#664b3b]">{item.subtitle}</p>
-                  <div className="mt-3 flex flex-wrap gap-1.5 font-mono text-[10px] text-[#765a49]">
-                    <span className="rounded-full bg-[#faf2ec] px-2.5 py-0.5">{item.fabric}</span>
-                    <span className="rounded-full bg-[#faf2ec] px-2.5 py-0.5">
-                      {item.pocketDepth}
-                    </span>
-                  </div>
-                </div>
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#f1e4da] pt-4">
-                  <AmazonButton
-                    queryES={item.queryES}
-                    queryUS={item.queryUS}
-                    label="Ver en Amazon"
-                    compact
-                    showRegionToggle={false}
-                  />
-                  {item.articleSlug && publishedSlugs.includes(item.articleSlug) && (
-                    <Link
-                      href={`/${item.articleSlug}/`}
-                      className="text-xs font-bold text-[#4e3222] underline hover:text-[#b96d44]"
-                    >
-                      Análisis →
-                    </Link>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 7. LIVE AMAZON BEDDING SHOWCASE (Creators API ES Strict Hybrid Mode) */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 8. TRENDING INFORMATIONAL GUIDES (Google Trends) */}
       {featuredInfo.length > 0 && (
